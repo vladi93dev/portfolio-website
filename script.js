@@ -87,3 +87,13 @@ pricingSlideBtnBack.addEventListener('click', () => {
   setPricingColor();
 })
 
+
+// CONTACT MENU
+
+const contactMenuEl = document.getElementById('contact-menu');
+const contactBtn = document.getElementById("contact-button");
+
+contactBtn.addEventListener('click', () => {
+  contactBtn.classList.toggle('open');
+  contactMenuEl.classList.toggle('open');
+});

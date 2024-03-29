@@ -24,6 +24,7 @@ body {
   background: #333;
   color: #fff;
   overflow-x: hidden;
+  position: relative;
 }
 
 a {
@@ -142,7 +143,68 @@ header .toggler.open span:nth-child(2) {
 header .toggler.open span:nth-child(3) {
   transform: translate(-50%, 0) rotate(-45deg);
 }
-
+header .contact-button {
+  margin-left: auto;
+  border: none;
+  border-radius: 60px;
+  font-size: 1.6rem;
+  color: #FFF;
+  font-size: 2rem;
+  position: relative;
+  box-shadow: 0px 0px 0px 3px transparent;
+}
+header .contact-button::before {
+  position: absolute;
+  content: "";
+  z-index: -1;
+  top: 0;
+  left: 0;
+  height: 100%;
+  width: 40%;
+  border-radius: 60px;
+  background-image: linear-gradient(45deg, #4C8C9D, #2b4f58);
+  transition: width 0.2s ease-in, height 0.3s ease-in 0.1s, transform 1s ease-in, opacity 0.3s ease-in;
+}
+header .contact-button::after {
+  content: "";
+  position: absolute;
+  box-shadow: 0px 0px 0px 3px #4C8C9D inset;
+  border: 3px solid rgba(76, 140, 157, 0.4);
+  top: 0;
+  left: 0;
+  height: 100%;
+  width: 40%;
+  border-radius: 60px;
+  transform: scale(1);
+  z-index: -1;
+  opacity: 0;
+  transition: opacity 1s ease-in;
+  animation: scaleBorder 1s infinite alternate, opacityBorder 1s ease-in alternate infinite;
+}
+header .contact-button:hover::after {
+  animation: opacityBorderHide 0.8s ease-in;
+}
+header .contact-button.open::before {
+  transform: scale(50);
+}
+@keyframes scaleBorder {
+  100% {
+    transform: scale(1.5);
+  }
+}
+@keyframes opacityBorder {
+  0% {
+    opacity: 0;
+  }
+  100% {
+    opacity: 1;
+  }
+}
+@keyframes opacityBorderHide {
+  100% {
+    opacity: 0;
+  }
+}
 .tag {
   font-size: 3.6rem;
   font-weight: 300;
@@ -202,6 +264,108 @@ header .toggler.open span:nth-child(3) {
 }
 .sidenav.open li.item-4 {
   animation-delay: 3s;
+}
+
+.contact-menu {
+  position: relative;
+  background-image: linear-gradient(rgba(76, 140, 157, 0.3), rgb(158, 76, 102));
+  background-size: 3000px 3000px;
+  background-position: 0% 0%;
+  display: none;
+  position: fixed;
+  height: 100%;
+  width: 100%;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  display: flex;
+  z-index: 100;
+  justify-content: center;
+  gap: 3.2rem;
+  padding: 0.8rem;
+  flex-direction: column;
+  animation: gradientChange 10s ease-in-out infinite alternate;
+}
+.contact-menu::before {
+  z-index: -1;
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  height: 100%;
+  background: url(./images/profile_2_var1.png) no-repeat;
+  background-size: cover;
+  background-position: left top;
+  clip-path: polygon(100% 0%, 0% 100%, 100% 100%);
+  background-color: #333;
+  animation: changeShape 1s ease-in infinite alternate;
+}
+.contact-menu.open {
+  height: 100%;
+}
+.contact-menu h2 {
+  text-align: center;
+}
+.contact-menu form {
+  display: none;
+  padding: 4rem 1.6rem;
+  width: 100%;
+  height: 300px;
+  background: rgba(51, 51, 51, 0.7);
+  border-radius: 5px;
+  display: flex;
+  flex-direction: column;
+  gap: 1.6rem;
+  backdrop-filter: blur(3px);
+}
+.contact-menu .input-wrapper, .contact-menu .message-wrapper {
+  display: flex;
+  flex-direction: column;
+  position: relative;
+}
+.contact-menu .input-wrapper::before, .contact-menu .message-wrapper::before {
+  content: "";
+  position: absolute;
+  height: 5px;
+  width: 0%;
+  bottom: -3px;
+  background: #E8E9EB;
+  z-index: 20;
+}
+@keyframes changeShape {}
+@keyframes inputExpand {
+  100% {
+    width: 100%;
+  }
+}
+.contact-menu .message-wrapper {
+  flex: 1;
+}
+
+@keyframes gradientChange {
+  100% {
+    background-position: 100% 100%;
+  }
+}
+input, textarea {
+  position: relative;
+  background: none;
+  border: none;
+  border-bottom: 1px solid #FFF;
+  color: #FFF;
+  outline: none;
+  padding: 1.6rem 0;
+}
+
+input {
+  padding: 0.8rem;
+}
+
+textarea {
+  height: 100%;
 }
 
 .item-wrapper {
@@ -666,7 +830,7 @@ header .toggler.open span:nth-child(3) {
   position: absolute;
   top: 50%;
   left: 50%;
-  transform: translateX(-10%) translateY(-10%);
+  transform: translateX(-15%) translateY(-15%);
   width: 1500px;
   height: 1500px;
   border-radius: 100%;
