@@ -207,7 +207,8 @@ header {
       // height: 100%;
       border-radius: 60px;
       backdrop-filter: blur(0.10px);
-      background: lighten(rgba(76, 140, 157, 0.4), 10%);
+      // background: lighten(rgba(76, 140, 157, 0.4), 10%);
+      // background: #333;
       // opacity: 0.5;
       // background-image: linear-gradient(45deg, #4C8C9D, hsl(192, 34%, 26%));
       transition: width 0.2s ease-in, height 0.3s ease-in 0.1s, transform 1s ease-in, opacity 0.3s ease-in;
@@ -246,18 +247,16 @@ header {
       }
     }
 
-    &.open {
-      // box-shadow: 0px 0px 0px 3px #4C8C9D inset;
-      &::before {
-        transform: scale(50);
+    // &.open {
+    //   &::before {
+    //     transform: scale(50);
        
-        // border-radius: 0;
-      }
+    //   }
 
-      &::after {
-        // animation: none;
-      }
-    }
+    //   &::after {
+    //     // animation: none;
+    //   }
+    // }
   }
 }
 
@@ -603,7 +602,7 @@ textarea {
   font-optical-sizing: auto;
   display: flex;
   background-image: url(./images/profile_2_var1.png);
-  background-position: center center;
+  background-position: center left;
   // filter:hue-rotate();
   background-size:cover;
   background-repeat: no-repeat;
@@ -1161,6 +1160,8 @@ textarea {
     display: flex;
     flex-direction: column;
     align-items: center;
+    // background: red;
+    padding-bottom: 80px;
 
     &::before {
       content: "";
@@ -1472,5 +1473,60 @@ textarea {
   }
   100% {
     
+  }
+}
+
+
+footer {
+  height: 50px;
+  position: fixed;
+  width: 100%;
+  bottom: 0;
+  background: rgba(51, 51, 51, 0.7);
+  display: flex;
+  align-items: center;
+  padding: 0 0.8rem;
+  transform: translateY(200%);
+  transition: transform 0.3s ease-in;
+
+  &.open {
+    transform: translateY(0%);
+  }
+
+  .contact-wrapper {
+    flex: 1;
+    display: flex;
+    justify-content: center;
+    position: relative;
+    
+
+    &:nth-child(3) {
+      flex: 2;
+      display: flex;
+      justify-content: center;
+      background: rgba(51, 51, 51, 0.7);
+      height: 100px;
+      // transform:
+      top: 0;
+      left: 0;
+      border-radius: 100%;
+      align-items: center;
+      transform: translateY(-10px);
+      svg {
+        height: 70px;
+        animation: scaleIcon 0.7s ease-in infinite alternate;
+      }
+      
+    }
+  }
+}
+
+@keyframes scaleIcon {
+  0% {
+    transform: scale(0.9);
+  }
+
+  100% {
+    transform: scale(1);
   }
 }

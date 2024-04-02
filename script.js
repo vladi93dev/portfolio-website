@@ -90,10 +90,28 @@ pricingSlideBtnBack.addEventListener('click', () => {
 
 // CONTACT MENU
 
-const contactMenuEl = document.getElementById('contact-menu');
 const contactBtn = document.getElementById("contact-button");
+const footerEl = document.getElementById('footer');
+
 
 contactBtn.addEventListener('click', () => {
   contactBtn.classList.toggle('open');
-  contactMenuEl.classList.toggle('open');
+  footerEl.classList.toggle('open');
 });
+
+
+window.addEventListener('scroll', () => {
+  let scrolledTo = window.scrollY + window.innerHeight;
+  let threshold = 150;
+  let isReachedBottom = document.body.scrollHeight - threshold <= scrolledTo;
+
+
+
+  if(isReachedBottom) {
+   footerEl.classList.add('open');
+  } else {
+    footerEl.classList.remove('open');
+  }
+
+ 
+})
