@@ -269,7 +269,6 @@ header .contact-button.open::before {
 
 .contact-menu {
   position: relative;
-  background: url(./images/profile_2_var1.png) no-repeat;
   filter: blur(10px);
   background-position: center center;
   background-size: cover;
