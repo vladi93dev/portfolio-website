@@ -298,17 +298,23 @@ header .contact-button.open::before {
   right: 0;
   bottom: 0;
   height: 100%;
-  background: url(./images/profile_2_var1.png) no-repeat;
+  background: url(./images/profile_2.png) no-repeat;
   background-size: cover;
   filter: none;
   z-index: 50;
   background-position: center center;
-  clip-path: polygon(75% 0%, 100% 0%, 25% 100%, 0% 100%);
-  background-color: rgba(48, 48, 48, 0.3);
+}
+@keyframes revealImage {
+  0% {
+    clip-path: circle(0%);
+  }
+  100% {
+    clip-path: circle(30%);
+  }
 }
 .contact-menu::after {
   content: "";
-  background-color: rgba(76, 140, 157, 0.6);
+  background-color: rgba(0, 0, 0, 0.3);
   position: absolute;
   top: 0;
   left: 0;
@@ -319,22 +325,6 @@ header .contact-button.open::before {
 }
 .contact-menu > * {
   z-index: 50;
-}
-@keyframes changeShape {
-  0% {
-    clip-path: polygon(75% 0%, 100% 0%, 25% 100%, 0% 100%);
-  }
-  100% {
-    clip-path: polygon(25% 0%, 75% 0%, 75% 100%, 25% 100%);
-  }
-}
-@keyframes changeShapeTwo {
-  0% {
-    clip-path: polygon(25% 0%, 75% 0%, 75% 100%, 25% 100%);
-  }
-  100% {
-    clip-path: polygon(0% 0%, 25% 0%, 100% 100%, 75% 100%);
-  }
 }
 .contact-menu.open {
   height: 100%;
@@ -353,7 +343,7 @@ header .contact-button.open::before {
   flex-direction: column;
   gap: 1.6rem;
   z-index: 50;
-  backdrop-filter: blur(3px);
+  backdrop-filter: blur(2px);
 }
 .contact-menu .input-wrapper, .contact-menu .message-wrapper {
   display: flex;
