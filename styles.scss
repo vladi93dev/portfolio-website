@@ -193,76 +193,63 @@ header {
 
     
 
-   
-
     &::before {
-      position: absolute;
-      content: "";
-      z-index: -1;
-      top: 0; 
-      left: 0;
-      height: 100%;
-      width: 40%;
-      // opacity: 0;
-      // height: 100%;
-      border-radius: 60px;
-      backdrop-filter: blur(0.10px);
-      // background: lighten(rgba(76, 140, 157, 0.4), 10%);
-      // background: #333;
-      // opacity: 0.5;
-      // background-image: linear-gradient(45deg, #4C8C9D, hsl(192, 34%, 26%));
-      transition: width 0.2s ease-in, height 0.3s ease-in 0.1s, transform 1s ease-in, opacity 0.3s ease-in;
-      // transform-origin: 200px;
-
+      
+      
       
     }
+   
 
+   
     &::after {
       content: "";
       position: absolute;
-      box-shadow: 0px 0px 0px 3px #4C8C9D inset;
-      border: 3px solid rgba(76, 140, 157, 0.4);
+      // box-shadow: 0px 0px 0px 3px #4C8C9D;
+      
+      border: 5px solid rgba(76, 140, 157, 0.8);
       top: 0;
       left: 0;
       height: 100%;
       width: 40%;
       border-radius: 60px;
-      transform: scale(1);
+      transform: scale(0.7);
       z-index: -1;
-      opacity: 0;
-      transition: opacity 1s ease-in;
-      animation: scaleBorder 1s infinite alternate, opacityBorder 1s ease-in alternate infinite;
+      opacity: 1;
+      transition: background-color 0.5s ease-in, opacity 0.5s ease-in-out;
+      animation: scaleBorder 1s infinite alternate;
     }
 
     &:hover {
-      &::before {
-        // opacity: 1;
-        // width: 100%;
-        
-    
-      }
-
       &::after {
-        animation: opacityBorderHide 0.8s ease-in;
+        border: none;
+        content: "";
+        position: absolute;
+        background: linear-gradient(#4C8C9D, #9E4C66);
+        background-size: 200px 200px;
+        background-position: 0% 0%;
+        height: 100%;
+        width: 40%;
+        top: 0;
+        left: 0;
+        border-radius: 100%;
+        opacity: 1;
+       
+        // transform: scale(0); 
+        animation: gradientShift 1.5s ease-in infinite alternate, scaleBorder 1s infinite alternate;;
       }
     }
+  }
+}
 
-    // &.open {
-    //   &::before {
-    //     transform: scale(50);
-       
-    //   }
-
-    //   &::after {
-    //     // animation: none;
-    //   }
-    // }
+@keyframes gradientShift {
+  100% {
+    background-position: 100% 100%;
   }
 }
 
 @keyframes scaleBorder {  
   100% {
-    transform: scale(1.5);
+    transform: scale(1);
   }
 }
 
