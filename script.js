@@ -95,8 +95,7 @@ const footerEl = document.getElementById('footer');
 
 
 contactBtn.addEventListener('click', () => {
-  contactBtn.classList.toggle('open');
-  footerEl.classList.toggle('open');
+ 
 });
 
 

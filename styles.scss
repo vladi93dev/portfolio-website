@@ -190,22 +190,10 @@ header {
     position: relative;
     // overflow: hidden;
     box-shadow: 0px 0px 0px 3px transparent;
-
     
-
     &::before {
-      
-      
-      
-    }
-   
-
-   
-    &::after {
       content: "";
       position: absolute;
-      // box-shadow: 0px 0px 0px 3px #4C8C9D;
-      
       border: 5px solid rgba(76, 140, 157, 0.8);
       top: 0;
       left: 0;
@@ -215,28 +203,37 @@ header {
       transform: scale(0.7);
       z-index: -1;
       opacity: 1;
-      transition: background-color 0.5s ease-in, opacity 0.5s ease-in-out;
+      transition: background 0.3s ease-in;
       animation: scaleBorder 1s infinite alternate;
     }
 
+    &::after {
+      content: "";
+      position: absolute;
+      height: 100%;
+      width: 40%;
+      top: 0;
+      left: 0;
+      border-radius: 60px;
+      // opacity: 0;
+      background: #4C8C9D;
+      transform: scale(0);
+      transition: transform 1s ease-in;
+    }
+
     &:hover {
-      &::after {
-        border: none;
-        content: "";
-        position: absolute;
-        background: linear-gradient(#4C8C9D, #9E4C66);
-        background-size: 200px 200px;
-        background-position: 0% 0%;
-        height: 100%;
-        width: 40%;
-        top: 0;
-        left: 0;
-        border-radius: 100%;
-        opacity: 1;
-       
-        // transform: scale(0); 
-        animation: gradientShift 1.5s ease-in infinite alternate, scaleBorder 1s infinite alternate;;
+      &::before {
+        background: #4C8C9D;
       }
+    }
+
+    &.open {
+      &::after {
+        transform: scale(40);
+      }
+
+      
+      
     }
   }
 }
@@ -352,19 +349,9 @@ header {
 
 .contact-menu {
   position: relative;
-  // background: url(./images/contact/background.jpg) no-repeat;
-  // background-image: linear-gradient(rgba(76, 140, 157,0.3), rgba(158, 76, 102, 1));
-  // background-color: rgba(43, 79, 88, 0.1);
-  // background: url(./images/profile_2_var1.png) no-repeat;
-
-  // z-index: -1;
   filter: blur(10px);
-  
-  // background: r
-  
-  // background-size: 3000px 3000px;
+  background: radial-gradient(#4C8C9D, #333); 
   background-position: center center;
-  // backdrop-filter: blur(10px);
   background-size: cover;
   display: none;
   position: fixed;
@@ -378,8 +365,6 @@ header {
   bottom: 0;
   display: flex;
   z-index: 100;
-  // transition: height 1s ease-in;
-  // align-items: center;
   justify-content: center;
   gap: 3.2rem; 
   padding: 0.8rem; 
@@ -388,24 +373,16 @@ header {
   
   
   &::before {
-    z-index: -1;
-    content: "";
     position: absolute;
-    top: 0;
+    content: "";
     left: 0;
-    right: 0;
-    bottom: 0;
     height: 100%;
-    background: url(./images/profile_2.png) no-repeat;
-;
-    background-size:cover;
-    filter: none;
-    z-index: 50;
-    background-position: center center;
-
-
-    
-    // animation: revealImage 1s ease-in forwards;
+    width: 100%;
+   
+    background-size: cover;
+    background-position: center;
+    // clip-path: polygon(100% 10%, 100% 910%, 10% 90%);
+    // clip-path: polygon(0% 0%, 100% 0%, 30% 100%, 0% 100%)
   }
 
   @keyframes revealImage {
@@ -420,15 +397,12 @@ header {
 
   &::after {
     content: "";
-    background-color:rgba(0, 0, 0, 0.3);
     position: absolute;
+    // background: #4C8C9D;
+    width: 100%;
+    height: 100%;
     top: 0;
     left: 0;
-    right: 0;
-    bottom: 0;
-    z-index: -1;
-    backdrop-filter: blur(3px);
-    // filter: blur(10px);
   }
 
   & > * {
@@ -451,7 +425,7 @@ header {
     display: none;
     padding: 4rem 1.6rem;
     width: 100%;
-    height: 300px;
+    // height: 300px;
     background: rgba(51, 51, 51, 0.7);
     border-radius: 5px;
     display: flex;
@@ -459,14 +433,31 @@ header {
     gap: 1.6rem;
     z-index: 50;
     // transform: skewY(deg)
-    backdrop-filter: blur(2px);
-  
+    backdrop-filter: blur(4px);
+    // transform: perspective(1000px) rotateY(90deg);
+    // animation: animateForm 1s ease-in infinite alternate;
+   
+  }
+
+  input, textarea {
+    width: 100%;
+  }
+
+  @keyframes animateForm {
+    0% {
+      transform: perspective(1000px) rotateY(90deg);
+    }
+
+    100% {
+      transform: perspective(1000px) rotateY(0deg);
+    }
   }
 
   .input-wrapper, .message-wrapper {
     display: flex;
     flex-direction: column;
     position: relative;
+    gap: 1.6rem;
 
     &::before {
       content: "";
@@ -477,8 +468,44 @@ header {
       background: #E8E9EB;
       z-index: 20;
     }
-    
+  }
+
+  .input-inner-wrapper {
+    position: relative;
+    overflow: hidden;
    
+    &::before {
+      content: "";
+      background: red;
+      background: conic-gradient(transparent 270deg, #4C8C9D, transparent);
+      position: absolute;
+      top: 0%;
+      left: 0%;
+      // aspect-ratio: 1;
+      width: 100%;
+      height: 100%;
+      transform: translate(-50%, -50%);
+      // transform-origin: top left;
+      animation: inputBorderMove 1s ease-in infinite;
+    }
+
+    &::after {
+      content: "";
+      background: #333;
+      position: absolute;
+      inset: 5px;
+    }
+   
+  }
+
+  @keyframes inputBorderMove {
+    0% {
+      transform: rotate(0deg);
+    }
+
+    100% {
+      transform: rotate(360deg);
+    }
   }
 
 
@@ -509,7 +536,8 @@ input, textarea {
   position: relative;
   background: none;
   border: none;
-  border-bottom: 1px solid #FFF;
+  // border: 1px solid #FFF;
+  border-radius: 3px;
   color: #FFF;
   outline: none;
   padding: 1.6rem 0;
