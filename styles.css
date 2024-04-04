@@ -328,9 +328,12 @@ header .contact-button.open::after {
   text-align: center;
 }
 .contact-menu form {
+  position: absolute;
   display: none;
+  inset: 2;
   padding: 4rem 1.6rem;
   width: 100%;
+  overflow: hidden;
   background: rgba(51, 51, 51, 0.7);
   border-radius: 5px;
   display: flex;
@@ -338,6 +341,40 @@ header .contact-button.open::after {
   gap: 1.6rem;
   z-index: 50;
   backdrop-filter: blur(4px);
+}
+.contact-menu form::before {
+  content: "";
+  position: absolute;
+  width: 400px;
+  height: 400px;
+  background-image: conic-gradient(transparent, transparent, transparent, #4C8C9D);
+  animation: animate 4s linear infinite;
+  overflow: hidden;
+}
+.contact-menu form::after {
+  content: "";
+  position: absolute;
+  width: 400px;
+  height: 400px;
+  background-image: conic-gradient(transparent, transparent, transparent, #9E4C66);
+  animation: animate 4s linear infinite;
+  animation-delay: -2s;
+  overflow: hidden;
+}
+.contact-menu form span {
+  position: absolute;
+  inset: 5px;
+  background: #333;
+  border-radius: 5px;
+  z-index: 1;
+}
+@keyframes animate {
+  0% {
+    transform: rotate(0deg);
+  }
+  100% {
+    transform: rotate(360deg);
+  }
 }
 .contact-menu input, .contact-menu textarea {
   width: 100%;
@@ -355,6 +392,7 @@ header .contact-button.open::after {
   flex-direction: column;
   position: relative;
   gap: 1.6rem;
+  z-index: 50;
 }
 .contact-menu .input-wrapper::before, .contact-menu .message-wrapper::before {
   content: "";
@@ -368,24 +406,6 @@ header .contact-button.open::after {
 .contact-menu .input-inner-wrapper {
   position: relative;
   overflow: hidden;
-}
-.contact-menu .input-inner-wrapper::before {
-  content: "";
-  background: red;
-  background: conic-gradient(transparent 270deg, #4C8C9D, transparent);
-  position: absolute;
-  top: 0%;
-  left: 0%;
-  width: 100%;
-  height: 100%;
-  transform: translate(-50%, -50%);
-  animation: inputBorderMove 1s ease-in infinite;
-}
-.contact-menu .input-inner-wrapper::after {
-  content: "";
-  background: #333;
-  position: absolute;
-  inset: 5px;
 }
 @keyframes inputBorderMove {
   0% {
@@ -413,6 +433,7 @@ input, textarea {
   position: relative;
   background: none;
   border: none;
+  border: 1px solid #FFF;
   border-radius: 3px;
   color: #FFF;
   outline: none;
