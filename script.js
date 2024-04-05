@@ -93,10 +93,18 @@ pricingSlideBtnBack.addEventListener('click', () => {
 const contactBtn = document.getElementById("contact-button");
 const footerEl = document.getElementById('footer');
 
+const contactInputEls = document.querySelectorAll('.contact-input');
 
-contactBtn.addEventListener('click', () => {
- 
-});
+
+contactInputEls.forEach(input => {
+  input.addEventListener('focus', (e) => {
+    e.target.parentElement.classList.add('focused');
+  });
+
+  input.addEventListener('focusout', (e) => {
+    e.target.parentElement.classList.remove('focused');
+  } )
+})
 
 
 window.addEventListener('scroll', () => {
@@ -110,7 +118,5 @@ window.addEventListener('scroll', () => {
    footerEl.classList.add('open');
   } else {
     footerEl.classList.remove('open');
-  }
-
- 
+  } 
 })

@@ -299,6 +299,7 @@ header .contact-button.open::after {
   left: 0;
   height: 100%;
   width: 100%;
+  background: url(./images/profile_2_var1.png);
   background-size: cover;
   background-position: center;
 }
@@ -313,10 +314,12 @@ header .contact-button.open::after {
 .contact-menu::after {
   content: "";
   position: absolute;
+  background: rgba(76, 140, 157, 0.7);
   width: 100%;
   height: 100%;
   top: 0;
   left: 0;
+  clip-path: polygon(100% 0%, 100% 910%, 0% 100%);
 }
 .contact-menu > * {
   z-index: 50;
@@ -328,13 +331,10 @@ header .contact-button.open::after {
   text-align: center;
 }
 .contact-menu form {
-  position: absolute;
-  display: none;
-  inset: 2;
   padding: 4rem 1.6rem;
   width: 100%;
   overflow: hidden;
-  background: rgba(51, 51, 51, 0.7);
+  background: rgba(51, 51, 51, 0.1);
   border-radius: 5px;
   display: flex;
   flex-direction: column;
@@ -345,25 +345,29 @@ header .contact-button.open::after {
 .contact-menu form::before {
   content: "";
   position: absolute;
-  width: 400px;
-  height: 400px;
-  background-image: conic-gradient(transparent, transparent, transparent, #4C8C9D);
+  width: 850px;
+  height: 850px;
+  background-image: conic-gradient(transparent, transparent, transparent, #9E4C66);
   animation: animate 4s linear infinite;
   overflow: hidden;
+  top: -50%;
+  left: -50%;
 }
 .contact-menu form::after {
   content: "";
   position: absolute;
-  width: 400px;
-  height: 400px;
-  background-image: conic-gradient(transparent, transparent, transparent, #9E4C66);
+  width: 850px;
+  height: 850px;
+  background-image: conic-gradient(transparent, transparent, transparent, #c68a9d);
   animation: animate 4s linear infinite;
   animation-delay: -2s;
   overflow: hidden;
+  left: -50%;
+  top: -50%;
 }
 .contact-menu form span {
   position: absolute;
-  inset: 5px;
+  inset: 3px;
   background: #333;
   border-radius: 5px;
   z-index: 1;
@@ -394,6 +398,9 @@ header .contact-button.open::after {
   gap: 1.6rem;
   z-index: 50;
 }
+.contact-menu .input-wrapper label, .contact-menu .message-wrapper label {
+  font-size: 1.4rem;
+}
 .contact-menu .input-wrapper::before, .contact-menu .message-wrapper::before {
   content: "";
   position: absolute;
@@ -403,16 +410,42 @@ header .contact-button.open::after {
   background: #E8E9EB;
   z-index: 20;
 }
-.contact-menu .input-inner-wrapper {
+.contact-menu .input-inner-wrapper, .contact-menu .message-inner-wrapper {
   position: relative;
-  overflow: hidden;
+}
+.contact-menu .input-inner-wrapper::before, .contact-menu .message-inner-wrapper::before {
+  content: "";
+  position: absolute;
+  background-size: 5000px;
+  background: rgba(255, 255, 255, 0.5);
+  width: 100%;
+  height: 0.5px;
+  top: 100%;
+}
+.contact-menu .input-inner-wrapper::after, .contact-menu .message-inner-wrapper::after {
+  content: "";
+  position: absolute;
+  background: linear-gradient(to right, #4C8C9D, #9E4C66);
+  background-size: 5000px;
+  background-position: 0% 0%;
+  width: 0%;
+  height: 3px;
+  border-radius: 5px;
+  left: 0;
+  top: 100%;
+  transform: translateY(-50%);
+  animation: inputBorderMove 1s ease-in alternate infinite;
+  transition: width 0.3s ease-in;
+}
+.contact-menu .input-inner-wrapper.focused::after, .contact-menu .message-inner-wrapper.focused::after {
+  width: 100%;
 }
 @keyframes inputBorderMove {
   0% {
-    transform: rotate(0deg);
+    background-position: 0% 0%;
   }
   100% {
-    transform: rotate(360deg);
+    background-position: 100% 100%;
   }
 }
 @keyframes inputExpand {
@@ -433,7 +466,6 @@ input, textarea {
   position: relative;
   background: none;
   border: none;
-  border: 1px solid #FFF;
   border-radius: 3px;
   color: #FFF;
   outline: none;
