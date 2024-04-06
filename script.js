@@ -92,8 +92,18 @@ pricingSlideBtnBack.addEventListener('click', () => {
 
 const contactBtn = document.getElementById("contact-button");
 const footerEl = document.getElementById('footer');
+const contactMenuEl = document.getElementById('contact-menu');
+
 
 const contactInputEls = document.querySelectorAll('.contact-input');
+
+const contactHeaderBtn = document.getElementById('contact-header-button');
+
+
+contactBtn.addEventListener('click', () => {
+  contactBtn.classList.add('open');
+  contactMenuEl.classList.add('open');
+})
 
 
 contactInputEls.forEach(input => {
@@ -106,6 +116,10 @@ contactInputEls.forEach(input => {
   } )
 })
 
+contactHeaderBtn.addEventListener('click', () => {
+  contactMenuEl.classList.remove('open');
+  contactBtn.classList.remove('open');
+})
 
 window.addEventListener('scroll', () => {
   let scrolledTo = window.scrollY + window.innerHeight;

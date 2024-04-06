@@ -156,7 +156,7 @@ header .contact-button {
 header .contact-button::before {
   content: "";
   position: absolute;
-  border: 5px solid rgba(76, 140, 157, 0.8);
+  border: 5px solid rgba(43, 79, 88, 0.9);
   top: 0;
   left: 0;
   height: 100%;
@@ -176,12 +176,12 @@ header .contact-button::after {
   top: 0;
   left: 0;
   border-radius: 60px;
-  background: #4C8C9D;
+  background: rgba(43, 79, 88, 0.9);
   transform: scale(0);
   transition: transform 1s ease-in;
 }
 header .contact-button:hover::before {
-  background: #4C8C9D;
+  background: rgba(43, 79, 88, 0.9);
 }
 header .contact-button.open::after {
   transform: scale(40);
@@ -274,10 +274,10 @@ header .contact-button.open::after {
 .contact-menu {
   position: relative;
   filter: blur(10px);
-  background: radial-gradient(#4C8C9D, #333);
+  opacity: 0;
+  visibility: hidden;
   background-position: center center;
   background-size: cover;
-  display: none;
   position: fixed;
   height: 100%;
   width: 100%;
@@ -292,6 +292,7 @@ header .contact-button.open::after {
   gap: 3.2rem;
   padding: 0.8rem;
   flex-direction: column;
+  transition: visibility 0.3s ease-in 1s, opacity 0.3s ease-in 1s;
 }
 .contact-menu::before {
   position: absolute;
@@ -323,8 +324,16 @@ header .contact-button.open::after {
 .contact-menu > * {
   z-index: 50;
 }
-.contact-menu.open {
-  height: 100%;
+.contact-menu .contact-menu-header {
+  position: absolute;
+  height: 70px;
+  width: 100%;
+  top: 0;
+  left: 0;
+  display: flex;
+  align-items: center;
+  justify-content: end;
+  padding: 0 2.4rem;
 }
 .contact-menu h2 {
   text-align: center;
@@ -341,8 +350,16 @@ header .contact-button.open::after {
   gap: 1.6rem;
   z-index: 50;
   backdrop-filter: blur(4px);
-  transform: perspective(1000px) rotateY(5deg) translateY(5px);
+  transform: perspective(1000px) rotateY(5deg) translateY(5px) translateX(-100%);
   animation: moveForm 1s ease-in infinite alternate;
+}
+@keyframes moveInForm {
+  0% {
+    transform: perspective(1000px) rotateY(5deg) translateY(5px) translateX(-100%);
+  }
+  100% {
+    transform: perspective(1000px) rotateY(5deg) translateY(5px) translateX(0%);
+  }
 }
 @keyframes moveForm {
   0% {
@@ -495,6 +512,11 @@ header .contact-button.open::after {
 }
 .contact-menu .contact-button:hover::before {
   transform: translateY(0%);
+}
+.contact-menu.open {
+  height: 100%;
+  opacity: 1;
+  visibility: visible;
 }
 
 @keyframes gradientChange {

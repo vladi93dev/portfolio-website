@@ -194,7 +194,7 @@ header {
     &::before {
       content: "";
       position: absolute;
-      border: 5px solid rgba(76, 140, 157, 0.8);
+      border: 5px solid darken(rgba(76, 140, 157, 0.9), 20%);
       top: 0;
       left: 0;
       height: 100%;
@@ -216,14 +216,15 @@ header {
       left: 0;
       border-radius: 60px;
       // opacity: 0;
-      background: #4C8C9D;
+      background: darken(rgba(76, 140, 157, 0.9), 20%);
       transform: scale(0);
       transition: transform 1s ease-in;
+      
     }
 
     &:hover {
       &::before {
-        background: #4C8C9D;
+        background: darken(rgba(76, 140, 157, 0.9), 20%);
       }
     }
 
@@ -350,11 +351,12 @@ header {
 .contact-menu {
   position: relative;
   filter: blur(10px);
+  opacity: 0;
+  visibility: hidden;
   // background: radial-gradient(#4C8C9D, #333); 
-  background: radial-gradient(#4C8C9D, #333); 
+  // background: radial-gradient(#4C8C9D, #333); 
   background-position: center center;
   background-size: cover;
-  display: none;
   position: fixed;
   height: 100%;
   width: 100%;
@@ -370,6 +372,7 @@ header {
   gap: 3.2rem; 
   padding: 0.8rem; 
   flex-direction: column;
+  transition: visibility 0.3s ease-in 1s, opacity 0.3s ease-in 1s;
   // animation: gradientChange 10s ease-in-out infinite alternate;
   
   
@@ -414,11 +417,23 @@ header {
 
 
 
+  .contact-menu-header {
+    position: absolute;
+    height: 70px;
+    width: 100%;
+    // background: rgba(255, 255, 255, 0.5);
+    top: 0;
+    left: 0;
+    display: flex;
+    align-items: center;
+    justify-content: end;
+    padding: 0 2.4rem;
   
-
-  &.open {
-    height: 100%;
   }
+
+  .contact-header-button {}
+
+  
 
   h2 {
     text-align: center;
@@ -442,9 +457,18 @@ header {
     z-index: 50;
     // transform: skewY(deg)
     backdrop-filter: blur(4px);
-    transform: perspective(1000px) rotateY(5deg) translateY(5px);
+    transform: perspective(1000px) rotateY(5deg) translateY(5px) translateX(-100%);
     animation: moveForm 1s ease-in infinite alternate;
 
+    @keyframes moveInForm {
+        0% {
+          transform: perspective(1000px) rotateY(5deg) translateY(5px) translateX(-100%);
+        }
+
+         100% {
+          transform: perspective(1000px) rotateY(5deg) translateY(5px) translateX(0%);
+         }
+    }
    
     @keyframes moveForm {
       0% {
@@ -455,6 +479,8 @@ header {
         transform: perspective(1000px) rotateY(0deg) translateY(0px);
       }
     }
+
+  
 
     &::before {
       content: "";
@@ -654,6 +680,11 @@ header {
   
   }
 
+  &.open {
+    height: 100%;
+    opacity: 1;
+    visibility: visible;;
+  }
 
 }
 
