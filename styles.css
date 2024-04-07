@@ -350,9 +350,11 @@ header .contact-button:hover::before {
   flex-direction: column;
   gap: 1.6rem;
   z-index: 50;
+  opacity: 0;
+  visibility: hidden;
   backdrop-filter: blur(4px);
   transform: perspective(1000px) rotateY(5deg) translateY(5px) translateX(-100%);
-  animation: moveForm 1s ease-in infinite alternate;
+  transition: opacity 0.5s ease-in 1.5s, visibility 0.5s ease-in 1.5s;
 }
 @keyframes moveInForm {
   0% {
@@ -520,12 +522,18 @@ header .contact-button:hover::before {
   visibility: visible;
   background-color: rgba(43, 79, 88, 0.9);
 }
+.contact-menu.open::after {
+  transform: translateX(0%);
+  transition: transform 0.3s ease-in 0.5s;
+}
 .contact-menu.open h2 {
   transform: translateX(0%);
 }
-.contact-menu.open::after {
-  transform: translateX(0%);
-  transition: transform 0.5s ease-in 1s;
+.contact-menu.open form {
+  transform: perspective(1000px) rotateY(5deg) translateY(5px) translateX(0%);
+  transition: transform 0.5s ease-in 0.8s;
+  opacity: 1;
+  visibility: visible;
 }
 
 @keyframes gradientChange {

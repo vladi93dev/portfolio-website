@@ -372,6 +372,7 @@ header {
   transition: visibility 0.3s ease-in, opacity 0.3s ease-in, background-color 0.5s ease-in;
   // animation: gradientChange 10s ease-in-out infinite alternate;
   
+  
   &::before {
     position: absolute;
     content: "";
@@ -438,15 +439,10 @@ header {
   }
 
   form {
-    // position: absolute;
-    // display: none;
-    // inset: 2;\
     filter: drop-shadow(0px 10px 10px rgba(76, 140, 157, 0.5));
-    // backdrop-filter: drop-shadow(3px);
     padding: 4rem 1.6rem;
     width: 100%;
     overflow: hidden;
-    // height: 300px;
     background: rgba(51, 51, 51, 0.1);
     border-radius: 5px;
     display: flex;
@@ -454,18 +450,22 @@ header {
     gap: 1.6rem;
     z-index: 50;
     // transform: skewY(deg)
+    opacity: 0;
+    visibility: hidden;
     backdrop-filter: blur(4px);
     transform: perspective(1000px) rotateY(5deg) translateY(5px) translateX(-100%);
-    animation: moveForm 1s ease-in infinite alternate;
+    transition: opacity 0.5s ease-in 1.5s, visibility 0.5s ease-in 1.5s;
+    // transition: transform 0.5s ease-in 0.5s;
+    // animation: moveForm 1s ease-in infinite alternate;
 
     @keyframes moveInForm {
-        0% {
-          transform: perspective(1000px) rotateY(5deg) translateY(5px) translateX(-100%);
-        }
+      0% {
+        transform: perspective(1000px) rotateY(5deg) translateY(5px) translateX(-100%);
+      }
 
-         100% {
-          transform: perspective(1000px) rotateY(5deg) translateY(5px) translateX(0%);
-         }
+      100% {
+        transform: perspective(1000px) rotateY(5deg) translateY(5px) translateX(0%);
+      }
     }
    
     @keyframes moveForm {
@@ -583,7 +583,6 @@ header {
       content: "";
       position: absolute;
       background: linear-gradient(to right, #4C8C9D, #9E4C66);
-      // filter: drop-shadow(0px 5px 15px rgba(255, 255, 255, 0.3));
       background-size: 5000px;
       background-position: 0% 0%;
       width: 0%;
@@ -594,7 +593,6 @@ header {
       transform: translateY(-50%);
       animation: inputBorderMove 1s ease-in alternate infinite;
       transition: width 0.3s ease-in;
-
     }
 
     &.focused {
@@ -602,9 +600,6 @@ header {
         width: 100%;
       }
     }
-
-   
-
   }
 
   @keyframes inputBorderMove {
@@ -616,9 +611,6 @@ header {
       background-position: 100% 100%;
     }
   }
-
-
- 
 
   @keyframes inputExpand {
     100% {
@@ -636,11 +628,7 @@ header {
     position: relative;
     z-index: 50;
     max-width: 150px;
-    
-    // border-radius: 0;
-    // background: #fff;
     backdrop-filter: blur(5px);
-    // background: rgba(51, 51, 51, 0.7);
     border-color: #4C8C9D;
     color: #4C8C9D;
     overflow: hidden;
@@ -665,15 +653,12 @@ header {
       clip-path: polygon(100% 100%, 0% 100%, 0% 0%);
       transition: transform 0.2s ease-in;
       // display: block;
-
       z-index: -1;
     }
 
     &:hover::before {
       transform: translateY(0%);
     }
-    
-  
   }
 
   &.open {
@@ -682,17 +667,22 @@ header {
     visibility: visible;
     background-color: darken(rgba(76, 140, 157, 0.9), 20%);
 
+    &::after {
+      transform: translateX(0%);
+      transition: transform 0.3s ease-in 0.5s;
+    }
+    
     h2 {
       transform: translateX(0%);
     }
 
-    &::after {
-      transform: translateX(0%);
-      transition: transform 0.5s ease-in 1s;
-    }
-    
+    form {
+      transform: perspective(1000px) rotateY(5deg) translateY(5px) translateX(0%);
+      transition: transform 0.5s ease-in 0.8s;
+      opacity: 1;
+      visibility: visible;
+    } 
   }
-
 }
 
 
@@ -706,13 +696,10 @@ input, textarea {
   position: relative;
   background: none;
   border: none;
-  // border-bottom: 1px solid #FFF;
   border-radius: 3px;
   color: #FFF;
   outline: none;
   padding: 1.6rem 0;
-
-  
 }
 
 input {
@@ -744,7 +731,6 @@ textarea {
   transform: scale(0);
   transition: transform 1s ease-in, opacity 0.2s ease-in, visibility 0.2s ease-in;
   z-index: 50;
-
 }
 
 
@@ -755,7 +741,6 @@ textarea {
   transition: transform 1s ease-in 0.1s;
 
 }
-
 
 @keyframes scale {
   50% {
@@ -775,8 +760,6 @@ textarea {
     opacity: 1;
   }
 }
-
-
 
 // HERO
 
@@ -809,7 +792,6 @@ textarea {
     z-index: 0;
   }
 
-
   .text-wrapper {
     flex: 1;
     display: flex;
@@ -829,8 +811,6 @@ textarea {
     textOpacity 1s ease-in forwards;
 
     &.name {
-      // color: rgba(76, 140, 157, 0.7);
-      // text-shadow: 0px 3px 0px #4C8C9D;
       background-color:#4C8C9D;
       background-image: linear-gradient(45deg, $color-main, darken($color-main, 20%));
       background-size: 100%;
@@ -860,9 +840,6 @@ textarea {
     }
   }
 
-
-  
-
   .button-wrapper {
     height: 50px;
 
@@ -890,11 +867,7 @@ textarea {
       bottom: 0;
       left: 0;
       background: #4C8C9D;
-    }
-
-    &:hover::before {
-      // width: 100%;
-    }
+    }    
   }
 
   i {
@@ -975,8 +948,6 @@ textarea {
     }
   
   }
-  
-
 
   .skill {
     min-height: 200px;
@@ -1100,14 +1071,9 @@ textarea {
       position: absolute;
       background: #333;
       inset: 5px;
-    
-
       border-radius: 100%; 
-      
     }
-
   }
-
 
   .title {
     text-align: center;
@@ -1173,8 +1139,6 @@ textarea {
   
   }
 
-
-
   .project {
     text-align: center;
     perspective: 1000px;
@@ -1182,6 +1146,7 @@ textarea {
     display: flex;
     flex-direction: column;
     gap: 1.6rem;
+
     &:hover {
       .video-wrapper {
         .project-description {
@@ -1196,8 +1161,7 @@ textarea {
   
           .text {
             transform: translateX(0%);
-            transition: transform 0.5s ease-in 0.3s;
-  
+            transition: transform 0.5s ease-in 0.3s;  
           }
           
           .button-wrapper {
@@ -1216,10 +1180,7 @@ textarea {
           left: 0;
           bottom: 0;
           right: 0;
-          z-index: 50;
-          
-        
-        
+          z-index: 50;        
         }
       }
   
@@ -1290,11 +1251,8 @@ textarea {
           top: 0;
           left: 0;
           transition: opacity 0.5s ease-in;
-        
         }
-        
-
-
+      
         .title {
           transform: translateX(-100%) scale(0.5);
           transition: transform 0.5s ease-in 0.1s;
@@ -1314,9 +1272,7 @@ textarea {
 
       }
     }
-
     
-
     video {
       object-fit: cover;
       flex: 1;
@@ -1333,9 +1289,6 @@ textarea {
       }
     }
   }
-
-  
-
 
   .pricing {
     width: 100%;
@@ -1371,9 +1324,7 @@ textarea {
       padding-top: 6.2rem;
       // display: flex;
       // overflow: auto;
-      position: relative;
-  
-    
+      position: relative;    
     }
 
     .pricing-slide-button {
@@ -1456,7 +1407,6 @@ textarea {
         }
       }
       .bottom {
-       
         display: flex;
         flex-direction: column;
         padding: 1.6rem;
@@ -1509,9 +1459,7 @@ textarea {
 
           &:hover::before {
             width: 100%;
-          }
-          
-          
+          }      
         }
       }
 
@@ -1697,6 +1645,7 @@ footer {
       border-radius: 100%;
       align-items: center;
       transform: translateY(-10px);
+      
       svg {
         height: 70px;
         animation: scaleIcon 0.7s ease-in infinite alternate;
