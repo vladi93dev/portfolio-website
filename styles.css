@@ -183,9 +183,6 @@ header .contact-button::after {
 header .contact-button:hover::before {
   background: rgba(43, 79, 88, 0.9);
 }
-header .contact-button.open::after {
-  transform: scale(40);
-}
 
 @keyframes gradientShift {
   100% {
@@ -276,6 +273,7 @@ header .contact-button.open::after {
   filter: blur(10px);
   opacity: 0;
   visibility: hidden;
+  background-color: transparent;
   background-position: center center;
   background-size: cover;
   position: fixed;
@@ -292,7 +290,7 @@ header .contact-button.open::after {
   gap: 3.2rem;
   padding: 0.8rem;
   flex-direction: column;
-  transition: visibility 0.3s ease-in 1s, opacity 0.3s ease-in 1s;
+  transition: visibility 0.3s ease-in, opacity 0.3s ease-in, background-color 0.5s ease-in;
 }
 .contact-menu::before {
   position: absolute;
@@ -320,6 +318,7 @@ header .contact-button.open::after {
   top: 0;
   left: 0;
   clip-path: polygon(100% 0%, 100% 100%, 0% 80%);
+  transform: translateX(100%);
 }
 .contact-menu > * {
   z-index: 50;
@@ -337,6 +336,8 @@ header .contact-button.open::after {
 }
 .contact-menu h2 {
   text-align: center;
+  transform: translateX(-100%);
+  transition: transform 0.5s ease-in;
 }
 .contact-menu form {
   filter: drop-shadow(0px 10px 10px rgba(76, 140, 157, 0.5));
@@ -517,6 +518,14 @@ header .contact-button.open::after {
   height: 100%;
   opacity: 1;
   visibility: visible;
+  background-color: rgba(43, 79, 88, 0.9);
+}
+.contact-menu.open h2 {
+  transform: translateX(0%);
+}
+.contact-menu.open::after {
+  transform: translateX(0%);
+  transition: transform 0.5s ease-in 1s;
 }
 
 @keyframes gradientChange {
