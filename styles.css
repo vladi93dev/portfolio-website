@@ -273,7 +273,6 @@ header .contact-button:hover::before {
   filter: blur(10px);
   opacity: 0;
   visibility: hidden;
-  background-color: transparent;
   background-position: center center;
   background-size: cover;
   position: fixed;
@@ -333,6 +332,39 @@ header .contact-button:hover::before {
   align-items: center;
   justify-content: end;
   padding: 0 2.4rem;
+}
+.contact-menu .contact-header-button {
+  color: #fff;
+  border: none;
+  font-size: 2rem;
+  position: relative;
+  transform: translateX(-120px);
+}
+.contact-menu .contact-header-button::before {
+  content: "";
+  position: absolute;
+  border: 5px solid rgba(153, 153, 153, 0.3);
+  top: 50%;
+  left: 0%;
+  height: 30px;
+  width: 30px;
+  border-radius: 100px;
+  transform: translateY(-50%) translateX(5px) scale(0.7);
+  z-index: -1;
+  opacity: 1;
+  transition: background 0.3s ease-in;
+  animation: scaleBorder2 1s infinite alternate;
+}
+.contact-menu .contact-header-button:hover::before {
+  background: rgba(153, 153, 153, 0.3);
+}
+@keyframes scaleBorder2 {
+  0% {
+    transform: translateY(-50%) translateX(5px) scale(0.7);
+  }
+  100% {
+    transform: translateY(-50%) translateX(5px) scale(1);
+  }
 }
 .contact-menu h2 {
   text-align: center;
@@ -520,7 +552,6 @@ header .contact-button:hover::before {
   height: 100%;
   opacity: 1;
   visibility: visible;
-  background-color: rgba(43, 79, 88, 0.9);
 }
 .contact-menu.open::after {
   transform: translateX(0%);
