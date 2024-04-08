@@ -152,6 +152,8 @@ header .contact-button {
   font-size: 2rem;
   position: relative;
   box-shadow: 0px 0px 0px 3px transparent;
+  opacity: 0;
+  visibility: hidden;
 }
 header .contact-button::before {
   content: "";
@@ -182,6 +184,10 @@ header .contact-button::after {
 }
 header .contact-button:hover::before {
   background: rgba(43, 79, 88, 0.9);
+}
+header .contact-button.show {
+  opacity: 1;
+  visibility: visible;
 }
 
 @keyframes gradientShift {
@@ -273,6 +279,7 @@ header .contact-button:hover::before {
   filter: blur(10px);
   opacity: 0;
   visibility: hidden;
+  background-color: rgba(43, 79, 88, 0.9);
   background-position: center center;
   background-size: cover;
   position: fixed;
@@ -338,7 +345,6 @@ header .contact-button:hover::before {
   border: none;
   font-size: 2rem;
   position: relative;
-  transform: translateX(-120px);
 }
 .contact-menu .contact-header-button::before {
   content: "";
@@ -346,8 +352,8 @@ header .contact-button:hover::before {
   border: 5px solid rgba(153, 153, 153, 0.3);
   top: 50%;
   left: 0%;
-  height: 30px;
-  width: 30px;
+  height: 35px;
+  width: 35px;
   border-radius: 100px;
   transform: translateY(-50%) translateX(5px) scale(0.7);
   z-index: -1;
@@ -385,7 +391,7 @@ header .contact-button:hover::before {
   opacity: 0;
   visibility: hidden;
   backdrop-filter: blur(4px);
-  transform: perspective(1000px) rotateY(5deg) translateY(5px) translateX(-100%);
+  transform: perspective(1000px) rotateY(5deg) translateY(5px) translateX(calc(-100% - 0.8rem));
   transition: opacity 0.5s ease-in 1.5s, visibility 0.5s ease-in 1.5s;
 }
 @keyframes moveInForm {
@@ -562,7 +568,7 @@ header .contact-button:hover::before {
 }
 .contact-menu.open form {
   transform: perspective(1000px) rotateY(5deg) translateY(5px) translateX(0%);
-  transition: transform 0.5s ease-in 0.8s;
+  transition: transform 0.5s ease-in 0.6s;
   opacity: 1;
   visibility: visible;
 }

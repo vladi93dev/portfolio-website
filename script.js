@@ -99,9 +99,11 @@ const contactInputEls = document.querySelectorAll('.contact-input');
 
 const contactHeaderBtn = document.getElementById('contact-header-button');
 
+let isContactPage = false;
+
 
 contactBtn.addEventListener('click', () => {
-  contactBtn.classList.add('open');
+  contactBtn.classList.remove('show');
   contactMenuEl.classList.add('open');
 })
 
@@ -118,7 +120,7 @@ contactInputEls.forEach(input => {
 
 contactHeaderBtn.addEventListener('click', () => {
   contactMenuEl.classList.remove('open');
-  contactBtn.classList.remove('open');
+  contactBtn.classList.add('show');
 })
 
 window.addEventListener('scroll', () => {

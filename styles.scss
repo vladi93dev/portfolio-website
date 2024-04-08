@@ -190,6 +190,8 @@ header {
     position: relative;
     // overflow: hidden;
     box-shadow: 0px 0px 0px 3px transparent;
+    opacity: 0;
+    visibility: hidden;
     
     &::before {
       content: "";
@@ -228,9 +230,10 @@ header {
       }
     }
 
-    // &.open {
-  
-    // }
+    &.show {
+      opacity: 1;
+      visibility: visible;
+    }
   }
 }
 
@@ -350,7 +353,7 @@ header {
   visibility: hidden;
   // background: radial-gradient(#4C8C9D, #333); 
   // background: radial-gradient(#4C8C9D, #333); 
-  // background-color: darken(rgba(76, 140, 157, 0.9), 20%);
+  background-color: darken(rgba(76, 140, 157, 0.9), 20%);
   // background-color: transparent;
   background-position: center center;
   background-size: cover;
@@ -434,7 +437,8 @@ header {
     border: none;
     font-size: 2rem;
     position: relative;
-    transform: translateX(-120px);
+    // transform: translateX(-120px);
+    
 
     &::before {
       content: "";
@@ -442,8 +446,8 @@ header {
       border: 5px solid rgba(153, 153, 153, 0.3);
       top: 50%;
       left: 0%;
-      height: 30px;
-      width: 30px;
+      height: 35px;
+      width: 35px;
       border-radius: 100px;
       transform: translateY(-50%) translateX(5px) scale(0.7);
       // transform: scale(0.7) translateY(100%);
@@ -451,7 +455,6 @@ header {
       opacity: 1;
       transition: background 0.3s ease-in;
       animation: scaleBorder2 1s infinite alternate;
-        //  animation: scaleBorder 1s infinite alternate;
     
     
       }
@@ -494,7 +497,7 @@ header {
     opacity: 0;
     visibility: hidden;
     backdrop-filter: blur(4px);
-    transform: perspective(1000px) rotateY(5deg) translateY(5px) translateX(-100%);
+    transform: perspective(1000px) rotateY(5deg) translateY(5px) translateX(calc(-100% - 0.8rem));
     transition: opacity 0.5s ease-in 1.5s, visibility 0.5s ease-in 1.5s;
     // transition: transform 0.5s ease-in 0.5s;
     // animation: moveForm 1s ease-in infinite alternate;
@@ -719,7 +722,7 @@ header {
 
     form {
       transform: perspective(1000px) rotateY(5deg) translateY(5px) translateX(0%);
-      transition: transform 0.5s ease-in 0.8s;
+      transition: transform 0.5s ease-in 0.6s;
       opacity: 1;
       visibility: visible;
     } 
