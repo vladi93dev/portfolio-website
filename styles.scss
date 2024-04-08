@@ -454,7 +454,8 @@ header {
       z-index: -1;
       opacity: 1;
       transition: background 0.3s ease-in;
-      animation: scaleBorder2 1s infinite alternate;
+      // animation: scaleBorder2 1s infinite alternate;
+         animation: scaleBorder2 1s infinite alternate;
     
     
       }
