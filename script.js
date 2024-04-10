@@ -136,3 +136,46 @@ window.addEventListener('scroll', () => {
     footerEl.classList.remove('open');
   } 
 })
+
+
+// SKILLS SECTION
+const skillSectionEls = document.querySelectorAll('.skill');
+const skillPanelEls = document.querySelectorAll('.skill-panel');
+
+
+let currentSkill;
+
+skillSectionEls.forEach(skillEl => {
+  skillEl.addEventListener('click', (e) => {
+    const activeSkillEl = document.querySelector('.skill.active');
+
+    if(activeSkillEl) {
+      activeSkillEl.classList.remove('active');
+    }
+    
+    
+    e.target.closest('.skill').classList.add('active');
+    
+    currentSkill = e.target.closest('.skill').id;
+  
+    let seconds = 0;
+
+    for(let i = 0; i < skillSectionEls.length; i++) {
+      setTimeout(() => {
+        skillSectionEls[i].classList.add('colored', 'hidden');
+        
+      }, seconds);
+
+      seconds+= 50; 
+    }
+
+    skillPanelEls.forEach(skillPanelEl => {
+      if(skillPanelEl.dataset['panel'] === currentSkill) {
+        skillPanelEl.classList.add('active');
+      }
+    })
+  })
+
+  
+  
+})
