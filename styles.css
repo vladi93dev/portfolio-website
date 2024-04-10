@@ -791,9 +791,9 @@ textarea {
   height: 130px;
   background: #4C8C9D;
   border-radius: 3px;
-  transform: persepective(100px) translateY(-3px) translateZ(30px);
+  transform: translate(0, 0) scale(1);
   animation: moveSkill 1s ease-in infinite alternate;
-  transition: background 0.5s ease-in, opacity 0.5s ease-in 1s;
+  transition: background 0.5s ease-in, opacity 0.5s ease-in 1s, transform 0.5s ease-in;
   cursor: pointer;
   opacity: 1;
 }
@@ -827,6 +827,15 @@ textarea {
 .skills .skill:hover {
   background: #eec373;
   z-index: 50;
+  animation: animateCards 0.5s ease-in infinite alternate;
+}
+@keyframes animateCards {
+  0% {
+    transform: tranlate(0, 0px);
+  }
+  100% {
+    transform: translate(0, 10px);
+  }
 }
 .skills .skill.hidden {
   opacity: 0;
