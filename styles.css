@@ -769,7 +769,7 @@ textarea {
   flex-direction: column;
   align-items: center;
   height: auto;
-  min-height: 500px;
+  height: 100%;
   width: 100%;
   padding: 4rem 0rem;
 }
@@ -778,6 +778,8 @@ textarea {
 }
 .skills .skill-container {
   width: 100%;
+  height: 100%;
+  position: relative;
 }
 .skills .skill-wrapper {
   position: relative;
@@ -795,7 +797,6 @@ textarea {
   animation: moveSkill 1s ease-in infinite alternate;
   transition: background 0.5s ease-in, opacity 0.5s ease-in 1s, transform 0.5s ease-in;
   cursor: pointer;
-  opacity: 1;
 }
 .skills .skill:nth-of-type(1).colored {
   background: #f9eace;
@@ -854,16 +855,57 @@ textarea {
     transform: persepective(100px) translateY(0px) translateZ(30px);
   }
 }
-.skills .skill-panel {
+.skills .skill-panel-wrapper {
   position: absolute;
-  width: 100%;
   height: 100%;
-  background: transparent;
+  width: 100%;
+  padding: 0.8rem;
+  top: 0;
+  left: 0;
+}
+.skills .skill-panel {
+  position: relative;
   opacity: 0;
-  transition: opacity 0.5s ease-in 1s;
+  height: 100%;
+  top: 0;
+  visibility: hidden;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  text-align: center;
+  gap: 1.6rem;
+  transition: opacity 0.5s ease-in 2s;
 }
 .skills .skill-panel.active {
   opacity: 1;
+  visibility: visible;
+}
+.skills .skill-panel svg {
+  height: 150px;
+}
+.skills .skill-panel svg path {
+  fill: transparent;
+  stroke-width: 0.3px;
+  stroke: #fff;
+  stroke-dasharray: 139.310333252;
+  stroke-dashoffset: 139.310333252;
+  animation: draw 1.5s ease-in forwards 3.5s, fill 1.5s ease-in forwards 5s;
+}
+@keyframes draw {
+  0% {
+    stroke-dashoffset: 139.310333252;
+  }
+  100% {
+    stroke-dashoffset: 0;
+  }
+}
+@keyframes fill {
+  0% {
+    fill: transparent;
+  }
+  100% {
+    fill: #fff;
+  }
 }
 .skills .outer-icon-wrapper {
   overflow: hidden;
@@ -906,7 +948,7 @@ textarea {
 }
 .skills svg {
   z-index: 5;
-  fill: #fff;
+  fill: transparent;
   height: 65px;
 }
 

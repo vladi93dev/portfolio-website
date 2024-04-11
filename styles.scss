@@ -964,7 +964,8 @@ textarea {
   flex-direction: column;
   align-items: center;
   height: auto;
-  min-height: 500px;
+  // min-height: 500px;
+  height: 100%;
   width: 100%;
   padding: 4rem  0rem;
 
@@ -974,6 +975,8 @@ textarea {
 
   .skill-container {
     width: 100%;
+    height: 100%;
+    position: relative;
   }
 
   .skill-wrapper {
@@ -994,11 +997,19 @@ textarea {
     animation: moveSkill 1s ease-in infinite alternate;
     transition: background 0.5s ease-in, opacity 0.5s ease-in 1s, transform 0.5s ease-in;
     cursor: pointer;
-    opacity: 1;
+    // opacity: 0;
 
+    svg {
+      path {}
+    }
+
+    
     &:nth-of-type(1) {
+      
+      
       &.colored {
         background: lighten(#EEC373, 20%);
+        
         
       }
     }
@@ -1109,19 +1120,74 @@ textarea {
     }
   }
 
-  .skill-panel {
+  .skill-panel-wrapper {
     position: absolute;
-    width: 100%;
     height: 100%;
-    background: transparent;
+    width: 100%;
+    padding: 0.8rem;
+    top: 0;
+    left: 0;
+  }
+
+  .skill-panel {
+    position: relative;
     opacity: 0;
-    transition: opacity 0.5s ease-in 1s;
+    height: 100%;
+    top: 0;
+    visibility: hidden;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    text-align: center;
+    gap: 1.6rem;
+    transition: opacity 0.5s ease-in 2s;
 
     &.active {
       opacity: 1;
+      visibility: visible;
+    }
+
+    svg {
+      // position: absolute;
+      height: 150px;
+      // width: 150px;
+      // object-fit: cover;
+      path {
+        // height: 150px;
+        // width: 150px;
+        fill: transparent;
+        stroke-width: 0.3px;
+        stroke: #fff;
+        stroke-dasharray: 139.31033325195312;
+        stroke-dashoffset: 139.31033325195312;
+        
+        animation: draw 1.5s ease-in forwards 3.5s, fill 1.5s ease-in forwards 5s;
+      }
+    }
+
+    @keyframes draw {
+      0% {
+        stroke-dashoffset:  139.31033325195312;
+      }
+
+      100% {
+        stroke-dashoffset: 0;
+      }
+    }
+
+    @keyframes fill {
+      0% {
+        fill: transparent;
+      }
+
+      100% {
+        fill: #fff;
+      }
     }
 
   }
+
+
   
 
   .outer-icon-wrapper {
@@ -1175,11 +1241,16 @@ textarea {
 
   svg {
     z-index: 5;
-    fill: #fff;
+    fill: transparent;
     height: 65px;
+
+   
+   
+    
     // object-fit: cover;
     // transform: scale(0.8);
   }
+  
 }
 
 .projects {
