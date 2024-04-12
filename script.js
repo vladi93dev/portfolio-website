@@ -168,20 +168,23 @@ skillSectionEls.forEach(skillEl => {
           skillSectionEls[i].classList.add('colored', 'hidden');
 
           skillSectionEls[i].addEventListener('transitionend', () => {
-            console.log('ended transition');
+            skillPanelEls.forEach(skillPanel => {
+              if(skillPanel.dataset.panel === currentSkill) {
+                skillPanel.classList.add('active');
+                // skillPanel.classList.add('active');
+                
+              }
+            })
+        
           })    
         }
     
       }, seconds);
 
-      seconds+= 500; 
+      seconds += 50; 
     }
 
-    skillPanelEls.forEach(skillPanelEl => {
-      if(skillPanelEl.dataset['panel'] === currentSkill) {
-        skillPanelEl.classList.add('active');
-      }
-    })
+    
   })
 
   

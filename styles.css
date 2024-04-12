@@ -795,8 +795,9 @@ textarea {
   border-radius: 3px;
   transform: translate(0, 0) scale(1);
   animation: moveSkill 1s ease-in infinite alternate;
-  transition: background 3.5s ease-in;
+  transition: background 0.5s ease-in, opacity 0.5s ease-in, transform 0.5s ease-in;
   cursor: pointer;
+  opacity: 1;
 }
 .skills .skill:nth-of-type(1).colored {
   background: #f9eace;
@@ -837,6 +838,9 @@ textarea {
   100% {
     transform: translate(0, 10px);
   }
+}
+.skills .skill.hidden {
+  opacity: 0;
 }
 .skills .skill svg {
   position: absolute;
