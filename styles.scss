@@ -995,7 +995,8 @@ textarea {
     border-radius: 3px;
     transform: translate(0, 0) scale(1);
     animation: moveSkill 1s ease-in infinite alternate;
-    transition: background 0.5s ease-in, opacity 0.5s ease-in 1s, transform 0.5s ease-in;
+    // transition: background 0.5s ease-in, opacity 0.5s ease-in 1s, transform 0.5s ease-in;
+    transition: background 3.5s ease-in;
     cursor: pointer;
     // opacity: 0;
 
@@ -1097,7 +1098,7 @@ textarea {
   
 
     &.hidden {
-      opacity: 0;
+      // opacity: 0;
     }
 
     svg {
@@ -1140,7 +1141,7 @@ textarea {
     justify-content: center;
     text-align: center;
     gap: 1.6rem;
-    transition: opacity 0.5s ease-in 2s;
+    // transition: opacity 0.5s ease-in 2s;
 
     &.active {
       opacity: 1;

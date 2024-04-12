@@ -162,11 +162,19 @@ skillSectionEls.forEach(skillEl => {
 
     for(let i = 0; i < skillSectionEls.length; i++) {
       setTimeout(() => {
-        skillSectionEls[i].classList.add('colored', 'hidden');
-        
+        if(i < skillSectionEls.length - 1) {
+          skillSectionEls[i].classList.add('colored', 'hidden');
+        } else {
+          skillSectionEls[i].classList.add('colored', 'hidden');
+
+          skillSectionEls[i].addEventListener('transitionend', () => {
+            console.log('ended transition');
+          })    
+        }
+    
       }, seconds);
 
-      seconds+= 50; 
+      seconds+= 500; 
     }
 
     skillPanelEls.forEach(skillPanelEl => {

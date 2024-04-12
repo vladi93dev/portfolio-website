@@ -795,7 +795,7 @@ textarea {
   border-radius: 3px;
   transform: translate(0, 0) scale(1);
   animation: moveSkill 1s ease-in infinite alternate;
-  transition: background 0.5s ease-in, opacity 0.5s ease-in 1s, transform 0.5s ease-in;
+  transition: background 3.5s ease-in;
   cursor: pointer;
 }
 .skills .skill:nth-of-type(1).colored {
@@ -838,9 +838,6 @@ textarea {
     transform: translate(0, 10px);
   }
 }
-.skills .skill.hidden {
-  opacity: 0;
-}
 .skills .skill svg {
   position: absolute;
   top: 50%;
@@ -874,7 +871,6 @@ textarea {
   justify-content: center;
   text-align: center;
   gap: 1.6rem;
-  transition: opacity 0.5s ease-in 2s;
 }
 .skills .skill-panel.active {
   opacity: 1;
