@@ -171,8 +171,47 @@ skillSectionEls.forEach(skillEl => {
             skillPanelEls.forEach(skillPanel => {
               if(skillPanel.dataset.panel === currentSkill) {
                 skillPanel.classList.add('active');
-                // skillPanel.classList.add('active');
-                
+
+                const svgPathEl = skillPanel.querySelector('svg > path');
+
+                svgPathEl.animate([
+                  { strokeDashoffset: 0 }
+                ], {
+                  duration: 2000,
+                  easing: "ease-in",
+                  fill: "forwards"
+                });
+
+                svgPathEl.animate([
+                  { fill: "#FFFFFF" }
+                ], {
+                  duration: 1500,
+                  easing: "ease-in",
+                  fill: "forwards",
+                  delay: 1000
+                })
+
+                const skillPanelTitleEl = skillPanel.querySelector('.skill-panel-title');
+
+                skillPanelTitleEl.animate([
+                  { transform: "translateY(0%)" }
+                ], {
+                  duration: 500,
+                  easing: "ease-in",
+                  fill: "forwards"
+                });
+
+                const skillPanelTextEl = skillPanel.querySelector('.skill-panel-text');
+
+                skillPanelTextEl.animate([
+                  { transform: "translateY(0%)" },
+                ], {
+                  duration: 500,
+                  easing: "ease-in",
+                  fill: "forwards",
+                  delay: 500
+                });
+
               }
             })
         

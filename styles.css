@@ -880,16 +880,15 @@ textarea {
   opacity: 1;
   visibility: visible;
 }
-.skills .skill-panel svg {
+.skills .skill-panel:nth-of-type(1) svg {
   height: 150px;
 }
-.skills .skill-panel svg path {
+.skills .skill-panel:nth-of-type(1) svg path {
   fill: transparent;
   stroke-width: 0.3px;
   stroke: #fff;
   stroke-dasharray: 139.310333252;
   stroke-dashoffset: 139.310333252;
-  animation: draw 1.5s ease-in forwards 3.5s, fill 1.5s ease-in forwards 5s;
 }
 @keyframes draw {
   0% {
@@ -906,6 +905,16 @@ textarea {
   100% {
     fill: #fff;
   }
+}
+.skills .skill-panel .skill-panel-title-wrapper,
+.skills .skill-panel .skill-panel-text-wrapper {
+  overflow: hidden;
+}
+.skills .skill-panel .skill-panel-title {
+  transform: translateY(100%);
+}
+.skills .skill-panel .skill-panel-text {
+  transform: translateY(100%);
 }
 .skills .outer-icon-wrapper {
   overflow: hidden;
