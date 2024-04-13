@@ -220,7 +220,7 @@ skillSectionEls.forEach(skillEl => {
     
       }, seconds);
 
-      seconds += 50; 
+      seconds += 200; 
     }
 
     

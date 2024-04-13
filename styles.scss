@@ -1000,18 +1000,23 @@ textarea {
     cursor: pointer;
     opacity: 1;
 
+    svg {
+      width: 100px;
+      path {
+        // width: 1p;
+        fill: #FFF;
+        // width: 500px;
+      }
+    }
+
     // svg {
     //   path {}
     // }
 
     
     &:nth-of-type(1) {
-      
-      
       &.colored {
         background: lighten(#EEC373, 20%);
-        
-        
       }
     }
 
@@ -1131,7 +1136,7 @@ textarea {
   }
 
   .skill-panel {
-    position: relative;
+    position: absolute;
     opacity: 0;
     height: 100%;
     top: 0;
@@ -1148,12 +1153,17 @@ textarea {
       visibility: visible;
     }
 
+    svg {
+      height: 150px;
+      path {
+        // fill: #fff;
+        stroke: #fff;
+        // stroke-width: 1px;
+      }
+    }
+
     &:nth-of-type(1) {
       svg {
-        // position: absolute;
-        height: 150px;
-        // width: 150px;
-        // object-fit: cover;
         path {
           // height: 150px;
           // width: 150px;
@@ -1168,7 +1178,37 @@ textarea {
       }
     }
 
-    
+    &:nth-of-type(2) {
+      svg {
+        path {
+          stroke-width: 0.3px;
+          stroke-dasharray: 136.81024169921875;
+          stroke-dashoffset: 136.81024169921875;
+        }
+      }
+    }
+
+    &:nth-of-type(3) {
+      svg {
+        path {
+          stroke-width: 0.3px;
+          stroke-dasharray: 144.73126220703125;
+          stroke-dashoffset: 144.73126220703125;
+        }
+      }
+    }
+
+    &:nth-of-type(4) {
+      svg {
+        path {
+         
+          stroke-width: 0.3px;
+          stroke-dasharray: 402.6604919433594;
+          stroke-dashoffset: 402.6604919433594;
+        }
+      }
+    }
+
 
     @keyframes draw {
       0% {
@@ -1197,6 +1237,8 @@ textarea {
 
     .skill-panel-title {
       transform: translateY(100%);
+      font-size: 5rem;
+      
     }
 
     .skill-panel-text {
