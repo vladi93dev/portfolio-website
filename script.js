@@ -163,11 +163,16 @@ skillSectionEls.forEach(skillEl => {
     for(let i = 0; i < skillSectionEls.length; i++) {
       setTimeout(() => {
         if(i < skillSectionEls.length - 1) {
-          skillSectionEls[i].classList.add('colored', 'hidden');
+          skillSectionEls[i].classList.add('colored');
         } else {
-          skillSectionEls[i].classList.add('colored', 'hidden');
+          skillSectionEls[i].classList.add('colored');
 
           skillSectionEls[i].addEventListener('transitionend', () => {
+            skillSectionEls.forEach((skill) => {
+              skill.classList.add('hidden');
+            });
+
+
             skillPanelEls.forEach(skillPanel => {
               if(skillPanel.dataset.panel === currentSkill) {
                 skillPanel.classList.add('active');
@@ -179,7 +184,8 @@ skillSectionEls.forEach(skillEl => {
                 ], {
                   duration: 2000,
                   easing: "ease-in",
-                  fill: "forwards"
+                  fill: "forwards",
+                  delay: 50
                 });
 
                 svgPathEl.animate([
@@ -220,7 +226,7 @@ skillSectionEls.forEach(skillEl => {
     
       }, seconds);
 
-      seconds += 200; 
+      seconds += 100; 
     }
 
     
