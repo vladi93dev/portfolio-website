@@ -141,6 +141,7 @@ window.addEventListener('scroll', () => {
 // SKILLS SECTION
 const skillSectionEls = document.querySelectorAll('.skill');
 const skillPanelEls = document.querySelectorAll('.skill-panel');
+const skillPanelWrapperEl = document.querySelector('.skill-panel-wrapper');
 
 
 let currentSkill;
@@ -170,6 +171,7 @@ skillSectionEls.forEach(skillEl => {
           skillSectionEls[i].addEventListener('transitionend', () => {
             skillSectionEls.forEach((skill) => {
               skill.classList.add('hidden');
+              skillPanelWrapperEl.classList.add('show');
             });
 
 
