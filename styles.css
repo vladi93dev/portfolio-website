@@ -796,9 +796,10 @@ textarea {
   border-radius: 3px;
   transform: translate(0, 0) scale(1);
   animation: moveSkill 1s ease-in infinite alternate;
-  transition: background 0.5s ease-in, opacity 0.5s ease-in, transform 0.5s ease-in;
+  transition: background 0.5s ease-in, opacity 0.5s ease-in, visibility 0.5s ease-in, transform 0.5s ease-in;
   cursor: pointer;
   opacity: 1;
+  visibility: visible;
 }
 .skills .skill svg {
   width: 100px;
@@ -848,6 +849,7 @@ textarea {
 }
 .skills .skill.hidden {
   opacity: 0;
+  visibility: hidden;
 }
 .skills .skill svg {
   position: absolute;
@@ -865,14 +867,17 @@ textarea {
 }
 .skills .skill-panel-wrapper {
   opacity: 0;
+  visibility: hidden;
   position: absolute;
   height: 100%;
   width: 100%;
   padding: 0.8rem;
   top: 0;
   left: 0;
+  transition: opacity 0.5s ease-in, visibility 0.5s ease-in;
 }
 .skills .skill-panel-wrapper.show {
+  visibility: visible;
   opacity: 1;
 }
 .skills .skill-panel-close {
@@ -881,6 +886,7 @@ textarea {
   left: 50%;
   transform: translateX(-50%);
   border: none;
+  z-index: 10;
 }
 .skills .skill-panel-close svg {
   width: 30px;
@@ -908,6 +914,7 @@ textarea {
   justify-content: center;
   text-align: center;
   gap: 1.6rem;
+  transition: opacity 0.5s ease-in, visibility 0.5s ease-in;
 }
 .skills .skill-panel.active {
   opacity: 1;

@@ -142,12 +142,16 @@ window.addEventListener('scroll', () => {
 const skillSectionEls = document.querySelectorAll('.skill');
 const skillPanelEls = document.querySelectorAll('.skill-panel');
 const skillPanelWrapperEl = document.querySelector('.skill-panel-wrapper');
+const skillPanelCloseBtn = document.getElementById('skill-panel-close');
 
+let transitionFlag = false;
 
 let currentSkill;
 
 skillSectionEls.forEach(skillEl => {
   skillEl.addEventListener('click', (e) => {
+    transitionFlag = true;
+
     const activeSkillEl = document.querySelector('.skill.active');
 
     if(activeSkillEl) {
@@ -169,71 +173,90 @@ skillSectionEls.forEach(skillEl => {
           skillSectionEls[i].classList.add('colored');
 
           skillSectionEls[i].addEventListener('transitionend', () => {
-            skillSectionEls.forEach((skill) => {
-              skill.classList.add('hidden');
-              skillPanelWrapperEl.classList.add('show');
-            });
+            if(transitionFlag){
+              skillSectionEls.forEach((skill) => {
+                skill.classList.add('hidden');
+                skillPanelWrapperEl.classList.add('show');
+
+                
+              });
 
 
-            skillPanelEls.forEach(skillPanel => {
-              if(skillPanel.dataset.panel === currentSkill) {
-                skillPanel.classList.add('active');
+              skillPanelEls.forEach(skillPanel => {
+                if(skillPanel.dataset.panel === currentSkill) {
+                  skillPanel.classList.add('active');
 
-                const svgPathEl = skillPanel.querySelector('svg > path');
+                  const svgPathEl = skillPanel.querySelector('svg > path');
 
-                svgPathEl.animate([
-                  { strokeDashoffset: 0 }
-                ], {
-                  duration: 2000,
-                  easing: "ease-in",
-                  fill: "forwards",
-                  delay: 50
-                });
+                  svgPathEl.animate([
+                    { strokeDashoffset: 0 }
+                  ], {
+                    duration: 2000,
+                    easing: "ease-in",
+                    fill: "forwards",
+                    delay: 50
+                  });
 
-                svgPathEl.animate([
-                  { fill: "#FFFFFF" }
-                ], {
-                  duration: 1500,
-                  easing: "ease-in",
-                  fill: "forwards",
-                  delay: 1000
-                })
+                  svgPathEl.animate([
+                    { fill: "#FFFFFF" }
+                  ], {
+                    duration: 1500,
+                    easing: "ease-in",
+                    fill: "forwards",
+                    delay: 1000
+                  })
 
-                const skillPanelTitleEl = skillPanel.querySelector('.skill-panel-title');
 
-                skillPanelTitleEl.animate([
-                  { transform: "translateY(0%)" }
-                ], {
-                  duration: 500,
-                  easing: "ease-in",
-                  fill: "forwards"
-                });
+                  const skillPanelTitleEl = skillPanel.querySelector('.skill-panel-title');
 
-                const skillPanelTextEl = skillPanel.querySelector('.skill-panel-text');
+                  skillPanelTitleEl.animate([
+                    { transform: "translateY(0%)" }
+                  ], {
+                    duration: 500,
+                    easing: "ease-in",
+                    fill: "forwards"
+                  });
 
-                skillPanelTextEl.animate([
-                  { transform: "translateY(0%)" },
-                ], {
-                  duration: 500,
-                  easing: "ease-in",
-                  fill: "forwards",
-                  delay: 500
-                });
+                  const skillPanelTextEl = skillPanel.querySelector('.skill-panel-text');
 
-              }
-            })
-        
+                  skillPanelTextEl.animate([
+                    { transform: "translateY(0%)" },
+                  ], {
+                    duration: 500,
+                    easing: "ease-in",
+                    fill: "forwards",
+                    delay: 500
+                  });
+
+                }
+              })
+            }
+
+            transitionFlag = false;
+            
           })    
         }
     
       }, seconds);
-
       seconds += 100; 
-    }
-
-    
+    }  
   })
-
-  
-  
 })
+
+skillPanelCloseBtn.addEventListener('click', () => {
+  currentSkill = undefined; 
+
+  const skillPanelActiveEl = document.querySelector('.skill-panel.active');
+  
+  
+  
+  skillPanelActiveEl.classList.remove('active');
+  
+  skillPanelWrapperEl.classList.remove('show');
+  const skillHiddenEls = document.querySelectorAll('.skill.hidden');
+
+  skillHiddenEls.forEach(skillEl => {
+    skillEl.classList.remove('hidden', 'colored');
+  });
+
+});
