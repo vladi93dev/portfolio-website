@@ -139,6 +139,7 @@ window.addEventListener('scroll', () => {
 
 
 // SKILLS SECTION
+const skillSectionEl = document.getElementById("skills");
 const skillSectionEls = document.querySelectorAll('.skill');
 const skillPanelEls = document.querySelectorAll('.skill-panel');
 const skillPanelWrapperEl = document.querySelector('.skill-panel-wrapper');
@@ -147,6 +148,21 @@ const skillPanelCloseBtn = document.getElementById('skill-panel-close');
 let transitionFlag = false;
 
 let currentSkill;
+
+let skillObserver = new IntersectionObserver((entries => {
+  entries.forEach((entry) => {
+    if(entry.isIntersecting) {
+      entry.target.querySelectorAll('.skill').forEach(skill => {
+        skill.classList.add('moved');
+      })
+    } 
+  })
+}), {
+  threshold: 0.8,
+  // rootMargin: "10px"
+});
+
+skillObserver.observe(skillSectionEl);
 
 skillSectionEls.forEach(skillEl => {
   skillEl.addEventListener('click', (e) => {
