@@ -14,22 +14,7 @@ togglerEl.addEventListener('click', (e) => {
   // document.body.style.overflow = "hidden";
 })
 
-// SKILLS ANIMATION
-const skillTransitionEls = document.querySelectorAll('.skill-transition-wrapper');
 
-let observer = new IntersectionObserver((entries => {
-  entries.forEach((entry) => {
-    if(entry.isIntersecting) {
-      entry.target.querySelector('.skill').classList.add('show');
-    } 
-  })
-}), {
-  threshold: 0.8
-});
-
-skillTransitionEls.forEach(skillTransitEl => {
-  observer.observe(skillTransitEl);
-})
 
 // PRICING SECTION
 const pricingSectionEl = document.getElementById('pricing');
@@ -143,6 +128,32 @@ const skillSectionEls = document.querySelectorAll('.skill');
 const skillPanelEls = document.querySelectorAll('.skill-panel');
 const skillPanelWrapperEl = document.querySelector('.skill-panel-wrapper');
 const skillPanelCloseBtn = document.getElementById('skill-panel-close');
+const skillSectionEl = document.getElementById('skills');
+const skillGroupEls = document.querySelectorAll('.skill-group');
+
+
+
+let observer = new IntersectionObserver((entries => {
+  entries.forEach((entry) => {
+    if(entry.isIntersecting) {
+      entry.target.querySelectorAll('.skill').forEach(skill => {
+        skill.classList.add('show');
+      })
+    } 
+  })
+}), {
+  threshold: 1
+});
+
+skillGroupEls.forEach(group => {
+ observer.observe(group);
+})
+
+
+
+
+
+
 
 let transitionFlag = false;
 

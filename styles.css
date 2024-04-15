@@ -785,20 +785,23 @@ textarea {
 .skills .skill-wrapper {
   position: relative;
   padding: 0.8rem;
+}
+.skills .skill-group {
+  width: 100%;
   display: grid;
   grid-template-columns: repeat(3, 1fr);
   gap: 0.4rem;
+  margin-bottom: 0.4rem;
 }
 .skills .skill {
   position: relative;
   height: 130px;
   background: #4C8C9D;
   border-radius: 3px;
-  transform: translate(0, 0) scale(1);
   animation: moveSkill 1s ease-in infinite alternate;
-  transition: background 0.5s ease-in, opacity 0.5s ease-in, visibility 0.5s ease-in, transform 0.5s ease-in;
+  transition: background 0.1s ease-in, opacity 0.3s ease-in, visibility 0.3s ease-in, transform 0.3s linear, filter 0.5s ease-in;
   cursor: pointer;
-  opacity: 1;
+  opacity: 0;
   visibility: visible;
 }
 .skills .skill svg {
@@ -807,32 +810,72 @@ textarea {
 .skills .skill svg path {
   fill: #FFF;
 }
-.skills .skill:nth-of-type(1).colored {
+.skills .skill.html {
+  transform: translateX(calc(-100% - 0.8rem)) translateY(-50%);
+  transition-duration: 0.5s, 0.5s, 0.5s, 0.3s;
+}
+.skills .skill.html.colored {
   background: #f9eace;
 }
-.skills .skill:nth-of-type(2).colored {
+.skills .skill.css {
+  transform: translateX(calc(-200% - 1.6rem)) translateY(-50%);
+  transition-delay: 0s, 0.3s, 0.3s, 0.3s, 0.3s;
+}
+.skills .skill.css.colored {
   background: #eec373;
 }
-.skills .skill:nth-of-type(3).colored {
+.skills .skill.javascript {
+  transform: translateX(calc(-300% - 2.4rem)) translateY(-50%);
+  transition-delay: 0s, 0.6s, 0.6s, 0.6s, 0.6s;
+}
+.skills .skill.javascript.colored {
   background: #e8b046;
 }
-.skills .skill:nth-of-type(4).colored {
+.skills .skill.reactjs {
+  transform: translateX(calc(-100% - 0.8rem)) translateY(-50%);
+  transition-duration: 0.5s, 0.5s, 0.5s, 0.3s;
+}
+.skills .skill.reactjs.colored {
   background: #e09b1b;
 }
-.skills .skill:nth-of-type(5).colored {
+.skills .skill.nodejs {
+  transform: translateX(calc(-200% - 1.6rem)) translateY(-50%);
+  transition-delay: 0s, 0.3s, 0.3s, 0.3s, 0.3s;
+}
+.skills .skill.nodejs.colored {
   background: #b27c16;
 }
-.skills .skill:nth-of-type(6).colored {
+.skills .skill.tailwind {
+  transform: translateX(calc(-300% - 2.4rem)) translateY(-50%);
+  transition-delay: 0s, 0.6s, 0.6s, 0.6s, 0.6s;
+}
+.skills .skill.tailwind.colored {
   background: #e09b1b;
 }
-.skills .skill:nth-of-type(7).colored {
+.skills .skill.block-1 {
+  transform: translateX(calc(-100% - 0.8rem)) translateY(-50%);
+  transition-duration: 0.5s, 0.5s, 0.5s, 0.3s;
+}
+.skills .skill.block-1.colored {
   background: #e8b046;
 }
-.skills .skill:nth-child(8).colored {
+.skills .skill.block-2 {
+  transform: translateX(calc(-200% - 1.6rem)) translateY(-50%);
+  transition-delay: 0s, 0.3s, 0.3s, 0.3s, 0.3s;
+}
+.skills .skill.block-2.colored {
   background: #eec373;
 }
-.skills .skill:nth-child(9).colored {
+.skills .skill.block-3 {
+  transform: translateX(calc(-300% - 2.4rem)) translateY(-50%);
+  transition-delay: 0s, 0.6s, 0.6s, 0.6s, 0.6s;
+}
+.skills .skill.block-3.colored {
   background: #f4d6a0;
+}
+.skills .skill.show {
+  transform: translateX(0%) translateY(0%);
+  opacity: 1;
 }
 .skills .skill:hover {
   background: #eec373;
