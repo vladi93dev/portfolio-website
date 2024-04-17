@@ -785,13 +785,9 @@ textarea {
 .skills .skill-wrapper {
   position: relative;
   padding: 0.8rem;
-}
-.skills .skill-group {
-  width: 100%;
   display: grid;
   grid-template-columns: repeat(3, 1fr);
   gap: 0.4rem;
-  margin-bottom: 0.4rem;
 }
 .skills .skill {
   position: relative;
@@ -799,10 +795,10 @@ textarea {
   background: #4C8C9D;
   border-radius: 3px;
   animation: moveSkill 1s ease-in infinite alternate;
-  transition: background 0.1s ease-in, opacity 0.3s ease-in, visibility 0.3s ease-in, transform 0.3s linear, filter 0.5s ease-in;
+  transition: background 0.1s ease-in, opacity 0.3s ease-in, visibility 0.3s ease-in, transform 0.3s linear;
   cursor: pointer;
   opacity: 0;
-  visibility: visible;
+  visibility: hidden;
 }
 .skills .skill svg {
   width: 100px;
@@ -812,69 +808,70 @@ textarea {
 }
 .skills .skill.html {
   transform: translateX(calc(-100% - 0.8rem)) translateY(-50%);
-  transition-duration: 0.5s, 0.5s, 0.5s, 0.3s;
+  transition-delay: 0s, 0s, 0s, 0s;
 }
 .skills .skill.html.colored {
   background: #f9eace;
 }
 .skills .skill.css {
   transform: translateX(calc(-200% - 1.6rem)) translateY(-50%);
-  transition-delay: 0s, 0.3s, 0.3s, 0.3s, 0.3s;
+  transition-delay: 0s, 0s, 0s, 0.3s;
 }
 .skills .skill.css.colored {
   background: #eec373;
 }
 .skills .skill.javascript {
   transform: translateX(calc(-300% - 2.4rem)) translateY(-50%);
-  transition-delay: 0s, 0.6s, 0.6s, 0.6s, 0.6s;
+  transition-delay: 0s, 0s, 0s, 0.6s;
 }
 .skills .skill.javascript.colored {
   background: #e8b046;
 }
 .skills .skill.reactjs {
   transform: translateX(calc(-100% - 0.8rem)) translateY(-50%);
-  transition-duration: 0.5s, 0.5s, 0.5s, 0.3s;
+  transition-delay: 0s, 0s, 0s, 0.3s;
 }
 .skills .skill.reactjs.colored {
   background: #e09b1b;
 }
 .skills .skill.nodejs {
   transform: translateX(calc(-200% - 1.6rem)) translateY(-50%);
-  transition-delay: 0s, 0.3s, 0.3s, 0.3s, 0.3s;
+  transition-delay: 0s, 0s, 0s, 0.6s;
 }
 .skills .skill.nodejs.colored {
   background: #b27c16;
 }
 .skills .skill.tailwind {
   transform: translateX(calc(-300% - 2.4rem)) translateY(-50%);
-  transition-delay: 0s, 0.6s, 0.6s, 0.6s, 0.6s;
+  transition-delay: 0s, 0s, 0s, 0.9s;
 }
 .skills .skill.tailwind.colored {
   background: #e09b1b;
 }
 .skills .skill.block-1 {
   transform: translateX(calc(-100% - 0.8rem)) translateY(-50%);
-  transition-duration: 0.5s, 0.5s, 0.5s, 0.3s;
+  transition-delay: 0s, 0s, 0s, 0.6s;
 }
 .skills .skill.block-1.colored {
   background: #e8b046;
 }
 .skills .skill.block-2 {
   transform: translateX(calc(-200% - 1.6rem)) translateY(-50%);
-  transition-delay: 0s, 0.3s, 0.3s, 0.3s, 0.3s;
+  transition-delay: 0s, 0s, 0s, 0.9s;
 }
 .skills .skill.block-2.colored {
   background: #eec373;
 }
 .skills .skill.block-3 {
   transform: translateX(calc(-300% - 2.4rem)) translateY(-50%);
-  transition-delay: 0s, 0.6s, 0.6s, 0.6s, 0.6s;
+  transition-delay: 0s, 0s, 0s, 1.2s;
 }
 .skills .skill.block-3.colored {
   background: #f4d6a0;
 }
 .skills .skill.show {
   transform: translateX(0%) translateY(0%);
+  visibility: visible;
   opacity: 1;
 }
 .skills .skill:hover {

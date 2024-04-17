@@ -129,24 +129,24 @@ const skillPanelEls = document.querySelectorAll('.skill-panel');
 const skillPanelWrapperEl = document.querySelector('.skill-panel-wrapper');
 const skillPanelCloseBtn = document.getElementById('skill-panel-close');
 const skillSectionEl = document.getElementById('skills');
-const skillGroupEls = document.querySelectorAll('.skill-group');
-
+const skillOuterWrapperEls = document.querySelectorAll('.skill-outer-wrapper');
 
 
 let observer = new IntersectionObserver((entries => {
   entries.forEach((entry) => {
     if(entry.isIntersecting) {
-      entry.target.querySelectorAll('.skill').forEach(skill => {
-        skill.classList.add('show');
-      })
+     setTimeout(() => {
+      entry.target.querySelector('.skill').classList.add('show');
+     })
+     
     } 
   })
 }), {
-  threshold: 1
+  threshold: 0.8
 });
 
-skillGroupEls.forEach(group => {
- observer.observe(group);
+skillOuterWrapperEls.forEach(skill => {
+  observer.observe(skill);
 })
 
 
@@ -188,8 +188,6 @@ skillSectionEls.forEach(skillEl => {
               skillSectionEls.forEach((skill) => {
                 skill.classList.add('hidden');
                 skillPanelWrapperEl.classList.add('show');
-
-                
               });
 
 

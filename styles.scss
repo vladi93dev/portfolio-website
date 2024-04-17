@@ -983,18 +983,12 @@ textarea {
   .skill-wrapper {
     position: relative;
     padding: 0.8rem;
-    // display: grid;
-    // grid-template-columns: repeat(auto-fit, minmax(80px, 1fr));
-  }
-
-
-  .skill-group {
-    width: 100%;
     display: grid;
     grid-template-columns: repeat(3, 1fr);
     gap: 0.4rem;
-    margin-bottom: 0.4rem;
+
   }
+
 
   .skill {
     position: relative;
@@ -1004,11 +998,11 @@ textarea {
     border-radius: 3px;
     // transform: translateX();
     animation: moveSkill 1s ease-in infinite alternate;
-    transition: background 0.1s ease-in, opacity 0.3s ease-in, visibility 0.3s ease-in, transform 0.3s linear, filter 0.5s ease-in;
+    transition: background 0.1s ease-in, opacity 0.3s ease-in, visibility 0.3s ease-in, transform 0.3s linear;
     // transition: background 1s ease-in;
     cursor: pointer;
     opacity: 0;
-    visibility: visible;
+    visibility: hidden;
     // filter: blur(5px);
   
   
@@ -1024,10 +1018,9 @@ textarea {
 
     
     &.html {
-      // transition: background 0.1s ease-in, opacity 0.3s ease-in, visibility 0.3s ease-in, transform 0.3s linear, filter 0.5s ease-in;
-    // transition: background 1s ease-in;
+      // transition: background 0.1s ease-in, opacity 0.3s ease-in, visibility 0.3s ease-in, transform 0.3s linear;
       transform: translateX(calc(-100% - 0.8rem)) translateY(-50%);
-      transition-duration: 0.5s, 0.5s, 0.5s, 0.3s;
+      transition-delay: 0s, 0s, 0s, 0s;
 
       &.colored {
         background: lighten(#EEC373, 20%);
@@ -1038,7 +1031,7 @@ textarea {
 
     &.css {
       transform: translateX(calc(-200% - 1.6rem)) translateY(-50%);
-      transition-delay: 0s, 0.3s, 0.3s, 0.3s, 0.3s;
+      transition-delay: 0s, 0s, 0s, 0.3s;
       &.colored {
         background: lighten(#EEC373, 0%);
       }
@@ -1046,7 +1039,7 @@ textarea {
 
     &.javascript {
       transform: translateX(calc(-300% - 2.4rem)) translateY(-50%);
-      transition-delay: 0s, 0.6s, 0.6s, 0.6s, 0.6s;
+      transition-delay: 0s, 0s, 0s, 0.6s;
       &.colored {
         background: darken(#EEC373, 10%);
       }
@@ -1054,7 +1047,7 @@ textarea {
 
     &.reactjs {
       transform: translateX(calc(-100% - 0.8rem)) translateY(-50%);
-      transition-duration: 0.5s, 0.5s, 0.5s, 0.3s;
+      transition-delay: 0s, 0s, 0s, 0.3s;
 
       &.colored {
         background: darken(#EEC373, 20%);
@@ -1063,7 +1056,7 @@ textarea {
 
     &.nodejs {
       transform: translateX(calc(-200% - 1.6rem)) translateY(-50%);
-      transition-delay: 0s, 0.3s, 0.3s, 0.3s, 0.3s;
+      transition-delay: 0s, 0s, 0s, 0.6s;
       &.colored {
         background: darken(#EEC373, 30%);
       }
@@ -1071,7 +1064,7 @@ textarea {
 
     &.tailwind {
       transform: translateX(calc(-300% - 2.4rem)) translateY(-50%);
-      transition-delay: 0s, 0.6s, 0.6s, 0.6s, 0.6s;
+      transition-delay: 0s, 0s, 0s, 0.9s;
       &.colored {
         background: darken(#EEC373, 20%);
       }
@@ -1079,7 +1072,7 @@ textarea {
 
     &.block-1 {
       transform: translateX(calc(-100% - 0.8rem)) translateY(-50%);
-      transition-duration: 0.5s, 0.5s, 0.5s, 0.3s;
+      transition-delay: 0s, 0s, 0s, 0.6s;
       
       &.colored {
         background: darken(#EEC373, 10%);
@@ -1088,7 +1081,7 @@ textarea {
 
     &.block-2 {
       transform: translateX(calc(-200% - 1.6rem)) translateY(-50%);
-      transition-delay: 0s, 0.3s, 0.3s, 0.3s, 0.3s;
+      transition-delay: 0s, 0s, 0s, 0.9s;
       &.colored {
         background: darken(#EEC373, 0%);
       }
@@ -1096,7 +1089,7 @@ textarea {
 
     &.block-3 {
       transform: translateX(calc(-300% - 2.4rem)) translateY(-50%);
-      transition-delay: 0s, 0.6s, 0.6s, 0.6s, 0.6s;
+      transition-delay: 0s, 0s, 0s, 1.2s;
       &.colored {
         background: lighten(#EEC373, 10%);
       }
@@ -1105,6 +1098,7 @@ textarea {
     &.show {
       transform: translateX(0%) translateY(0%);
       // filter: blur(0px);
+      visibility: visible;
       opacity: 1;
     }
 
