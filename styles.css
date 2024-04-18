@@ -848,18 +848,22 @@ textarea {
 .skills .skill.tailwind.colored {
   background: #e09b1b;
 }
-.skills .skill.block-1 {
+.skills .skill.nomysql {
   transform: translateX(calc(-100% - 0.8rem)) translateY(-50%);
   transition-delay: 0s, 0s, 0s, 0.6s;
 }
-.skills .skill.block-1.colored {
+.skills .skill.nomysql.colored {
   background: #e8b046;
 }
-.skills .skill.block-2 {
+.skills .skill.github {
   transform: translateX(calc(-200% - 1.6rem)) translateY(-50%);
   transition-delay: 0s, 0s, 0s, 0.9s;
 }
-.skills .skill.block-2.colored {
+.skills .skill.github svg path {
+  fill: none;
+  stroke: #fff;
+}
+.skills .skill.github.colored {
   background: #eec373;
 }
 .skills .skill.block-3 {
@@ -984,6 +988,26 @@ textarea {
   stroke-width: 0.3px;
   stroke-dasharray: 402.6604919434;
   stroke-dashoffset: 402.6604919434;
+}
+.skills .skill-panel:nth-of-type(5) svg path {
+  stroke-width: 0.3px;
+  stroke-dasharray: 53.5294342041;
+  stroke-dashoffset: 53.5294342041;
+}
+.skills .skill-panel:nth-of-type(6) svg path {
+  stroke-width: 0.3px;
+  stroke-dasharray: 130.9531860352;
+  stroke-dashoffset: 130.9531860352;
+}
+.skills .skill-panel:nth-of-type(7) svg path {
+  stroke-width: 0.3px;
+  stroke-dasharray: 179.3860931396;
+  stroke-dashoffset: 179.3860931396;
+}
+.skills .skill-panel:nth-of-type(8) svg path {
+  stroke-width: 0.3px;
+  stroke-dasharray: 132.6709899902;
+  stroke-dashoffset: 132.6709899902;
 }
 .skills .skill-panel.active {
   opacity: 1;
