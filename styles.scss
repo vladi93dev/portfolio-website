@@ -1212,17 +1212,14 @@ textarea {
     gap: 1.6rem;
     transition: opacity 0.5s ease-in, visibility 0.5s ease-in;
 
-    &.active {
-      opacity: 1;
-      visibility: visible;
-    }
-
+   
     svg {
       height: 150px;
       path {
-        // fill: #fff;
+        fill: transparent;
         stroke: #fff;
         // stroke-width: 1px;
+       
       }
     }
 
@@ -1269,6 +1266,20 @@ textarea {
           stroke-width: 0.3px;
           stroke-dasharray: 402.6604919433594;
           stroke-dashoffset: 402.6604919433594;
+        }
+      }
+    }
+
+
+    &.active {
+      opacity: 1;
+      visibility: visible;
+
+      svg {
+        path {
+          stroke-dashoffset: 0;
+          fill: #fff;
+          transition: stroke-dashoffset 2s ease-in 50ms, fill 1.5s ease-in 1s;
         }
       }
     }

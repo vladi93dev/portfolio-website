@@ -187,8 +187,9 @@ skillSectionEls.forEach(skillEl => {
             if(transitionFlag){
               skillSectionEls.forEach((skill) => {
                 skill.classList.add('hidden');
-                skillPanelWrapperEl.classList.add('show');
               });
+
+              skillPanelWrapperEl.classList.add('show');
 
 
               skillPanelEls.forEach(skillPanel => {
@@ -197,23 +198,23 @@ skillSectionEls.forEach(skillEl => {
 
                   const svgPathEl = skillPanel.querySelector('svg > path');
 
-                  svgPathEl.animate([
-                    { strokeDashoffset: 0 }
-                  ], {
-                    duration: 2000,
-                    easing: "ease-in",
-                    fill: "forwards",
-                    delay: 50
-                  });
+                  // svgPathEl.animate([
+                  //   { strokeDashoffset: 0 }
+                  // ], {
+                  //   duration: 2000,
+                  //   easing: "ease-in",
+                  //   fill: "forwards",
+                  //   delay: 50
+                  // });
 
-                  svgPathEl.animate([
-                    { fill: "#FFFFFF" }
-                  ], {
-                    duration: 1500,
-                    easing: "ease-in",
-                    fill: "forwards",
-                    delay: 1000
-                  })
+                  // svgPathEl.animate([
+                  //   { fill: "#FFFFFF" }
+                  // ], {
+                  //   duration: 1500,
+                  //   easing: "ease-in",
+                  //   fill: "forwards",
+                  //   delay: 1000
+                  // })
 
 
                   const skillPanelTitleEl = skillPanel.querySelector('.skill-panel-title');

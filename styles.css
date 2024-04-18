@@ -956,14 +956,11 @@ textarea {
   gap: 1.6rem;
   transition: opacity 0.5s ease-in, visibility 0.5s ease-in;
 }
-.skills .skill-panel.active {
-  opacity: 1;
-  visibility: visible;
-}
 .skills .skill-panel svg {
   height: 150px;
 }
 .skills .skill-panel svg path {
+  fill: transparent;
   stroke: #fff;
 }
 .skills .skill-panel:nth-of-type(1) svg path {
@@ -987,6 +984,15 @@ textarea {
   stroke-width: 0.3px;
   stroke-dasharray: 402.6604919434;
   stroke-dashoffset: 402.6604919434;
+}
+.skills .skill-panel.active {
+  opacity: 1;
+  visibility: visible;
+}
+.skills .skill-panel.active svg path {
+  stroke-dashoffset: 0;
+  fill: #fff;
+  transition: stroke-dashoffset 2s ease-in 50ms, fill 1.5s ease-in 1s;
 }
 @keyframes draw {
   0% {
