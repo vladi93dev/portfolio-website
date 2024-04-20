@@ -994,7 +994,7 @@ textarea {
     position: relative;
     // width: 50px;
     height: 130px;
-    background: #4C8C9D;
+    // background: #4C8C9D;
     border-radius: 3px;
     // transform: translateX();
     animation: moveSkill 1s ease-in infinite alternate;
@@ -1003,7 +1003,9 @@ textarea {
     cursor: pointer;
     opacity: 0;
     visibility: hidden;
-    // filter: blur(5px);
+    // background-size: 500px 500px;
+    // background-position: 100% 100%;
+    animation: moveGradient 1s ease-in-out infinite alternate;
   
   
 
@@ -1016,11 +1018,20 @@ textarea {
     }
 
 
-    
+    @keyframes moveGradient {
+      100% {
+        background-position: 100% 100%;
+      }
+    }
+
     &.html {
+      background: linear-gradient(to right, darken(#4C8C9D, 0%), lighten(#4C8C9D, 20%));
+      background-size: 500px 500px;
+      background-position: 0% 0%;
       // transition: background 0.1s ease-in, opacity 0.3s ease-in, visibility 0.3s ease-in, transform 0.3s linear;
       transform: translateX(calc(-100% - 0.8rem)) translateY(-50%);
       transition-delay: 0s, 0s, 0s, 0s;
+    
 
       &.colored {
         background: lighten(#EEC373, 20%);
@@ -1030,14 +1041,25 @@ textarea {
     }
 
     &.css {
+      background: linear-gradient(to right, lighten(#4C8C9D, 20%), lighten(#4C8C9D, 40%));
+      background-size: 500px 500px;
+      background-position: 0% 0%;
+      animation-delay: 0.6s;
+
       transform: translateX(calc(-200% - 1.6rem)) translateY(-50%);
       transition-delay: 0s, 0s, 0s, 0.3s;
+      animation-delay: 0.3s;
       &.colored {
         background: lighten(#EEC373, 0%);
       }
     }
 
     &.javascript {
+      background: linear-gradient(to right, lighten(#4C8C9D, 40%), lighten(#EEC373, 0%));
+      background-size: 500px 500px;
+      background-position: 0% 0%;
+      animation-delay: 0.9s;
+
       transform: translateX(calc(-300% - 2.4rem)) translateY(-50%);
       transition-delay: 0s, 0s, 0s, 0.6s;
       &.colored {
@@ -1046,6 +1068,11 @@ textarea {
     }
 
     &.reactjs {
+      background: linear-gradient(to right, lighten(#EEC373, 0%), lighten(#EEC373, 20%));
+      background-size: 500px 500px;
+      background-position: 0% 0%;
+      animation-delay: 1.2s;
+
       transform: translateX(calc(-100% - 0.8rem)) translateY(-50%);
       transition-delay: 0s, 0s, 0s, 0.3s;
 
@@ -1054,7 +1081,26 @@ textarea {
       }
     }
 
+    &.tailwind {
+      transform: translateX(calc(-300% - 2.4rem)) translateY(-50%);
+      transition-delay: 0s, 0s, 0s, 0.9s;
+
+      background: linear-gradient(to right,  lighten(#EEC373, 20%), lighten(#EEC373, 40%));
+      background-size: 500px 500px;
+      background-position: 0% 0%;
+      animation-delay: 1.5s;
+
+      &.colored {
+        background: darken(#EEC373, 20%);
+      }
+    }
+
     &.nodejs {
+      background: linear-gradient(to right, lighten(#EEC373, 40%), lighten(#4C8C9D, 20%));
+      background-size: 500px 500px;
+      background-position: 0% 0%;
+      animation-delay: 1.8s;
+
       transform: translateX(calc(-200% - 1.6rem)) translateY(-50%);
       transition-delay: 0s, 0s, 0s, 0.6s;
       &.colored {
@@ -1062,17 +1108,16 @@ textarea {
       }
     }
 
-    &.tailwind {
-      transform: translateX(calc(-300% - 2.4rem)) translateY(-50%);
-      transition-delay: 0s, 0s, 0s, 0.9s;
-      &.colored {
-        background: darken(#EEC373, 20%);
-      }
-    }
+  
 
     &.nomysql {
+      background: linear-gradient(to right, lighten(#4C8C9D, 20%), lighten(#4C8C9D, 0%));
+      background-size: 500px 500px;
+      background-position: 0% 0%;
+
       transform: translateX(calc(-100% - 0.8rem)) translateY(-50%);
       transition-delay: 0s, 0s, 0s, 0.6s;
+      animation-delay: 2.1s;
       
       &.colored {
         background: darken(#EEC373, 10%);
@@ -1080,8 +1125,13 @@ textarea {
     }
 
     &.github {
+      background: linear-gradient(to right, lighten(#4C8C9D, 0%), darken(#4C8C9D, 20%));
+      background-size: 500px 500px;
+      background-position: 0% 0%;
+      animation-delay: 2.4s;
+
       transform: translateX(calc(-200% - 1.6rem)) translateY(-50%);
-      transition-delay: 0s, 0s, 0s, 0.9s;
+      // transition-delay: 0s, 0s, 0s, 0.9s;
 
       svg {
         path {
@@ -1096,6 +1146,11 @@ textarea {
     }
 
     &.block-3 {
+      background: linear-gradient(to right, darken(#4C8C9D, 0%), darken(#4C8C9D, 20%));
+      background-size: 500px 500px;
+      background-position: 0% 0%;
+      animation-delay: 2.4s;
+
       transform: translateX(calc(-300% - 2.4rem)) translateY(-50%);
       transition-delay: 0s, 0s, 0s, 1.2s;
       &.colored {
