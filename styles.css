@@ -1053,6 +1053,11 @@ textarea {
   stroke-dasharray: 132.6709899902;
   stroke-dashoffset: 132.6709899902;
 }
+.skills .skill-panel:nth-of-type(9) svg path {
+  stroke-width: 0.3px;
+  stroke-dasharray: 175.0026702881;
+  stroke-dashoffset: 175.0026702881;
+}
 .skills .skill-panel.active {
   opacity: 1;
   visibility: visible;

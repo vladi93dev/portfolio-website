@@ -1381,8 +1381,17 @@ textarea {
       }
     }
 
+    &:nth-of-type(9) {
+      svg {
+        path {
+          stroke-width: 0.3px;
+          stroke-dasharray: 175.00267028808594;
+          stroke-dashoffset: 175.00267028808594;
+        }
+      }
+    }
 
-    // 179.38609313964844
+
 
     &.active {
       opacity: 1;

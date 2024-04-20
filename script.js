@@ -163,6 +163,8 @@ skillSectionEls.forEach(skillEl => {
   skillEl.addEventListener('click', (e) => {
     transitionFlag = true;
 
+    console.log(skillEl);
+
     const activeSkillEl = document.querySelector('.skill.active');
 
     if(activeSkillEl) {
@@ -173,20 +175,19 @@ skillSectionEls.forEach(skillEl => {
     e.target.closest('.skill').classList.add('active');
     
     currentSkill = e.target.closest('.skill').id;
-
-    console.log(currentSkill);
   
     let seconds = 0;
 
     for(let i = 0; i < skillSectionEls.length; i++) {
       setTimeout(() => {
-        if(i < skillSectionEls.length - 1) {
+        if(i < skillSectionEls.length - 2) { 
           skillSectionEls[i].classList.add('colored');
         } else {
           skillSectionEls[i].classList.add('colored');
 
           skillSectionEls[i].addEventListener('transitionend', () => {
             if(transitionFlag){
+              console.log(transitionFlag);
               skillSectionEls.forEach((skill) => {
                 skill.classList.add('hidden');
               });
@@ -197,27 +198,6 @@ skillSectionEls.forEach(skillEl => {
               skillPanelEls.forEach(skillPanel => {
                 if(skillPanel.dataset.panel === currentSkill) {
                   skillPanel.classList.add('active');
-
-                  const svgPathEl = skillPanel.querySelector('svg > path');
-
-                  // svgPathEl.animate([
-                  //   { strokeDashoffset: 0 }
-                  // ], {
-                  //   duration: 2000,
-                  //   easing: "ease-in",
-                  //   fill: "forwards",
-                  //   delay: 50
-                  // });
-
-                  // svgPathEl.animate([
-                  //   { fill: "#FFFFFF" }
-                  // ], {
-                  //   duration: 1500,
-                  //   easing: "ease-in",
-                  //   fill: "forwards",
-                  //   delay: 1000
-                  // })
-
 
                   const skillPanelTitleEl = skillPanel.querySelector('.skill-panel-title');
 
