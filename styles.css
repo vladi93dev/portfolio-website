@@ -794,11 +794,12 @@ textarea {
   height: 130px;
   border-radius: 3px;
   animation: moveSkill 1s ease-in infinite alternate;
-  transition: background 0.1s ease-in, opacity 0.3s ease-in, visibility 0.3s ease-in, transform 0.3s linear;
+  transition: background 0.5s cubic-bezier(0.55, 0.055, 0.675, 0.19), opacity 0.3s ease-in, visibility 0.3s ease-in, transform 0.3s linear;
   cursor: pointer;
   opacity: 0;
   visibility: hidden;
-  animation: moveGradient 1s ease-in-out infinite alternate;
+  background-size: 500px 500px;
+  background-position: 0% 0%;
 }
 .skills .skill svg {
   width: 100px;
@@ -812,18 +813,18 @@ textarea {
   }
 }
 .skills .skill.html {
-  background: linear-gradient(to right, #4c8c9d, #89b9c6);
-  background-size: 500px 500px;
+  background: linear-gradient(to right, #4c8c9d, #6ba7b7);
+  background-size: 1000px 1000px;
   background-position: 0% 0%;
   transform: translateX(calc(-100% - 0.8rem)) translateY(-50%);
   transition-delay: 0s, 0s, 0s, 0s;
 }
 .skills .skill.html.colored {
-  background: #f9eace;
+  background-position: 100% 100%;
 }
 .skills .skill.css {
-  background: linear-gradient(to right, #89b9c6, #cee2e7);
-  background-size: 500px 500px;
+  background: linear-gradient(to right, #4c8c9d, #91beca);
+  background-size: 1000px 1000px;
   background-position: 0% 0%;
   animation-delay: 0.6s;
   transform: translateX(calc(-200% - 1.6rem)) translateY(-50%);
@@ -831,21 +832,21 @@ textarea {
   animation-delay: 0.3s;
 }
 .skills .skill.css.colored {
-  background: #eec373;
+  background-position: 100% 100%;
 }
 .skills .skill.javascript {
-  background: linear-gradient(to right, #cee2e7, #eec373);
-  background-size: 500px 500px;
+  background: linear-gradient(to right, #4c8c9d, #b7d4dc);
+  background-size: 1000px 1000px;
   background-position: 0% 0%;
   animation-delay: 0.9s;
   transform: translateX(calc(-300% - 2.4rem)) translateY(-50%);
   transition-delay: 0s, 0s, 0s, 0.6s;
 }
 .skills .skill.javascript.colored {
-  background: #e8b046;
+  background-position: 100% 100%;
 }
 .skills .skill.reactjs {
-  background: linear-gradient(to right, #eec373, #f9eace);
+  background: linear-gradient(to right, #4c8c9d, #ddebef);
   background-size: 500px 500px;
   background-position: 0% 0%;
   animation-delay: 1.2s;
@@ -853,44 +854,44 @@ textarea {
   transition-delay: 0s, 0s, 0s, 0.3s;
 }
 .skills .skill.reactjs.colored {
-  background: #e09b1b;
+  background-position: 100% 100%;
 }
 .skills .skill.tailwind {
   transform: translateX(calc(-300% - 2.4rem)) translateY(-50%);
   transition-delay: 0s, 0s, 0s, 0.9s;
-  background: linear-gradient(to right, #f9eace, white);
+  background: linear-gradient(to right, #4c8c9d, white);
   background-size: 500px 500px;
   background-position: 0% 0%;
   animation-delay: 1.5s;
 }
 .skills .skill.tailwind.colored {
-  background: #e09b1b;
+  background-position: 100% 100%;
 }
 .skills .skill.nodejs {
-  background: linear-gradient(to right, white, #89b9c6);
-  background-size: 500px 500px;
+  background: linear-gradient(to right, #4c8c9d, #ddebef);
+  background-size: 1000px 1000px;
   background-position: 0% 0%;
   animation-delay: 1.8s;
   transform: translateX(calc(-200% - 1.6rem)) translateY(-50%);
   transition-delay: 0s, 0s, 0s, 0.6s;
 }
 .skills .skill.nodejs.colored {
-  background: #b27c16;
+  background-position: 100% 100%;
 }
 .skills .skill.nomysql {
-  background: linear-gradient(to right, #89b9c6, #4c8c9d);
-  background-size: 500px 500px;
+  background: linear-gradient(to right, #4c8c9d, #3a6a77);
+  background-size: 1000px 1000px;
   background-position: 0% 0%;
   transform: translateX(calc(-100% - 0.8rem)) translateY(-50%);
   transition-delay: 0s, 0s, 0s, 0.6s;
   animation-delay: 2.1s;
 }
 .skills .skill.nomysql.colored {
-  background: #e8b046;
+  background-position: 100% 100%;
 }
 .skills .skill.github {
-  background: linear-gradient(to right, #4c8c9d, #2b4f58);
-  background-size: 500px 500px;
+  background: linear-gradient(to right, #4c8c9d, #274851);
+  background-size: 1000px 1000px;
   background-position: 0% 0%;
   animation-delay: 2.4s;
   transform: translateX(calc(-200% - 1.6rem)) translateY(-50%);
@@ -900,18 +901,17 @@ textarea {
   stroke: #fff;
 }
 .skills .skill.github.colored {
-  background: #eec373;
+  background-position: 100% 100%;
 }
-.skills .skill.block-3 {
-  background: linear-gradient(to right, #4c8c9d, #2b4f58);
-  background-size: 500px 500px;
+.skills .skill.figma {
+  background: linear-gradient(to right, #4c8c9d, #15262b);
+  background-size: 1000px 1000px;
   background-position: 0% 0%;
-  animation-delay: 2.4s;
   transform: translateX(calc(-300% - 2.4rem)) translateY(-50%);
   transition-delay: 0s, 0s, 0s, 1.2s;
 }
-.skills .skill.block-3.colored {
-  background: #f4d6a0;
+.skills .skill.figma.colored {
+  background-position: 100% 100%;
 }
 .skills .skill.show {
   transform: translateX(0%) translateY(0%);
@@ -919,9 +919,13 @@ textarea {
   opacity: 1;
 }
 .skills .skill:hover {
-  background: #eec373;
+  animation: skillMoveHover 1s ease-in alternate infinite, animateCards 0.5s ease-in alternate infinite;
   z-index: 50;
-  animation: animateCards 0.5s ease-in infinite alternate;
+}
+@keyframes skillMoveHover {
+  100% {
+    background-position: 100% 100%;
+  }
 }
 @keyframes animateCards {
   0% {

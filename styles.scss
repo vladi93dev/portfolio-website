@@ -998,14 +998,15 @@ textarea {
     border-radius: 3px;
     // transform: translateX();
     animation: moveSkill 1s ease-in infinite alternate;
-    transition: background 0.1s ease-in, opacity 0.3s ease-in, visibility 0.3s ease-in, transform 0.3s linear;
+    transition: background 0.5s cubic-bezier(0.55, 0.055, 0.675, 0.19),  opacity 0.3s ease-in, visibility 0.3s ease-in, transform 0.3s linear;
     // transition: background 1s ease-in;
     cursor: pointer;
     opacity: 0;
     visibility: hidden;
-    // background-size: 500px 500px;
-    // background-position: 100% 100%;
-    animation: moveGradient 1s ease-in-out infinite alternate;
+    background-size: 500px 500px;
+    background-position: 0% 0%;
+    
+
   
   
 
@@ -1025,8 +1026,9 @@ textarea {
     }
 
     &.html {
-      background: linear-gradient(to right, darken(#4C8C9D, 0%), lighten(#4C8C9D, 20%));
-      background-size: 500px 500px;
+      // background: linear-gradient(to right, darken(#4C8C9D, 0%), lighten(#4C8C9D, 20%));
+      background: linear-gradient(to right, lighten(#4C8C9D, 0%), lighten(#4C8C9D, 11.11%));
+      background-size: 1000px 1000px;
       background-position: 0% 0%;
       // transition: background 0.1s ease-in, opacity 0.3s ease-in, visibility 0.3s ease-in, transform 0.3s linear;
       transform: translateX(calc(-100% - 0.8rem)) translateY(-50%);
@@ -1034,15 +1036,15 @@ textarea {
     
 
       &.colored {
-        background: lighten(#EEC373, 20%);
+        background-position: 100% 100%;
       }
 
       
     }
 
     &.css {
-      background: linear-gradient(to right, lighten(#4C8C9D, 20%), lighten(#4C8C9D, 40%));
-      background-size: 500px 500px;
+      background: linear-gradient(to right, lighten(#4C8C9D, 0%), lighten(#4C8C9D, 22.22%));
+      background-size: 1000px 1000px;
       background-position: 0% 0%;
       animation-delay: 0.6s;
 
@@ -1050,25 +1052,25 @@ textarea {
       transition-delay: 0s, 0s, 0s, 0.3s;
       animation-delay: 0.3s;
       &.colored {
-        background: lighten(#EEC373, 0%);
+        background-position: 100% 100%;
       }
     }
 
     &.javascript {
-      background: linear-gradient(to right, lighten(#4C8C9D, 40%), lighten(#EEC373, 0%));
-      background-size: 500px 500px;
+      background: linear-gradient(to right, lighten(#4C8C9D, 0%), lighten(#4C8C9D, 33.33%));
+      background-size: 1000px 1000px;
       background-position: 0% 0%;
       animation-delay: 0.9s;
 
       transform: translateX(calc(-300% - 2.4rem)) translateY(-50%);
       transition-delay: 0s, 0s, 0s, 0.6s;
       &.colored {
-        background: darken(#EEC373, 10%);
+        background-position: 100% 100%;
       }
     }
 
     &.reactjs {
-      background: linear-gradient(to right, lighten(#EEC373, 0%), lighten(#EEC373, 20%));
+      background: linear-gradient(to right, lighten(#4C8C9D, 0%), lighten(#4C8C9D, 44.44%));
       background-size: 500px 500px;
       background-position: 0% 0%;
       animation-delay: 1.2s;
@@ -1077,7 +1079,7 @@ textarea {
       transition-delay: 0s, 0s, 0s, 0.3s;
 
       &.colored {
-        background: darken(#EEC373, 20%);
+        background-position: 100% 100%;
       }
     }
 
@@ -1085,34 +1087,34 @@ textarea {
       transform: translateX(calc(-300% - 2.4rem)) translateY(-50%);
       transition-delay: 0s, 0s, 0s, 0.9s;
 
-      background: linear-gradient(to right,  lighten(#EEC373, 20%), lighten(#EEC373, 40%));
+      background: linear-gradient(to right,  lighten(#4C8C9D, 0%), lighten(#4C8C9D, 55.55%));
       background-size: 500px 500px;
       background-position: 0% 0%;
       animation-delay: 1.5s;
 
       &.colored {
-        background: darken(#EEC373, 20%);
+        background-position: 100% 100%;
       }
     }
 
     &.nodejs {
-      background: linear-gradient(to right, lighten(#EEC373, 40%), lighten(#4C8C9D, 20%));
-      background-size: 500px 500px;
+      background: linear-gradient(to right, darken(#4C8C9D, 0%), lighten(#4C8C9D, 44.44%));
+      background-size: 1000px 1000px;
       background-position: 0% 0%;
       animation-delay: 1.8s;
 
       transform: translateX(calc(-200% - 1.6rem)) translateY(-50%);
       transition-delay: 0s, 0s, 0s, 0.6s;
       &.colored {
-        background: darken(#EEC373, 30%);
+        background-position: 100% 100%;
       }
     }
 
   
 
     &.nomysql {
-      background: linear-gradient(to right, lighten(#4C8C9D, 20%), lighten(#4C8C9D, 0%));
-      background-size: 500px 500px;
+      background: linear-gradient(to right, lighten(#4C8C9D, 0%), darken(#4C8C9D, 11.11%));
+      background-size: 1000px 1000px;
       background-position: 0% 0%;
 
       transform: translateX(calc(-100% - 0.8rem)) translateY(-50%);
@@ -1120,13 +1122,13 @@ textarea {
       animation-delay: 2.1s;
       
       &.colored {
-        background: darken(#EEC373, 10%);
+        background-position: 100% 100%;
       }
     }
 
     &.github {
-      background: linear-gradient(to right, lighten(#4C8C9D, 0%), darken(#4C8C9D, 20%));
-      background-size: 500px 500px;
+      background: linear-gradient(to right, lighten(#4C8C9D, 0%), darken(#4C8C9D, 22.22%));
+      background-size: 1000px 1000px;
       background-position: 0% 0%;
       animation-delay: 2.4s;
 
@@ -1141,20 +1143,20 @@ textarea {
       }
 
       &.colored {
-        background: darken(#EEC373, 0%);
+        background-position: 100% 100%;
       }
     }
 
-    &.block-3 {
-      background: linear-gradient(to right, darken(#4C8C9D, 0%), darken(#4C8C9D, 20%));
-      background-size: 500px 500px;
+    &.figma {
+      background: linear-gradient(to right, darken(#4C8C9D, 0%), darken(#4C8C9D, 33.22%));
+      background-size: 1000px 1000px;
       background-position: 0% 0%;
-      animation-delay: 2.4s;
+      // animation-delay: 2.4s;
 
       transform: translateX(calc(-300% - 2.4rem)) translateY(-50%);
       transition-delay: 0s, 0s, 0s, 1.2s;
       &.colored {
-        background: lighten(#EEC373, 10%);
+        background-position: 100% 100%;
       }
     }
      
@@ -1170,14 +1172,19 @@ textarea {
 
 
     &:hover {
-     
-      background: lighten(#EEC373, 0%);
+      animation: skillMoveHover 1s ease-in alternate infinite, animateCards 0.5s ease-in alternate infinite;
+      // background: lighten(#EEC373, 0%);
       z-index: 50;
       // transform: perspective(100px) translateY(0%) translateX(0%) scale(1.2) translateZ(50px);
       // transform-style: preserve-3d;
-      animation: animateCards 0.5s ease-in infinite alternate;
+      // animation: animateCards 0.5s ease-in infinite alternate;
     }
 
+    @keyframes skillMoveHover {
+      100% {
+        background-position: 100% 100%;
+      }
+    }
 
     @keyframes animateCards {
       0% {

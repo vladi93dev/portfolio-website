@@ -173,6 +173,8 @@ skillSectionEls.forEach(skillEl => {
     e.target.closest('.skill').classList.add('active');
     
     currentSkill = e.target.closest('.skill').id;
+
+    console.log(currentSkill);
   
     let seconds = 0;
 
