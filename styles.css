@@ -1232,20 +1232,40 @@ textarea {
   }
 }
 .projects .number-wrapper {
-  position: absolute;
-  z-index: 100;
-  top: 0%;
-  left: 50%;
-  transform: translateX(-50%) translateY(-2.6rem);
+  display: flex;
+  overflow: hidden;
   border-radius: 100%;
-  padding: 1.6rem;
+  justify-content: flex-start;
+  position: relative;
+  z-index: 50;
+  width: fit-content;
+}
+.projects .number-wrapper::before {
+  content: "";
+  position: absolute;
+  top: 45%;
+  transform: translateX(-50%) translateY(-50%);
+  left: 50%;
+  border-radius: 100%;
+  height: 80px;
+  width: 80px;
+  background: #4C8C9D;
 }
 .projects .number-wrapper svg {
-  width: 50px;
-  height: 50px;
+  z-index: 50;
+  height: 130px;
+  transform: translateY(100%);
+  transition: transform 1s cubic-bezier(0.5, -1.5, 0.75, 1.5), opacity 0.5s ease-in 0.5s;
 }
 .projects .number-wrapper svg path {
-  width: 30px;
+  stroke-dasharray: 20.242641449;
+  stroke-dashoffset: 20.242641449;
+  animation: fadeNumber 1s ease-out infinite;
+  stroke-width: 1px;
+}
+.projects .number-wrapper.show svg {
+  transform: translateY(0%);
+  opacity: 1;
 }
 .projects .video-wrapper {
   flex: 1;
