@@ -56,6 +56,11 @@ img {
   width: 100%;
 }
 
+@keyframes gradientMove {
+  100% {
+    background-position: 100% 100%;
+  }
+}
 video {
   width: 100%;
   height: 100%;
@@ -645,8 +650,8 @@ textarea {
   height: 100%;
   font-optical-sizing: auto;
   display: flex;
-  background-image: url(./images/profile_2_var1.png);
   background-position: center left;
+  background-color: #1a3036;
   background-size: cover;
   background-repeat: no-repeat;
   flex-direction: column;
@@ -794,7 +799,7 @@ textarea {
   height: 130px;
   border-radius: 3px;
   animation: moveSkill 1s ease-in infinite alternate;
-  transition: background 0.5s cubic-bezier(0.55, 0.055, 0.675, 0.19), opacity 0.3s ease-in, visibility 0.3s ease-in, transform 0.3s linear;
+  transition: background 0.5s cubic-bezier(0.55, 0.055, 0.675, 0.19), opacity 0.3s ease-in, visibility 0.3s ease-in, transform 0.3s ease-out;
   cursor: pointer;
   opacity: 0;
   visibility: hidden;
@@ -826,10 +831,8 @@ textarea {
   background: linear-gradient(to right, #4c8c9d, #91beca);
   background-size: 1000px 1000px;
   background-position: 0% 0%;
-  animation-delay: 0.6s;
   transform: translateX(calc(-200% - 1.6rem)) translateY(-50%);
-  transition-delay: 0s, 0s, 0s, 0.3s;
-  animation-delay: 0.3s;
+  transition-delay: 0s, 0s, 0s, 0.2s;
 }
 .skills .skill.css.colored {
   background-position: 100% 100%;
@@ -838,31 +841,28 @@ textarea {
   background: linear-gradient(to right, #4c8c9d, #b7d4dc);
   background-size: 1000px 1000px;
   background-position: 0% 0%;
-  animation-delay: 0.9s;
   transform: translateX(calc(-300% - 2.4rem)) translateY(-50%);
-  transition-delay: 0s, 0s, 0s, 0.6s;
+  transition-delay: 0s, 0s, 0s, 0.4s;
 }
 .skills .skill.javascript.colored {
   background-position: 100% 100%;
 }
 .skills .skill.reactjs {
   background: linear-gradient(to right, #4c8c9d, #ddebef);
-  background-size: 500px 500px;
+  background-size: 1000px 1000px;
   background-position: 0% 0%;
-  animation-delay: 1.2s;
   transform: translateX(calc(-100% - 0.8rem)) translateY(-50%);
-  transition-delay: 0s, 0s, 0s, 0.3s;
+  transition-delay: 0s, 0s, 0s, 0.2s;
 }
 .skills .skill.reactjs.colored {
   background-position: 100% 100%;
 }
 .skills .skill.tailwind {
-  transform: translateX(calc(-300% - 2.4rem)) translateY(-50%);
-  transition-delay: 0s, 0s, 0s, 0.9s;
+  transform: translateX(calc(-200% - 2.4rem)) translateY(-50%);
+  transition-delay: 0s, 0s, 0s, 0.4s;
   background: linear-gradient(to right, #4c8c9d, white);
-  background-size: 500px 500px;
+  background-size: 1000px 1000px;
   background-position: 0% 0%;
-  animation-delay: 1.5s;
 }
 .skills .skill.tailwind.colored {
   background-position: 100% 100%;
@@ -871,8 +871,7 @@ textarea {
   background: linear-gradient(to right, #4c8c9d, #ddebef);
   background-size: 1000px 1000px;
   background-position: 0% 0%;
-  animation-delay: 1.8s;
-  transform: translateX(calc(-200% - 1.6rem)) translateY(-50%);
+  transform: translateX(calc(-300% - 1.6rem)) translateY(-50%);
   transition-delay: 0s, 0s, 0s, 0.6s;
 }
 .skills .skill.nodejs.colored {
@@ -883,8 +882,7 @@ textarea {
   background-size: 1000px 1000px;
   background-position: 0% 0%;
   transform: translateX(calc(-100% - 0.8rem)) translateY(-50%);
-  transition-delay: 0s, 0s, 0s, 0.6s;
-  animation-delay: 2.1s;
+  transition-delay: 0s, 0s, 0s, 0.4s;
 }
 .skills .skill.nomysql.colored {
   background-position: 100% 100%;
@@ -895,6 +893,7 @@ textarea {
   background-position: 0% 0%;
   animation-delay: 2.4s;
   transform: translateX(calc(-200% - 1.6rem)) translateY(-50%);
+  transition-delay: 0s, 0s, 0s, 0.6s;
 }
 .skills .skill.github svg path {
   fill: none;
@@ -908,7 +907,7 @@ textarea {
   background-size: 1000px 1000px;
   background-position: 0% 0%;
   transform: translateX(calc(-300% - 2.4rem)) translateY(-50%);
-  transition-delay: 0s, 0s, 0s, 1.2s;
+  transition-delay: 0s, 0s, 0s, 0.8s;
 }
 .skills .skill.figma.colored {
   background-position: 100% 100%;
@@ -1183,7 +1182,11 @@ textarea {
   gap: 1.6rem;
 }
 .projects .project:hover .video-wrapper .project-description {
+  transform: translateX(0%);
+  backdrop-filter: blur(5px);
+  -webkit-backdrop-filter: blur(5px);
   opacity: 1;
+  transition: transform 0.5s ease-out;
 }
 .projects .project:hover .video-wrapper .project-description::before {
   opacity: 1;
@@ -1214,8 +1217,18 @@ textarea {
 .projects .project:hover video {
   transform: scale(0.6) translate(50px, 50px);
   box-shadow: 5px 0px 50px rgba(51, 51, 51, 0.5);
-  filter: blur(6px);
   animation: pulse 2s ease-in infinite alternate;
+}
+@keyframes pulse {
+  0% {
+    filter: blur(0px);
+  }
+  50% {
+    filter: blur(5px);
+  }
+  100% {
+    filter: blur(0px);
+  }
 }
 .projects .video-wrapper {
   flex: 1;
@@ -1244,7 +1257,8 @@ textarea {
   z-index: 50;
   opacity: 0;
   color: #333;
-  transition: opacity 0.5s ease-in 0.3s, background-color 1s ease-in;
+  transform: translateX(calc(-100% - 1.6rem));
+  transition: opacity 0.5s ease-in 0.3s, background-color 1s ease-in, transform 0.3s ease-out;
 }
 .projects .video-wrapper .project-description::before {
   opacity: 0;
@@ -1253,8 +1267,6 @@ textarea {
   background: rgba(255, 255, 255, 0.2);
   border-radius: 5px;
   box-shadow: 0 4px 30px rgba(0, 0, 0, 0.1);
-  backdrop-filter: blur(5px);
-  -webkit-backdrop-filter: blur(5px);
   border: 1px solid rgba(255, 255, 255, 0.3);
   height: 100%;
   width: 100%;
@@ -1262,25 +1274,15 @@ textarea {
   left: 0;
   transition: opacity 0.5s ease-in;
 }
-.projects .video-wrapper .project-description .title {
-  transform: translateX(-100%) scale(0.5);
-  transition: transform 0.5s ease-in 0.1s;
-}
-.projects .video-wrapper .project-description .text {
-  transform: translateX(-100%);
-  transition: transform 0.5s ease-in 0.15s;
-}
 .projects .video-wrapper .project-description .button-wrapper {
   padding-top: 2.4rem;
-  transform: translateX(-100%);
-  transition: transform 0.5s ease-in 0.2s;
 }
 .projects video {
   object-fit: cover;
   flex: 1;
   transform: scale(1) translate(0px);
   border-radius: 10px;
-  transition: transform 0.3s ease-in, filter 0.5s ease-in;
+  transition: transform 0.5s cubic-bezier(0.25, 0.1, 0.25, 1.1);
 }
 .projects.show .image-wrapper {
   opacity: 1;
@@ -1469,17 +1471,6 @@ textarea {
   background: #EEC373;
 }
 
-@keyframes pulse {
-  0% {
-    filter: blur(6px);
-  }
-  50% {
-    filter: blur(2px);
-  }
-  100% {
-    filter: blur(6px);
-  }
-}
 @keyframes changeColor {
   0% {
     background-color: #4C8C9D;
