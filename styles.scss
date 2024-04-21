@@ -1580,8 +1580,7 @@ textarea {
     display: flex;
     flex-direction: column;
     gap: 1.6rem;
-
-
+    position: relative;
 
     &:hover {
       .video-wrapper {
@@ -1651,6 +1650,27 @@ textarea {
       filter: blur(0px);
     }
   }
+  
+    .number-wrapper {
+      position: absolute;
+      z-index: 100;
+      top: 0%;
+      left: 50%;
+      transform: translateX(-50%) translateY(-2.6rem);
+      
+      // background: #EEC373;
+      border-radius: 100%;
+      padding: 1.6rem;
+      // width: 100%;
+
+      svg {
+        width: 50px;
+        height: 50px;
+        path {
+          width: 30px;
+        }
+      }
+    }
 
     .video-wrapper {
       // perspective: 1000px;

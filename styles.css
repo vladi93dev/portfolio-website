@@ -1180,6 +1180,7 @@ textarea {
   display: flex;
   flex-direction: column;
   gap: 1.6rem;
+  position: relative;
 }
 .projects .project:hover .video-wrapper .project-description {
   transform: translateX(0%);
@@ -1229,6 +1230,22 @@ textarea {
   100% {
     filter: blur(0px);
   }
+}
+.projects .number-wrapper {
+  position: absolute;
+  z-index: 100;
+  top: 0%;
+  left: 50%;
+  transform: translateX(-50%) translateY(-2.6rem);
+  border-radius: 100%;
+  padding: 1.6rem;
+}
+.projects .number-wrapper svg {
+  width: 50px;
+  height: 50px;
+}
+.projects .number-wrapper svg path {
+  width: 30px;
 }
 .projects .video-wrapper {
   flex: 1;
