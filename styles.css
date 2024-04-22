@@ -1150,11 +1150,10 @@ textarea {
 }
 .projects .project-wrapper {
   padding: 0rem 0.8rem;
-  padding-top: 6.2rem;
+  padding-top: 17.6rem;
   display: flex;
   flex-direction: column;
-  overflow: scroll;
-  gap: 4.8rem;
+  gap: 17.6rem;
   position: relative;
 }
 .projects .tag {
@@ -1176,9 +1175,8 @@ textarea {
 .projects .project {
   text-align: center;
   perspective: 1000px;
-  min-height: 400px;
+  min-height: 250px;
   display: flex;
-  flex-direction: column;
   gap: 1.6rem;
   position: relative;
 }
@@ -1231,32 +1229,36 @@ textarea {
     filter: blur(0px);
   }
 }
-.projects .project-number-wrapper {
-  position: relative;
-}
-.projects .project-number-wrapper::before {
-  content: "";
+.projects .project-number {
   position: absolute;
-  width: 80px;
-  height: 80px;
-  background: red;
-  top: 50%;
-  left: 50%;
-  transform: translateY(-50%) translateX(-50%);
   z-index: -1;
+  top: 0%;
+  left: 0%;
+  transform: translateY(-13rem);
+  opacity: 0.2;
 }
-.projects .project-number-wrapper span {
-  font-size: 9.4rem;
+.projects .project-number path {
+  fill: #fff;
+}
+.projects .project-number svg {
+  height: 400px;
+}
+.projects .project-number svg path {
+  stroke-dashoffset: 747.0745239258;
+  stroke-dasharray: 747.0745239258;
+  animation: numberDraw 2s ease-out forwards;
+}
+@keyframes numberDraw {
+  100% {
+    stroke-dashoffset: 0;
+  }
 }
 .projects .video-wrapper {
-  flex: 1;
   transform: rotateX(-90deg);
-  width: 100%;
   opacity: 0;
   animation: imageOpacity 1s ease-in forwards 0.5s, imageRotate 0.5s ease-in forwards 0.5s;
   position: relative;
   display: flex;
-  flex-direction: column;
 }
 .projects .video-wrapper .project-description {
   overflow: hidden;
@@ -1295,12 +1297,17 @@ textarea {
 .projects .video-wrapper .project-description .button-wrapper {
   padding-top: 2.4rem;
 }
+.projects .video-inner-wrapper {
+  display: flex;
+  justify-content: flex-end;
+}
 .projects video {
+  box-shadow: 0px 10px 15px -3px rgba(0, 0, 0, 0.1);
   object-fit: cover;
-  flex: 1;
-  transform: scale(1) translate(0px);
-  border-radius: 10px;
+  transform: scale(1) translate(0);
   transition: transform 0.5s cubic-bezier(0.25, 0.1, 0.25, 1.1);
+  width: 80%;
+  right: 0;
 }
 .projects.show .image-wrapper {
   opacity: 1;

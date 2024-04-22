@@ -1539,11 +1539,11 @@ textarea {
   
   .project-wrapper {
     padding: 0rem 0.8rem;
-    padding-top: 6.2rem;
+    padding-top: 17.6rem;
     display: flex;
     flex-direction: column;
-    overflow: scroll;
-    gap: 4.8rem;
+    // overflow: scroll;
+    gap: 17.6rem;
     position: relative;
     // flex: 1 0 100%;
  
@@ -1576,11 +1576,11 @@ textarea {
   .project {
     text-align: center;
     perspective: 1000px;
-    min-height: 400px;
+    min-height: 250px;
     display: flex;
-    flex-direction: column;
     gap: 1.6rem;
     position: relative;
+    // margin: 100rem 0;
 
     &:hover {
       .video-wrapper {
@@ -1651,40 +1651,51 @@ textarea {
     }
   }
   
-    .project-number-wrapper {
-      position: relative;
-      &::before {
-        content: "";
-        position: absolute;
-        width: 80px;
-        height: 80px;
-        background: red;
-        top: 50%;
-        left: 50%;
-        transform: translateY(-50%) translateX(-50%);
-        z-index: -1;
+   
+    
+    .project-number {
+      position: absolute;
+      z-index: -1;
+      top: 0%;
+      left: 0%;
+      transform: translateY(-13rem);
+      opacity: 0.2;
+      // z-index: -1;
+      path {
+        fill: #fff;
       }
-
-
-
-      span {
-        font-size: 9.4rem;
       
+     
+
+      svg {
+        height: 400px;
+        path {
+          stroke-dashoffset: 747.0745239257812;
+          stroke-dasharray: 747.0745239257812;
+
+          animation: numberDraw 2s ease-out forwards;
+        }
+      }
+      
+    }
+
+    @keyframes numberDraw {
+      100% {
+        stroke-dashoffset: 0;
       }
     }
-    
 
     .video-wrapper {
       // perspective: 1000px;
-      flex: 1;
+      // flex: 1;
       transform: rotateX(-90deg);
-      width: 100%;
       opacity: 0;
       animation: imageOpacity 1s ease-in forwards 0.5s, imageRotate 0.5s ease-in forwards 0.5s;
       // border-radius: 20px;
       position: relative;
       display: flex;
-      flex-direction: column;
+      
+      // flex-direction: column;
     
 
       .project-description {
@@ -1723,15 +1734,6 @@ textarea {
           transition: opacity 0.5s ease-in;
         }
       
-        .title {
-          // transform: translateX(-100%) scale(0.5);
-          // transition: transform 0.5s ease-in 0.1s;
-        }
-
-        .text {
-          // transform: translateX(-100%);
-          // transition: transform 0.5s ease-in 0.15s;
-        }
 
         .button-wrapper {
           padding-top: 2.4rem;
@@ -1743,13 +1745,28 @@ textarea {
       }
     }
     
-    video {
-      object-fit: cover;
-      flex: 1;
-      transform: scale(1) translate(0px);
-      border-radius: 10px;
-      transition: transform 0.5s cubic-bezier(0.25, 0.1, 0.25, 1.1);
+
+    .video-inner-wrapper {
+      display: flex;
+      justify-content: flex-end;
       
+      
+    }
+
+    video {
+      box-shadow: 0px 10px 15px -3px rgba(0,0,0,0.1);
+      object-fit: cover;
+      // flex: 1;
+      transform: scale(1) translate(0);
+      // border-radius: 10px;
+      transition: transform 0.5s cubic-bezier(0.25, 0.1, 0.25, 1.1);
+      // height: 100%;
+     
+      width: 80%;
+      right: 0;
+
+    
+
     }
 
     &.show {
