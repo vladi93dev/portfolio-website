@@ -1182,7 +1182,7 @@ textarea {
 }
 .projects .project:nth-child(even) .project-number {
   left: 50%;
-  transform: translateY(-13rem) translateX(-3.6rem);
+  transform: translateY(-13rem) translateX(0rem);
 }
 .projects .project:hover .video-wrapper .project-description {
   transform: translateX(0%);
