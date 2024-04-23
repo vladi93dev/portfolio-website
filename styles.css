@@ -1184,6 +1184,9 @@ textarea {
   left: 50%;
   transform: translateY(-13rem) translateX(0rem);
 }
+.projects .project:nth-child(even) .video-inner-wrapper {
+  justify-content: flex-start;
+}
 .projects .project:hover .video-wrapper .project-description {
   transform: translateX(0%);
   backdrop-filter: blur(5px);

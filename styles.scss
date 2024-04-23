@@ -1587,6 +1587,10 @@ textarea {
         left: 50%;
         transform: translateY(-13rem) translateX(0rem);
       }
+
+      .video-inner-wrapper {
+        justify-content: flex-start;
+      }
     }
 
     &:hover {
