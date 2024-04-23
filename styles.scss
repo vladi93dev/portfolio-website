@@ -1545,7 +1545,6 @@ textarea {
     // overflow: scroll;
     gap: 17.6rem;
     position: relative;
-    // flex: 1 0 100%;
  
   }
 
@@ -1580,8 +1579,42 @@ textarea {
     display: flex;
     gap: 1.6rem;
     position: relative;
-    // margin: 100rem 0;
 
+    .video-wrapper {
+      opacity: 0;
+      position: relative;
+      display: flex;
+      
+      transform: rotateX(-90deg);
+      transition: opacity 1s ease-out 1s, transform 0.5s ease-out 1s;
+    
+    }
+
+
+
+    .project-number {
+      position: absolute;
+      z-index: -1;
+      top: 0%;
+      left: 0%;
+      transform: translateY(-13rem) translateX(0px);
+      opacity: 0.2;
+      height: 21.8rem;
+      path {
+        transition: stroke-dashoffset 1s ease-out, fill 0.5s ease-out 1s;
+        fill: transparent;
+        stroke: 3px;
+
+      }
+      
+      
+      
+    }
+
+    // .project
+  
+
+    // .project
     &:nth-child(even) {
       .project-number {
         left: 50%;
@@ -1592,6 +1625,39 @@ textarea {
         justify-content: flex-start;
       }
     }
+
+
+    &:nth-child(1) {
+      .project-number {
+        path {
+          stroke-dashoffset: 911.5760498046875;
+          stroke-dasharray: 911.5760498046875;
+          
+        }
+      }
+    }
+
+    &:nth-child(2) {
+      .project-number {
+        path {
+          stroke-dashoffset: 1247.87414550781255;
+          stroke-dasharray: 1247.8741455078125;
+        }
+      }
+    }
+
+    &:nth-child(3) {
+      .project-number {
+        path {
+          stroke-dashoffset: 1297.398193359375;
+          stroke-dasharray: 1297.398193359375;
+        }
+      }
+    }
+
+    
+
+
 
     &:hover {
       .video-wrapper {
@@ -1646,6 +1712,23 @@ textarea {
      
       }
     }
+
+    &.show {
+      .project-number {
+        path {
+          fill: #fff;
+          stroke: #fff;
+          stroke-dashoffset: 0;
+          
+        }
+      }
+
+
+      .video-wrapper {
+        opacity: 1;
+        transform: rotateX(0deg);
+      }
+    }
   }
 
   @keyframes pulse {
@@ -1664,102 +1747,8 @@ textarea {
   
    
     
-    .project-number {
-      position: absolute;
-      z-index: -1;
-      top: 0%;
-      left: 0%;
-      transform: translateY(-13rem) translateX(0px);
-      opacity: 0.2;
-      height: 21.8rem;
-      
-     
-      
-      
-      
-      path {
-        fill: #fff;
-      }
-
-      svg {
-        height: 400px;
-        path {
-          stroke-dashoffset: 747.0745239257812;
-          stroke-dasharray: 747.0745239257812;
-
-          animation: numberDraw 2s ease-out forwards;
-        }
-      }
-      
-    }
-
-    @keyframes numberDraw {
-      100% {
-        stroke-dashoffset: 0;
-      }
-    }
-
-    .video-wrapper {
-      // perspective: 1000px;
-      // flex: 1;
-      transform: rotateX(-90deg);
-      opacity: 0;
-      animation: imageOpacity 1s ease-in forwards 0.5s, imageRotate 0.5s ease-in forwards 0.5s;
-      // border-radius: 20px;
-      position: relative;
-      display: flex;
-      
-      // flex-direction: column;
-
-      
     
-
-      .project-description {
-        overflow: hidden;
-        position: absolute;
-        text-align: start;
-        display: flex;
-        flex-direction: column;
-        justify-content: space-evenly;
-        top: 0;
-        bottom: 0;
-        left: 0;
-        right: 0;
-        padding: 1.6rem;
-        width: 100%;
-        height: 250px;
-        z-index: 50;
-        opacity: 0;
-        color: #333;
-        transform: translateX(calc(-100% - 1.6rem));
-        transition: opacity 0.5s ease-in 0.3s, background-color 1s ease-in, transform 0.3s ease-out;
-
-        &::before {
-          opacity: 0;
-          position: absolute;
-          content: "";
-
-          background: rgba(255, 255, 255, 0.2);
-          border-radius: 5px;
-          box-shadow: 0 4px 30px rgba(0, 0, 0, 0.1);
-          border: 1px solid rgba(255, 255, 255, 0.3);
-          height: 100%;
-          width: 100%;
-          top: 0;
-          left: 0;
-          transition: opacity 0.5s ease-in;
-        }
-      
-
-        .button-wrapper {
-          padding-top: 2.4rem;
-          // transform: translateX(-100%);
-          // transition: transform 0.5s ease-in 0.2s;
-        }
-        
-
-      }
-    }
+    
     
 
     .video-inner-wrapper {
@@ -1792,6 +1781,52 @@ textarea {
         // transform: rotateX(0deg);
       }
     }
+  }
+
+  .project-description {
+    overflow: hidden;
+    position: absolute;
+    text-align: start;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-evenly;
+    top: 0;
+    bottom: 0;
+    left: 0;
+    right: 0;
+    padding: 1.6rem;
+    width: 100%;
+    height: 250px;
+    z-index: 50;
+    opacity: 0;
+    color: #333;
+    transform: translateX(calc(-100% - 1.6rem));
+    transition: opacity 0.5s ease-in 0.3s, background-color 1s ease-in, transform 0.3s ease-out;
+
+    &::before {
+      opacity: 0;
+      position: absolute;
+      content: "";
+
+      background: rgba(255, 255, 255, 0.2);
+      border-radius: 5px;
+      box-shadow: 0 4px 30px rgba(0, 0, 0, 0.1);
+      border: 1px solid rgba(255, 255, 255, 0.3);
+      height: 100%;
+      width: 100%;
+      top: 0;
+      left: 0;
+      transition: opacity 0.5s ease-in;
+    }
+  
+
+    .button-wrapper {
+      padding-top: 2.4rem;
+      // transform: translateX(-100%);
+      // transition: transform 0.5s ease-in 0.2s;
+    }
+    
+
   }
 
   .pricing {
@@ -2049,17 +2084,7 @@ textarea {
   }
 }
 
-@keyframes imageRotate {
-  0% {
-    transform: rotateX(-90deg);
-    // opacity: 0;
-  }
 
-  100% {
-    transform: rotateX(0deg);
-    // opacity: 1;
-  }
-}
 
 @keyframes imageScale {
   0% {
@@ -2071,15 +2096,15 @@ textarea {
 }
 
 
-@keyframes imageOpacity {
-  0% {
-    opacity: 0;
-  }
+// @keyframes imageOpacity {
+//   0% {
+//     opacity: 0;
+//   }
 
-  100% {
-    opacity: 1;
-  }
-}
+//   100% {
+//     opacity: 1;
+//   }
+// }
 
 @keyframes arrowMove {
   0% {

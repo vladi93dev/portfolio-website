@@ -1180,12 +1180,45 @@ textarea {
   gap: 1.6rem;
   position: relative;
 }
+.projects .project .video-wrapper {
+  opacity: 0;
+  position: relative;
+  display: flex;
+  transform: rotateX(-90deg);
+  transition: opacity 1s ease-out 1s, transform 0.5s ease-out 1s;
+}
+.projects .project .project-number {
+  position: absolute;
+  z-index: -1;
+  top: 0%;
+  left: 0%;
+  transform: translateY(-13rem) translateX(0px);
+  opacity: 0.2;
+  height: 21.8rem;
+}
+.projects .project .project-number path {
+  transition: stroke-dashoffset 1s ease-out, fill 0.5s ease-out 1s;
+  fill: transparent;
+  stroke: 3px;
+}
 .projects .project:nth-child(even) .project-number {
   left: 50%;
   transform: translateY(-13rem) translateX(0rem);
 }
 .projects .project:nth-child(even) .video-inner-wrapper {
   justify-content: flex-start;
+}
+.projects .project:nth-child(1) .project-number path {
+  stroke-dashoffset: 911.5760498047;
+  stroke-dasharray: 911.5760498047;
+}
+.projects .project:nth-child(2) .project-number path {
+  stroke-dashoffset: 1247.8741455078;
+  stroke-dasharray: 1247.8741455078;
+}
+.projects .project:nth-child(3) .project-number path {
+  stroke-dashoffset: 1297.3981933594;
+  stroke-dasharray: 1297.3981933594;
 }
 .projects .project:hover .video-wrapper .project-description {
   transform: translateX(0%);
@@ -1224,6 +1257,15 @@ textarea {
   transform: scale(0.6) translate(50px, 50px);
   animation: pulse 2s ease-in infinite alternate;
 }
+.projects .project.show .project-number path {
+  fill: #fff;
+  stroke: #fff;
+  stroke-dashoffset: 0;
+}
+.projects .project.show .video-wrapper {
+  opacity: 1;
+  transform: rotateX(0deg);
+}
 @keyframes pulse {
   0% {
     filter: blur(0px);
@@ -1235,39 +1277,24 @@ textarea {
     filter: blur(0px);
   }
 }
-.projects .project-number {
-  position: absolute;
-  z-index: -1;
-  top: 0%;
-  left: 0%;
-  transform: translateY(-13rem) translateX(0px);
-  opacity: 0.2;
-  height: 21.8rem;
-}
-.projects .project-number path {
-  fill: #fff;
-}
-.projects .project-number svg {
-  height: 400px;
-}
-.projects .project-number svg path {
-  stroke-dashoffset: 747.0745239258;
-  stroke-dasharray: 747.0745239258;
-  animation: numberDraw 2s ease-out forwards;
-}
-@keyframes numberDraw {
-  100% {
-    stroke-dashoffset: 0;
-  }
-}
-.projects .video-wrapper {
-  transform: rotateX(-90deg);
-  opacity: 0;
-  animation: imageOpacity 1s ease-in forwards 0.5s, imageRotate 0.5s ease-in forwards 0.5s;
-  position: relative;
+.projects .video-inner-wrapper {
   display: flex;
+  justify-content: flex-end;
 }
-.projects .video-wrapper .project-description {
+.projects video {
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.2);
+  object-fit: cover;
+  border-radius: 3px;
+  transform: scale(1) translate(0);
+  transition: transform 0.5s cubic-bezier(0.25, 0.1, 0.25, 1.1);
+  width: 80%;
+  right: 0;
+}
+.projects.show .image-wrapper {
+  opacity: 1;
+}
+
+.project-description {
   overflow: hidden;
   position: absolute;
   text-align: start;
@@ -1287,7 +1314,7 @@ textarea {
   transform: translateX(calc(-100% - 1.6rem));
   transition: opacity 0.5s ease-in 0.3s, background-color 1s ease-in, transform 0.3s ease-out;
 }
-.projects .video-wrapper .project-description::before {
+.project-description::before {
   opacity: 0;
   position: absolute;
   content: "";
@@ -1301,24 +1328,8 @@ textarea {
   left: 0;
   transition: opacity 0.5s ease-in;
 }
-.projects .video-wrapper .project-description .button-wrapper {
+.project-description .button-wrapper {
   padding-top: 2.4rem;
-}
-.projects .video-inner-wrapper {
-  display: flex;
-  justify-content: flex-end;
-}
-.projects video {
-  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.2);
-  object-fit: cover;
-  border-radius: 3px;
-  transform: scale(1) translate(0);
-  transition: transform 0.5s cubic-bezier(0.25, 0.1, 0.25, 1.1);
-  width: 80%;
-  right: 0;
-}
-.projects.show .image-wrapper {
-  opacity: 1;
 }
 
 .pricing {
@@ -1515,28 +1526,12 @@ textarea {
     background-color: #4C8C9D;
   }
 }
-@keyframes imageRotate {
-  0% {
-    transform: rotateX(-90deg);
-  }
-  100% {
-    transform: rotateX(0deg);
-  }
-}
 @keyframes imageScale {
   0% {
     transform: scale(0);
   }
   100% {
     transform: scale(1);
-  }
-}
-@keyframes imageOpacity {
-  0% {
-    opacity: 0;
-  }
-  100% {
-    opacity: 1;
   }
 }
 @keyframes arrowMove {

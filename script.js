@@ -252,3 +252,25 @@ skillPanelCloseBtn.addEventListener('click', () => {
   });
 
 });
+
+
+// PROJECTS SECTION
+const projectEls = document.querySelectorAll('.project');
+
+let projectsObserver = new IntersectionObserver((entries => {
+  entries.forEach((entry) => {
+    if(entry.isIntersecting) {
+      entry.target.classList.add('show');
+    } 
+  })
+}), {
+  threshold: 0.3
+});
+
+projectEls.forEach(projectEl => {
+    projectsObserver.observe(projectEl);
+});
+
+
+
+
