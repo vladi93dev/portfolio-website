@@ -1593,6 +1593,16 @@ textarea {
       }
     }
 
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
     &:hover {
       .video-wrapper {
         .project-description {
@@ -1704,12 +1714,14 @@ textarea {
       // flex: 1;
       transform: rotateX(-90deg);
       opacity: 0;
-      animation: imageOpacity 1s ease-in forwards 0.5s, imageRotate 0.5s ease-in forwards 0.5s;
+      // animation: imageOpacity 1s ease-in forwards 0.5s, imageRotate 0.5s ease-in forwards 0.5s;
       // border-radius: 20px;
       position: relative;
       display: flex;
       
       // flex-direction: column;
+
+      
     
 
       .project-description {
@@ -1775,7 +1787,7 @@ textarea {
       transform: scale(1) translate(0);
       // border-radius: 10px;
       transition: transform 0.5s cubic-bezier(0.25, 0.1, 0.25, 1.1);
-      // height: 100%;
+
      
       width: 80%;
       right: 0;
