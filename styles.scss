@@ -1593,16 +1593,6 @@ textarea {
       }
     }
 
-    
-    
-    
-    
-    
-    
-    
-    
-    
-    
     &:hover {
       .video-wrapper {
         .project-description {
@@ -1714,7 +1704,7 @@ textarea {
       // flex: 1;
       transform: rotateX(-90deg);
       opacity: 0;
-      // animation: imageOpacity 1s ease-in forwards 0.5s, imageRotate 0.5s ease-in forwards 0.5s;
+      animation: imageOpacity 1s ease-in forwards 0.5s, imageRotate 0.5s ease-in forwards 0.5s;
       // border-radius: 20px;
       position: relative;
       display: flex;

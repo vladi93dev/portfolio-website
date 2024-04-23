@@ -1263,6 +1263,7 @@ textarea {
 .projects .video-wrapper {
   transform: rotateX(-90deg);
   opacity: 0;
+  animation: imageOpacity 1s ease-in forwards 0.5s, imageRotate 0.5s ease-in forwards 0.5s;
   position: relative;
   display: flex;
 }
