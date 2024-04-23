@@ -1180,6 +1180,10 @@ textarea {
   gap: 1.6rem;
   position: relative;
 }
+.projects .project:nth-child(even) .project-number {
+  left: 50%;
+  transform: translateY(-13rem) translateX(-3.6rem);
+}
 .projects .project:hover .video-wrapper .project-description {
   transform: translateX(0%);
   backdrop-filter: blur(5px);
@@ -1215,7 +1219,6 @@ textarea {
 }
 .projects .project:hover video {
   transform: scale(0.6) translate(50px, 50px);
-  box-shadow: 5px 0px 50px rgba(51, 51, 51, 0.5);
   animation: pulse 2s ease-in infinite alternate;
 }
 @keyframes pulse {
@@ -1234,8 +1237,9 @@ textarea {
   z-index: -1;
   top: 0%;
   left: 0%;
-  transform: translateY(-13rem);
+  transform: translateY(-13rem) translateX(0px);
   opacity: 0.2;
+  height: 21.8rem;
 }
 .projects .project-number path {
   fill: #fff;
@@ -1302,8 +1306,9 @@ textarea {
   justify-content: flex-end;
 }
 .projects video {
-  box-shadow: 0px 10px 15px -3px rgba(0, 0, 0, 0.1);
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.2);
   object-fit: cover;
+  border-radius: 3px;
   transform: scale(1) translate(0);
   transition: transform 0.5s cubic-bezier(0.25, 0.1, 0.25, 1.1);
   width: 80%;
