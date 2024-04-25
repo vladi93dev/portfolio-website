@@ -650,8 +650,9 @@ textarea {
   height: 100%;
   font-optical-sizing: auto;
   display: flex;
-  background-image: url(./images/profile_2.png);
+  align-items: flex-start;
   background-position: center left;
+  background: #1a3036;
   background-size: cover;
   background-repeat: no-repeat;
   flex-direction: column;
@@ -670,25 +671,10 @@ textarea {
   display: block;
   z-index: 0;
 }
-.hero::after {
-  content: "";
-  position: absolute;
-  top: 0;
-  left: 0;
-  width: 100%;
-  height: 100%;
-  background: url(./images/profile_2.png);
-  background-repeat: no-repeat;
-  background-size: cover;
-  opacity: 0.5;
-  mix-blend-mode: hard-light;
-  animation: animateGlitch 0.3s linear 4;
-}
 @keyframes animateGlitch {
   0% {
     background-position: 0 0;
     filter: hue-rotate(0deg);
-    mix-blend-mode: normal;
   }
   10% {
     background-position: 5px 0;
@@ -720,7 +706,6 @@ textarea {
   100% {
     background-position: 0 0;
     filter: hue-rotate(360deg);
-    mix-blend-mode: normal;
   }
 }
 .hero .text-wrapper {
@@ -729,20 +714,93 @@ textarea {
   flex-direction: column;
   justify-content: center;
 }
-.hero .word-wrapper {
-  overflow: hidden;
+.hero .typewriter {
+  position: relative;
+}
+.hero .typewriter::before {
+  content: "";
+  position: absolute;
+  width: 3px;
+  height: 100%;
+  top: 0;
+  right: 0;
+  background: #19aad2;
+  animation: blinkCursor 0.8s steps(3) infinite, moveCursor 1s steps(5);
+}
+@keyframes moveCursor {
+  0% {
+    left: 0%;
+  }
+  100% {
+    left: 100%;
+  }
+}
+@keyframes blinkCursor {
+  0%, 75% {
+    opacity: 1;
+  }
+  76%, 100% {
+    opacity: 0;
+  }
 }
 .hero .text {
-  opacity: 0;
-  transform: rotateX(-100deg) translateY(-100%);
-  animation: textMove 0.4s ease-in forwards, textOpacity 1s ease-in forwards;
+  opacity: 1;
+  text-transform: uppercase;
+  display: inline-block;
 }
 .hero .text.name {
-  background-color: #4C8C9D;
-  background-image: linear-gradient(45deg, #4C8C9D, #2b4f58);
-  background-size: 100%;
-  background-clip: text;
-  -webkit-text-fill-color: transparent;
+  display: inline-block;
+  text-shadow: 0 0 5px #fff, 0 0 10px #fff, 0 0 20px #fff, 0 0 40px #19aad2, 0 0 80px #19aad2, 0 0 90px #19aad2, 0 0 100px #19aad2, 0 0 150px #19aad2;
+}
+.hero .text.name:nth-child(1) {
+  animation: typing 1s steps(5) forwards;
+  overflow: hidden;
+}
+@keyframes typing {
+  0% {
+    width: 0%;
+  }
+  100% {
+    width: 100%;
+  }
+}
+.hero .text .text-delay {
+  animation: flicker 500ms linear;
+}
+.hero .text .text-delay:nth-child(1) {
+  animation-delay: 0.8s;
+}
+.hero .text .text-delay:nth-child(2) {
+  animation-delay: 1.4s;
+}
+.hero .text .text-delay:nth-child(3) {
+  animation-delay: 1.8rem;
+}
+@keyframes flicker {
+  0% {
+    opacity: 0;
+  }
+  10% {
+    opacity: 1;
+  }
+  20% {
+    opacity: 0;
+  }
+  40% {
+    opacity: 1;
+  }
+  50% {
+    opacity: 0;
+  }
+  60% {
+    opacity: 1;
+  }
+  80% {
+    opacity: 0;
+  }
+  100% {
+    opacity: 1;
+  }
 }
 .hero .text.role {
   font-weight: 300;
