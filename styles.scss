@@ -843,12 +843,9 @@ textarea {
   height: 100%;
   font-optical-sizing: auto;
   display: flex;
-  // background-image: url(./images/profile_2_var1.png);
-  // border-bottom: 3px solid #4C8C9D;
   align-items: flex-start;
   background-position: center left;
   background: darken(#4C8C9D, 30%);
-  // filter:hue-rotate();
   background-size:cover;
   background-repeat: no-repeat;
   flex-direction: column;
@@ -864,26 +861,9 @@ textarea {
     right: 0;
     bottom: 0;
     top: 0;
-    // background: lighten(rgba(76, 140, 157, 0.5), 10%);
     display: block;
     z-index: 0;
   }
-
-  // &::after {
-  //   content: "";
-  //   position: absolute;
-  //   top: 0;
-  //   left: 0;
-  //   width: 100%;
-  //   height: 100%;
-  //   background: url(./images/profile_2_var1.png);
-  //   background-repeat: no-repeat;
-  //   background-size: cover;
-  //   opacity: 0.5;
-  //   mix-blend-mode: hard-light;
-  //   animation: animateGlitch  0.5s linear 0.5s;
-    
-  // }
 
 
 
@@ -939,17 +919,14 @@ textarea {
 
   }
    
-  .text-wrapper {
-    flex: 1;
-    display: flex;
-    flex-direction: column;
-    justify-content: center;
-  }
-
   .typewriter {
+    // padding: 0.8rem;
     position: relative;
+    // overflow: hidden;
+    animation: typing 1s steps(5) ease-out;
+    display: inline-block;
+    // padding-left: 1.6rem;
     &::before {
-      
       content: "";
       position: absolute;
       width: 3px;
@@ -959,6 +936,12 @@ textarea {
       background:#19aad2;
       animation: blinkCursor 0.8s steps(3) infinite, moveCursor 1s steps(5);
       
+    }
+
+    &:nth-child(2) {
+      &::before {
+        animation: blinkCursor 0.8s steps(3) infinite, moveCursor 1s steps(8) 1.4s;
+      }
     }
   }
 
@@ -993,9 +976,16 @@ textarea {
     
     
     &.name {
-      
-      display: inline-block;
-     text-shadow: 
+     display: inline-block;
+    //  text-shadow: 
+    //   0 0 5px #fff,
+    //   0 0 10px #fff,
+    //   0 0 10px #19aad2,
+    //   0 0 15px #19aad2, 
+    //   0 0 15px #19aad2,
+    //   0 0 20px #19aad2,
+    //   0 0 20px #19aad2;
+      text-shadow: 
       0 0 5px #fff,
       0 0 10px #fff,
       0 0 20px #fff,
@@ -1004,24 +994,14 @@ textarea {
       0 0 90px #19aad2,
       0 0 100px #19aad2,
       0 0 150px #19aad2;
-
-
-      &:nth-child(1) {
-        animation: typing 1s steps(5) forwards;
-        overflow: hidden;  
-      }
+  
     }
 
-    @keyframes typing {
-      0%{
-        width: 0%;
-      }
-      100% { 
-        width: 100%;
-      }
-    }
+  
     
 
+
+   
     .text-delay {
       animation: flicker 500ms linear;
     }
@@ -1092,6 +1072,71 @@ textarea {
       animation-delay: 1.5s;
     }
   }
+
+  .letter{
+    animation: typing 0.08s linear forwards;
+    opacity: 0;
+     
+    &:nth-child(1) {
+      animation-delay: 0.2s;
+    }
+
+    &:nth-child(2) {
+      animation-delay: 0.4s;
+    }
+
+    &:nth-child(3) {
+      animation-delay: 0.6s;
+    }
+
+    &:nth-child(4) {
+      animation-delay: 0.8s;
+    }
+    &:nth-child(5) {
+      animation-delay: 1s;
+    
+    }
+
+  }
+
+  .last-name {
+    .letter {
+      &:nth-child(1) {
+        animation-delay: 1.5s;
+      }
+      &:nth-child(2) {
+        animation-delay: 1.4s;
+      }
+      &:nth-child(3) {
+        animation-delay: 1.6s;
+      }
+      &:nth-child(4) {
+        animation-delay: 1.8s;
+      }
+      &:nth-child(5) {
+        animation-delay: 2s;
+      }
+      &:nth-child(6) {
+        animation-delay: 2.2s;
+      }
+      &:nth-child(7) {
+        animation-delay: 2.4s;
+      }
+      &:nth-child(8) {
+        animation-delay: 2.6s;
+      }
+    }
+  }
+
+  @keyframes typing {
+    0%{
+      opacity: 0;
+    }
+    100% { 
+      opacity: 1;
+    }
+  }
+
 
   .button-wrapper {
     height: 50px;

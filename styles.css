@@ -708,14 +708,10 @@ textarea {
     filter: hue-rotate(360deg);
   }
 }
-.hero .text-wrapper {
-  flex: 1;
-  display: flex;
-  flex-direction: column;
-  justify-content: center;
-}
 .hero .typewriter {
   position: relative;
+  animation: typing 1s steps(5) ease-out;
+  display: inline-block;
 }
 .hero .typewriter::before {
   content: "";
@@ -726,6 +722,9 @@ textarea {
   right: 0;
   background: #19aad2;
   animation: blinkCursor 0.8s steps(3) infinite, moveCursor 1s steps(5);
+}
+.hero .typewriter:nth-child(2)::before {
+  animation: blinkCursor 0.8s steps(3) infinite, moveCursor 1s steps(8) 1.4s;
 }
 @keyframes moveCursor {
   0% {
@@ -751,18 +750,6 @@ textarea {
 .hero .text.name {
   display: inline-block;
   text-shadow: 0 0 5px #fff, 0 0 10px #fff, 0 0 20px #fff, 0 0 40px #19aad2, 0 0 80px #19aad2, 0 0 90px #19aad2, 0 0 100px #19aad2, 0 0 150px #19aad2;
-}
-.hero .text.name:nth-child(1) {
-  animation: typing 1s steps(5) forwards;
-  overflow: hidden;
-}
-@keyframes typing {
-  0% {
-    width: 0%;
-  }
-  100% {
-    width: 100%;
-  }
 }
 .hero .text .text-delay {
   animation: flicker 500ms linear;
@@ -816,6 +803,57 @@ textarea {
 }
 .hero .text.text-4 {
   animation-delay: 1.5s;
+}
+.hero .letter {
+  animation: typing 0.08s linear forwards;
+  opacity: 0;
+}
+.hero .letter:nth-child(1) {
+  animation-delay: 0.2s;
+}
+.hero .letter:nth-child(2) {
+  animation-delay: 0.4s;
+}
+.hero .letter:nth-child(3) {
+  animation-delay: 0.6s;
+}
+.hero .letter:nth-child(4) {
+  animation-delay: 0.8s;
+}
+.hero .letter:nth-child(5) {
+  animation-delay: 1s;
+}
+.hero .last-name .letter:nth-child(1) {
+  animation-delay: 1.5s;
+}
+.hero .last-name .letter:nth-child(2) {
+  animation-delay: 1.4s;
+}
+.hero .last-name .letter:nth-child(3) {
+  animation-delay: 1.6s;
+}
+.hero .last-name .letter:nth-child(4) {
+  animation-delay: 1.8s;
+}
+.hero .last-name .letter:nth-child(5) {
+  animation-delay: 2s;
+}
+.hero .last-name .letter:nth-child(6) {
+  animation-delay: 2.2s;
+}
+.hero .last-name .letter:nth-child(7) {
+  animation-delay: 2.4s;
+}
+.hero .last-name .letter:nth-child(8) {
+  animation-delay: 2.6s;
+}
+@keyframes typing {
+  0% {
+    opacity: 0;
+  }
+  100% {
+    opacity: 1;
+  }
 }
 .hero .button-wrapper {
   height: 50px;
