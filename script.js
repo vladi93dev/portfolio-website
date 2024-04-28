@@ -273,4 +273,55 @@ projectEls.forEach(projectEl => {
 
 
 
+// HERO ANIMATIONS
+
+window.addEventListener('load', () => {
+  setTimeout(() => {
+    let firstNameLetterEls = document.querySelectorAll('.first-name > .letter');
+
+    firstNameLetterEls.forEach((letter, i) => {
+      letter.classList.add('show');
+
+      const cursorElFirst = document.querySelector('.typewriter:nth-child(1)');
+    
+      cursorElFirst.classList.add('moved');
+
+      if(firstNameLetterEls[firstNameLetterEls.length - 1]) {
+        firstNameLetterEls[i].addEventListener('animationend', () => {
+          setTimeout(() => {
+            cursorElFirst.classList.add('done');
+
+            const cursorElLast = document.querySelector('.typewriter:nth-child(2)');
+
+            cursorElLast.classList.add('moved');
+  
+            let lastNameLetterEls = document.querySelectorAll('.last-name > .letter');
+  
+            lastNameLetterEls.forEach(letter => {
+              letter.classList.add('show');
+
+              if(lastNameLetterEls[lastNameLetterEls.length - 1]) {
+                lastNameLetterEls[i].addEventListener('animationend', () => {
+                  setTimeout(() => {
+                    lastNameLetterEls[3].classList.add('text-delay');
+                  }, 1400)
+
+                  setTimeout(() => {
+                    cursorElLast.classList.add('done');
+                  }, 1700);
+                })
+              }
+            });
+  
+          }, 1500);
+         
+        })
+      }
+    });
+    
+   
+  }, 50);
+  
+  
+});
 

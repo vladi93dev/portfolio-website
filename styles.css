@@ -33,7 +33,7 @@ a {
 }
 
 h1 {
-  font-size: 6rem;
+  font-size: 5.6rem;
 }
 
 h2 {
@@ -710,21 +710,29 @@ textarea {
 }
 .hero .typewriter {
   position: relative;
-  animation: typing 1s steps(5) ease-out;
   display: inline-block;
 }
-.hero .typewriter::before {
+.hero .typewriter.moved {
+  opacity: 1;
+}
+.hero .typewriter.moved::before {
   content: "";
   position: absolute;
   width: 3px;
   height: 100%;
   top: 0;
-  right: 0;
+  left: 0;
   background: #19aad2;
-  animation: blinkCursor 0.8s steps(3) infinite, moveCursor 1s steps(5);
+  animation: blinkCursor 0.8s steps(3) infinite, moveCursor 1s steps(5) forwards;
 }
-.hero .typewriter:nth-child(2)::before {
-  animation: blinkCursor 0.8s steps(3) infinite, moveCursor 1s steps(8) 1.4s;
+.hero .typewriter.done::before {
+  width: 0;
+}
+.hero .typewriter:nth-child(2).moved {
+  opacity: 1;
+}
+.hero .typewriter:nth-child(2).moved::before {
+  animation: blinkCursor 0.8s steps(3) infinite, moveCursor 1s steps(8) forwards;
 }
 @keyframes moveCursor {
   0% {
@@ -805,51 +813,62 @@ textarea {
   animation-delay: 1.5s;
 }
 .hero .letter {
-  animation: typing 0.08s linear forwards;
   opacity: 0;
 }
-.hero .letter:nth-child(1) {
+.hero .letter.show {
+  animation: typing 1s linear forwards;
+}
+.hero .letter.show.text-delay {
+  animation: flicker 0.5s ease-in;
+}
+.hero .letter.show:nth-child(1) {
   animation-delay: 0.2s;
 }
-.hero .letter:nth-child(2) {
+.hero .letter.show:nth-child(2) {
   animation-delay: 0.4s;
 }
-.hero .letter:nth-child(3) {
+.hero .letter.show:nth-child(3) {
   animation-delay: 0.6s;
 }
-.hero .letter:nth-child(4) {
+.hero .letter.show:nth-child(4) {
   animation-delay: 0.8s;
 }
-.hero .letter:nth-child(5) {
+.hero .letter.show:nth-child(5) {
   animation-delay: 1s;
 }
-.hero .last-name .letter:nth-child(1) {
-  animation-delay: 1.5s;
+.hero .last-name .letter {
+  opacity: 0;
 }
-.hero .last-name .letter:nth-child(2) {
-  animation-delay: 1.4s;
+.hero .last-name .letter.show {
+  animation: typing 1s linear forwards;
 }
-.hero .last-name .letter:nth-child(3) {
-  animation-delay: 1.6s;
+.hero .last-name .letter.show:nth-child(1) {
+  animation-delay: 0.125s;
 }
-.hero .last-name .letter:nth-child(4) {
-  animation-delay: 1.8s;
+.hero .last-name .letter.show:nth-child(2) {
+  animation-delay: 0.25s;
 }
-.hero .last-name .letter:nth-child(5) {
-  animation-delay: 2s;
+.hero .last-name .letter.show:nth-child(3) {
+  animation-delay: 0.375s;
 }
-.hero .last-name .letter:nth-child(6) {
-  animation-delay: 2.2s;
+.hero .last-name .letter.show:nth-child(4) {
+  animation-delay: 0.5s;
 }
-.hero .last-name .letter:nth-child(7) {
-  animation-delay: 2.4s;
+.hero .last-name .letter.show:nth-child(5) {
+  animation-delay: 0.625s;
 }
-.hero .last-name .letter:nth-child(8) {
-  animation-delay: 2.6s;
+.hero .last-name .letter.show:nth-child(6) {
+  animation-delay: 0.75s;
+}
+.hero .last-name .letter.show:nth-child(7) {
+  animation-delay: 0.875s;
+}
+.hero .last-name .letter.show:nth-child(8) {
+  animation-delay: 1s;
 }
 @keyframes typing {
-  0% {
-    opacity: 0;
+  60% {
+    opacity: 1;
   }
   100% {
     opacity: 1;
