@@ -303,8 +303,8 @@ window.addEventListener('load', () => {
               if(lastNameLetterEls[lastNameLetterEls.length - 1]) {
                 lastNameLetterEls[i].addEventListener('animationend', () => {
                   setTimeout(() => {
-                    lastNameLetterEls[3].classList.add('text-delay');
-                  }, 1400)
+  
+                  }, 1200)
 
                   setTimeout(() => {
                     cursorElLast.classList.add('done');
