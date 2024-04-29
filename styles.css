@@ -971,8 +971,9 @@ textarea {
   flex-direction: column;
   align-items: center;
   height: auto;
+  min-height: 100%;
   width: 100%;
-  padding: 4rem 0rem;
+  padding-top: 4rem;
 }
 .skills h2 {
   color: #4C8C9D;
