@@ -973,7 +973,7 @@ textarea {
   height: auto;
   min-height: 100%;
   width: 100%;
-  padding-top: 4rem;
+  padding: 4rem 0rem;
 }
 .skills h2 {
   color: #4C8C9D;
