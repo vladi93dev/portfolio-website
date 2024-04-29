@@ -308,7 +308,13 @@ window.addEventListener('load', () => {
 
                   setTimeout(() => {
                     cursorElLast.classList.add('done');
-                  }, 1700);
+                    
+                    const letterPathEls = document.querySelectorAll('.role > path');
+
+                    letterPathEls.forEach(letterPath => {
+                      letterPath.classList.add('show');
+                    })
+                  }, 500);
                 })
               }
             });
