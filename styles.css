@@ -970,7 +970,7 @@ textarea {
   display: flex;
   flex-direction: column;
   align-items: center;
-  height: auto;
+  height: 100%;
   width: 100%;
   padding: 4rem 0rem;
 }
@@ -989,10 +989,11 @@ textarea {
   display: grid;
   grid-template-columns: repeat(3, 1fr);
   gap: 0.4rem;
+  height: 100%;
 }
 .skills .skill {
   position: relative;
-  height: 130px;
+  height: 100%;
   border-radius: 3px;
   animation: moveSkill 1s ease-in infinite alternate;
   transition: background 0.5s cubic-bezier(0.55, 0.055, 0.675, 0.19), opacity 0.3s ease-in, visibility 0.3s ease-in, transform 0.3s ease-out;
