@@ -557,7 +557,7 @@ header {
       position: absolute;
       width: 850px;
       height: 850px;
-      background-image: conic-gradient(transparent, transparent, transparent, #4C8C9D);
+      background-image: conic-gradient(transparent, transparent, transparent, #19aad2);
       animation: animate 4s linear infinite;
       overflow: hidden;
       top: -50%;
@@ -569,7 +569,8 @@ header {
       position: absolute;
       width: 850px;
       height: 850px;
-      background-image: conic-gradient(transparent, transparent, transparent, #4C8C9D);
+      background-image: conic-gradient(transparent, transparent, transparent, #19aad2);
+
       animation: animate 4s linear infinite;
       animation-delay: -2s;
       overflow: hidden;
@@ -845,7 +846,11 @@ textarea {
   display: flex;
   align-items: flex-start;
   background-position: center left;
-  background: darken(#4C8C9D, 30%);
+  
+  background: #333;
+  // background: darken(#E5E4E2, 50%);
+
+  // background: darken(#fff, 40%);
   background-size:cover;
   background-repeat: no-repeat;
   flex-direction: column;
@@ -853,6 +858,7 @@ textarea {
   letter-spacing: 5px;
   font-weight: 700;
   padding: 0.8rem;
+  z-index: 50;
 
   &::before {
     content: "";
@@ -865,6 +871,22 @@ textarea {
     z-index: 0;
   }
 
+  &::after {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0; 
+    background: #36454F;
+    width: 100%;
+    height: 100%;
+    clip-path: polygon(0% 0%, 100% 0%, 100% 100%);
+    z-index: -1;
+
+    
+
+
+    
+  }
 
 
 
@@ -993,13 +1015,15 @@ textarea {
      text-shadow: 
       0 0 5px #fff,
       0 0 10px #fff,
-      0 0 20px #fff,
-      0 0 40px #19aad2,
+      0 0 30px #19aad2,
       0 0 80px #19aad2, 
-      0 0 90px #19aad2,
-      0 0 100px #19aad2,
-      0 0 150px #19aad2;
+     
   
+
+      // box-shadow: 
+      // 0 0 5px #fff
+      // 0 0 0px rgba(25, 170, 210),
+      // 0 0 50px #19aad2;
     }
 
     
@@ -1092,7 +1116,7 @@ textarea {
       // stroke-width: 1px;
       // 671.2754516601562
       &.show {
-        animation: drawText 0.3s ease-out forwards, fillText 0.3s linear forwards;
+        animation: drawText 0.2s ease-in-out forwards, fillText 0.2s  forwards;
       }
     
       &:nth-child(3) {
@@ -1278,12 +1302,14 @@ textarea {
 }
 .skills {
   display: flex;
-
+ 
   flex-direction: column;
   align-items: center;
   height: 100%;
   width: 100%;
   padding: 4rem  0rem;
+  z-index: 50;
+
 
   h2 {
     color: $color-main;
@@ -1301,27 +1327,34 @@ textarea {
     padding: 0.8rem;
     display: grid;
     grid-template-columns: repeat(3, 1fr);
-    gap: 0.4rem;
+    gap: 0.8rem;
     height: 100%;
 
   }
 
 
   .skill {
+    box-shadow: 
+    0 0 5px #fff,
+    // 0 0 10px #fff,
+    0 0 0px rgba(25, 170, 210),
+    0 0 50px #19aad2;
+
     position: relative;
     // width: 50px;
     height: 100%;
     // background: #4C8C9D;
     border-radius: 3px;
     // transform: translateX();
+    // clip-path: polygon(0% 0%, 80% 0%, 80% 20%, 80% 100%);
     animation: moveSkill 1s ease-in infinite alternate;
-    transition: background 0.5s cubic-bezier(0.55, 0.055, 0.675, 0.19),  opacity 0.3s ease-in, visibility 0.3s ease-in, transform 0.3s ease-out;
+    transition: background 0.5s cubic-bezier(0.55, 0.055, 0.675, 0.19),  opacity 0.3s ease-in, visibility 0.3s ease-in, transform 0.3s ease-out, background-position 0.5s ease-in;
     cursor: pointer;
     opacity: 0;
     visibility: hidden;
     background-size: 500px 500px;
     background-position: 0% 0%;
-    
+    background: linear-gradient(#36454F, #36454F);
 
   
   
@@ -1342,7 +1375,7 @@ textarea {
     }
 
     &.html {
-      background: linear-gradient(to right, lighten(#4C8C9D, 0%), lighten(#4C8C9D, 11.11%));
+      background: linear-gradient(to right, lighten(#36454F, 0%), lighten(#36454F, 11.11%));
       background-size: 1000px 1000px;
       background-position: 0% 0%;
       transform: translateX(calc(-100% - 0.8rem)) translateY(-50%);
@@ -1355,7 +1388,7 @@ textarea {
     }
 
     &.css {
-      background: linear-gradient(to right, lighten(#4C8C9D, 0%), lighten(#4C8C9D, 22.22%));
+      background: linear-gradient(to right, lighten(#36454F, 0%), lighten(#36454F, 22.22%));
       background-size: 1000px 1000px;
       background-position: 0% 0%;
 
@@ -1367,7 +1400,7 @@ textarea {
     }
 
     &.javascript {
-      background: linear-gradient(to right, lighten(#4C8C9D, 0%), lighten(#4C8C9D, 33.33%));
+      background: linear-gradient(to right, lighten(#36454F, 0%), lighten(#36454F, 33.33%));
       background-size: 1000px 1000px;
       background-position: 0% 0%;
 
@@ -1379,7 +1412,7 @@ textarea {
     }
 
     &.reactjs {
-      background: linear-gradient(to right, lighten(#4C8C9D, 0%), lighten(#4C8C9D, 44.44%));
+      background: linear-gradient(to right, lighten(#36454F, 0%), lighten(#36454F, 44.44%));
       background-size: 1000px 1000px;
       background-position: 0% 0%;
 
@@ -1395,7 +1428,7 @@ textarea {
       transform: translateX(calc(-200% - 2.4rem)) translateY(-50%);
       transition-delay: 0s, 0s, 0s, 0.4s;
 
-      background: linear-gradient(to right,  lighten(#4C8C9D, 0%), lighten(#4C8C9D, 55.55%));
+      background: linear-gradient(to right,  lighten(#36454F, 0%), lighten(#36454F, 55.55%));
       background-size: 1000px 1000px;
       background-position: 0% 0%;
      
@@ -1406,7 +1439,7 @@ textarea {
     }
 
     &.nodejs {
-      background: linear-gradient(to right, darken(#4C8C9D, 0%), lighten(#4C8C9D, 44.44%));
+      background: linear-gradient(to right, darken(#36454F, 0%), lighten(#36454F, 66.66%));
       background-size: 1000px 1000px;
       background-position: 0% 0%;
 
@@ -1420,7 +1453,7 @@ textarea {
   
 
     &.nomysql {
-      background: linear-gradient(to right, lighten(#4C8C9D, 0%), darken(#4C8C9D, 11.11%));
+      background: linear-gradient(to right, lighten(#36454F, 0%), lighten(#36454F, 66.66%));
       background-size: 1000px 1000px;
       background-position: 0% 0%;
 
@@ -1433,7 +1466,7 @@ textarea {
     }
 
     &.github {
-      background: linear-gradient(to right, lighten(#4C8C9D, 0%), darken(#4C8C9D, 22.22%));
+      background: linear-gradient(to right, lighten(#36454F, 0%), lighten(#36454F, 77.77%));
       background-size: 1000px 1000px;
       background-position: 0% 0%;
       animation-delay: 2.4s;
@@ -1454,7 +1487,7 @@ textarea {
     }
 
     &.figma {
-      background: linear-gradient(to right, darken(#4C8C9D, 0%), darken(#4C8C9D, 33.22%));
+      background: linear-gradient(to right, lighten(#36454F, 0%), lighten(#36454F, 88.88%));
       background-size: 1000px 1000px;
       background-position: 0% 0%;
 
@@ -1814,14 +1847,29 @@ textarea {
 
 .projects {
   // background-color:darken(#4C8C9D, 20%);
-  background-color:darken(#4C8C9D, 20%);
-  background-image: linear-gradient(45deg, $color-main, darken($color-main, 20%));
+  background-color: #36454F;
+  ;
+  // background-image: linear-gradient(45deg, $color-main, darken($color-main, 20%));
   color: #fff;
   flex-direction: column;
   align-items: center;
   display: flex;
   padding: 4rem 0;
   position: relative;
+  z-index: 50;
+
+
+  &::after {
+    content: "";
+    position: absolute;
+    background: #333;
+    width: 100%;
+    height: 100%;
+    top: 0;
+    left: 0;
+    // clip-path: polygon(0% 0%, 100% 0%, 100% 100%);
+    z-index: -1;
+  }
 
   
   .project-wrapper {
@@ -1885,17 +1933,32 @@ textarea {
       top: 0%;
       left: 0%;
       transform: translateY(-13rem) translateX(0px);
-      opacity: 0.2;
+      opacity: 0.3;
       height: 21.8rem;
+      
       path {
         transition: stroke-dashoffset 1s ease-out, fill 0.5s ease-out 1s;
         fill: transparent;
-        stroke: 3px;
+        stroke-width: 3px;
+        stroke: lighten(#19aad2, 0%);
+
+        // stroke: 
+        filter: drop-shadow(0 0 3px lighten(#19aad2, 30%)) drop-shadow(0 0 20px #19aad2);
+        // opacity: 0.3;
+        // animation: numberBlink 3s linear infinite alternate;
 
       }
       
-      
-      
+    }
+
+    @keyframes numberBlink {
+      0% {
+        opacity: 0.3;
+      }
+
+      100% {
+        opacity: 1;
+      }
     }
 
     // .project
@@ -2002,11 +2065,26 @@ textarea {
 
     &.show {
       .project-number {
+        // text-shadow: 
+        // 0 0 5px #fff,
+        // 0 0 10px #fff,
+        // 0 0 20px #fff,
+        // 0 0 40px #19aad2,
+        // 0 0 80px #19aad2, 
+        // 0 0 90px #19aad2,
+        // 0 0 100px #19aad2,
+        // 0 0 150px #19aad2;
+        // filter: 
+        // drop-shadow(0px 0px 5px #fff) 
+        // drop-shadow(0px 0px 5px #fff) 
+        // drop-shadow(0px 0px 5px #19aad2)
+        // drop-shadow(0px 0px 10px #19aad2);
+        
         path {
-          fill: #fff;
-          stroke: #fff;
-          stroke-dashoffset: 0;
+          // fill: #fff;
           
+          stroke-dashoffset: 0;
+                    
         }
       }
 
@@ -2086,7 +2164,7 @@ textarea {
     height: 250px;
     z-index: 50;
     opacity: 0;
-    color: #333;
+    color: #FFF;
     transform: translateX(calc(-100% - 1.6rem));
     transition: opacity 0.5s ease-in 0.3s, background-color 1s ease-in, transform 0.3s ease-out;
 
@@ -2094,10 +2172,11 @@ textarea {
       opacity: 0;
       position: absolute;
       content: "";
-
-      background: rgba(255, 255, 255, 0.2);
+      background:rgba(76, 140, 157, 0.2);
+      // background: rgba(255, 255, 255, 0.2);
+      // background: rgba(51, 51, 51, 0.2);
       border-radius: 5px;
-      box-shadow: 0 4px 30px rgba(0, 0, 0, 0.1);
+      box-shadow: 0 4px 30px rgba(0, 0, 0, 1);
       border: 1px solid rgba(255, 255, 255, 0.3);
       height: 100%;
       width: 100%;
@@ -2135,7 +2214,7 @@ textarea {
       transform: translateX(-15%) translateY(-15%);
       width: 1500px;
       height: 1500px;
-      
+      background: darken(rgba(232, 233, 235, 0.8), 20%);
       border-radius: 100%;
       transition: background 0.5s ease-in;
     }
@@ -2217,13 +2296,27 @@ textarea {
       background: none;
       border-radius: 10px;
       background: darken(rgba(76, 141, 158, 0.5), 20%);
+      box-shadow: 0 0 30px rgba(25, 170, 210, 0.8);
       backdrop-filter: blur(20px);
+      transform: translateY(10px);
+      animation: cardHover 1s linear alternate infinite;
+      
+
+      @keyframes cardHover {
+        0% {
+          transform: translateY(10px);
+        }
+        100% {
+          transform: translateY(0px);
+        }
+      }
       
       .top {
         transition: background 0.5s ease-in, color 0.3s ease-in;
         box-shadow: 0px 3px 10px 5px darken(rgba(76, 140, 157, 0.7), 20%);
         padding: 1.6rem;
         border-radius: 10px;
+        background: #4C8C9D;
         // color: red;
 
         .header {
@@ -2293,11 +2386,11 @@ textarea {
 
     &.basic {
       &::before {
-        background: lighten(rgba(76, 140, 157, 0.8), 10%);
+        // background: darken(rgba(232, 233, 235, 0.8), 20%);
       }
 
       .top {
-        background: #4C8C9D;
+        // background: #4C8C9D;
       }
     }
 
@@ -2309,50 +2402,50 @@ textarea {
       // .pricing-slide-button {
       //   border-color: rgba(255, 255, 255, 0.7);
       // }
-      .top {
-        background: #E8E9EB;
-        color: #333;
-      }
+      // .top {
+      //   // background: #E8E9EB;
+      //   color: #333;
+      // }
 
-      .bottom {
-        button {
-          border-color: #fff;
-          &:hover {
-            color: #333;
-          }
+      // .bottom {
+      //   button {
+      //     border-color: #fff;
+      //     &:hover {
+      //       color: #333;
+      //     }
 
-          &::before {
-            background: #fff;
+      //     &::before {
+      //       background: #fff;
             
-          }
-        }
-      }
+      //     }
+      //   }
+      // }
     }
 
-    &.premium {
-      &::before {
-        background: lighten(rgba(238, 195, 115, 0.8), 10%);
-      }
+    // &.premium {
+    //   &::before {
+    //     background: lighten(rgba(238, 195, 115, 0.8), 10%);
+    //   }
 
-      .top {
-        background: #EEC373;
-        color: #333;
-      }
+    //   .top {
+    //     background: #EEC373;
+    //     color: #333;
+    //   }
 
-      .bottom {
-        button {
-          border-color: #EEC373;
-          &:hover {
-            color: #333;
-          }
+    //   .bottom {
+    //     button {
+    //       border-color: #EEC373;
+    //       &:hover {
+    //         color: #333;
+    //       }
 
-          &::before {
-            background: #EEC373;
+    //       &::before {
+    //         background: #EEC373;
             
-          }
-        }
-      }
-    }
+    //       }
+    //     }
+    //   }
+    // }
   }
 
 
