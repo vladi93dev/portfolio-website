@@ -1348,13 +1348,14 @@ textarea {
     // transform: translateX();
     // clip-path: polygon(0% 0%, 80% 0%, 80% 20%, 80% 100%);
     animation: moveSkill 1s ease-in infinite alternate;
-    transition: background 0.5s cubic-bezier(0.55, 0.055, 0.675, 0.19),  opacity 0.3s ease-in, visibility 0.3s ease-in, transform 0.3s ease-out, background-position 0.5s ease-in;
+    transition: background 0.5s cubic-bezier(0.55, 0.055, 0.675, 0.19),  opacity 1.5s ease-in 5s, visibility 1.5s ease-in 5s, transform 0.3s ease-out, background-position 0.5s ease-in;
     cursor: pointer;
     opacity: 0;
     visibility: hidden;
     background-size: 500px 500px;
     background-position: 0% 0%;
     background: linear-gradient(#36454F, #36454F);
+
 
   
   
