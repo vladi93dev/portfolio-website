@@ -24,9 +24,6 @@
    font-size: 8.6rem;
  }
 
- 
- 
-
  header {
   .toggler {
     display: none;
@@ -46,14 +43,21 @@
    }
  }
 
-
+ 
  .hero {
   padding: 2.4rem;
-}
 
- .hero > .role {
+  .role {
     height: 13.4rem;
   } 
+}
+
+.skills {
+  .skill-wrapper {
+    grid-template-columns: repeat(3, 1fr);
+   }
+ }
+
 }
 
 @media(min-width: 1024px) {

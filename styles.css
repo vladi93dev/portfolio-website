@@ -993,7 +993,6 @@ textarea {
   display: flex;
   flex-direction: column;
   align-items: center;
-  height: 100%;
   width: 100%;
   padding: 4rem 0rem;
   z-index: 50;
@@ -1011,12 +1010,13 @@ textarea {
   position: relative;
   padding: 0.8rem;
   display: grid;
-  grid-template-columns: repeat(3, 1fr);
+  grid-template-columns: repeat(2, 1fr);
   gap: 0.8rem;
   height: 100%;
 }
 .skills .skill {
   box-shadow: 0 0 5px #fff, 0 0 0px rgb(25, 170, 210), 0 0 50px #19aad2;
+  min-height: 100px;
   position: relative;
   height: 100%;
   border-radius: 3px;
@@ -1088,6 +1088,16 @@ textarea {
   background-position: 0% 0%;
 }
 .skills .skill.tailwind.colored {
+  background-position: 100% 100%;
+}
+.skills .skill.nextjs {
+  transform: translateX(calc(-200% - 2.4rem)) translateY(-50%);
+  transition-delay: 0s, 0s, 0s, 0.4s;
+  background: linear-gradient(to right, #36454f, #c7d2d9);
+  background-size: 1000px 1000px;
+  background-position: 0% 0%;
+}
+.skills .skill.nextjs.colored {
   background-position: 100% 100%;
 }
 .skills .skill.nodejs {
@@ -1262,20 +1272,25 @@ textarea {
 }
 .skills .skill-panel:nth-of-type(6) svg path {
   stroke-width: 0.3px;
+  stroke-dasharray: 153.4385681152;
+  stroke-dashoffset: 153.4385681152;
+}
+.skills .skill-panel:nth-of-type(7) svg path {
+  stroke-width: 0.3px;
   stroke-dasharray: 130.9531860352;
   stroke-dashoffset: 130.9531860352;
 }
-.skills .skill-panel:nth-of-type(7) svg path {
+.skills .skill-panel:nth-of-type(8) svg path {
   stroke-width: 0.3px;
   stroke-dasharray: 179.3860931396;
   stroke-dashoffset: 179.3860931396;
 }
-.skills .skill-panel:nth-of-type(8) svg path {
+.skills .skill-panel:nth-of-type(9) svg path {
   stroke-width: 0.3px;
   stroke-dasharray: 132.6709899902;
   stroke-dashoffset: 132.6709899902;
 }
-.skills .skill-panel:nth-of-type(9) svg path {
+.skills .skill-panel:nth-of-type(10) svg path {
   stroke-width: 0.3px;
   stroke-dasharray: 175.0026702881;
   stroke-dashoffset: 175.0026702881;
@@ -1871,8 +1886,11 @@ footer .contact-wrapper:nth-child(3) svg {
   .hero {
     padding: 2.4rem;
   }
-  .hero > .role {
+  .hero .role {
     height: 13.4rem;
+  }
+  .skills .skill-wrapper {
+    grid-template-columns: repeat(3, 1fr);
   }
 }
 @media (min-width: 1024px) {
