@@ -1,5 +1,6 @@
 @import "./variables";
 
+
 *, *::before, *::after {
   box-sizing: border-box;
   margin: 0;
@@ -40,6 +41,7 @@ a {
 
 h1 {
   font-size: 5.6rem;
+  letter-spacing: 0.4rem;
 }
 
 h2 {
@@ -151,7 +153,8 @@ header {
   width: 100%;
   // background: rgba(0, 0, 0, 0.3);
   height: 70px;
-  padding: 0 2.4rem;
+  // padding: 0 2.4rem;
+  padding: 0 0.8rem;
   display: flex;
   align-items: center;
   z-index: 100;
@@ -208,6 +211,26 @@ header {
     
     }    
   }
+
+  .header-nav-items {
+    display: none;
+
+    li {
+      font-size: 1.8rem;
+     
+
+      &:hover {
+        a {
+          color: #19aad2;
+          transition: color 0.3s ease-in;
+        }
+      }
+
+    }
+  }
+
+
+  // CONTACT
 
   .contact-button {
     margin-left: auto;
@@ -376,6 +399,7 @@ header {
 
 
 .contact-menu {
+
   position: relative;
   filter: blur(10px);
   opacity: 0;
@@ -1110,7 +1134,7 @@ textarea {
   }
 
   .role {
-    height: 13rem;
+    height: 11rem;
     path {
       stroke: #FFB7ED;
       // stroke-width: 1px;
@@ -2608,3 +2632,7 @@ footer {
     transform: scale(1);
   }
 }
+
+
+
+@import "./queries";

@@ -34,6 +34,7 @@ a {
 
 h1 {
   font-size: 5.6rem;
+  letter-spacing: 0.4rem;
 }
 
 h2 {
@@ -104,7 +105,7 @@ header {
   position: fixed;
   width: 100%;
   height: 70px;
-  padding: 0 2.4rem;
+  padding: 0 0.8rem;
   display: flex;
   align-items: center;
   z-index: 100;
@@ -147,6 +148,16 @@ header .toggler.open span:nth-child(2) {
 }
 header .toggler.open span:nth-child(3) {
   transform: translate(-50%, 0) rotate(-45deg);
+}
+header .header-nav-items {
+  display: none;
+}
+header .header-nav-items li {
+  font-size: 1.8rem;
+}
+header .header-nav-items li:hover a {
+  color: #19aad2;
+  transition: color 0.3s ease-in;
 }
 header .contact-button {
   margin-left: auto;
@@ -834,7 +845,7 @@ textarea {
   }
 }
 .hero .role {
-  height: 13rem;
+  height: 11rem;
 }
 .hero .role path {
   stroke: #FFB7ED;
@@ -1827,6 +1838,52 @@ footer .contact-wrapper:nth-child(3) svg {
   }
   100% {
     transform: scale(1);
+  }
+}
+@media (min-width: 480px) {
+  h1 {
+    font-size: 7.4rem;
+  }
+  header {
+    padding: 0 1.6rem;
+  }
+  .hero {
+    padding: 1.6rem;
+  }
+  .hero > .role {
+    height: 12.2rem;
+  }
+}
+@media (min-width: 768px) {
+  h1 {
+    font-size: 8.6rem;
+  }
+  header .toggler {
+    display: none;
+  }
+  header .header-nav-items {
+    display: block;
+  }
+  header .header-nav-items ul {
+    display: flex;
+    gap: 3.2rem;
+  }
+  .hero {
+    padding: 2.4rem;
+  }
+  .hero > .role {
+    height: 13.4rem;
+  }
+}
+@media (min-width: 1024px) {
+  h1 {
+    font-size: 9.6rem;
+  }
+  .hero {
+    padding: 3.2rem;
+  }
+  .hero > .role {
+    height: 14.6rem;
   }
 }
 
