@@ -1010,7 +1010,7 @@ textarea {
   position: relative;
   padding: 0.8rem;
   display: grid;
-  grid-template-columns: repeat(2, 1fr);
+  grid-template-columns: repeat(3, 1fr);
   gap: 0.8rem;
   height: 100%;
 }
@@ -1018,7 +1018,6 @@ textarea {
   box-shadow: 0 0 5px #fff, 0 0 0px rgb(25, 170, 210), 0 0 50px #19aad2;
   min-height: 100px;
   position: relative;
-  height: 100%;
   border-radius: 3px;
   animation: moveSkill 1s ease-in infinite alternate;
   transition: background 0.5s cubic-bezier(0.55, 0.055, 0.675, 0.19), opacity 1.5s ease-in 5s, visibility 1.5s ease-in 5s, transform 0.3s ease-out, background-position 0.5s ease-in;
@@ -1302,7 +1301,7 @@ textarea {
 .skills .skill-panel.active svg path {
   stroke-dashoffset: 0;
   fill: #fff;
-  transition: stroke-dashoffset 2s ease-in 50ms, fill 1.5s ease-in 1s;
+  transition: stroke-dashoffset 2s ease-in 50ms, fill 1s ease-in 1s;
 }
 @keyframes draw {
   0% {
@@ -1868,6 +1867,15 @@ footer .contact-wrapper:nth-child(3) svg {
   .hero > .role {
     height: 12.2rem;
   }
+  .skills {
+    padding: 1.6rem;
+  }
+  .skills .skill-wrapper {
+    grid-template-columns: repeat(4, 1fr);
+  }
+  .skills .skill {
+    min-height: 100px;
+  }
 }
 @media (min-width: 768px) {
   h1 {
@@ -1889,8 +1897,14 @@ footer .contact-wrapper:nth-child(3) svg {
   .hero .role {
     height: 13.4rem;
   }
+  .skills {
+    padding: 2.4rem;
+  }
   .skills .skill-wrapper {
-    grid-template-columns: repeat(3, 1fr);
+    grid-template-columns: repeat(6, 1fr);
+  }
+  .skills .skill {
+    min-height: 150px;
   }
 }
 @media (min-width: 1024px) {

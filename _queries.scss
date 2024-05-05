@@ -16,6 +16,19 @@
   .hero > .role {
     height: 12.2rem;
   }
+
+  
+.skills {
+  padding: 1.6rem;
+  .skill-wrapper {
+    grid-template-columns: repeat(4, 1fr);
+    
+  }
+
+  .skill {
+    min-height: 100px; 
+  }
+ }
 }
 
 @media (min-width: 768px) {
@@ -53,8 +66,15 @@
 }
 
 .skills {
+  padding: 2.4rem;
   .skill-wrapper {
-    grid-template-columns: repeat(3, 1fr);
+    // grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    grid-template-columns: repeat(6, 1fr);
+
+   }
+
+   .skill {
+    min-height: 150px;
    }
  }
 
