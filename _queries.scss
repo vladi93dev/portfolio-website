@@ -29,6 +29,16 @@
     min-height: 100px; 
   }
  }
+
+ .projects {
+  .project-wrapper {
+    flex-direction: row;
+    flex-wrap: wrap;
+  }
+
+  
+ }
+
 }
 
 @media (min-width: 768px) {
@@ -65,18 +75,36 @@
   } 
 }
 
-.skills {
-  padding: 2.4rem;
-  .skill-wrapper {
-    // grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
-    grid-template-columns: repeat(6, 1fr);
+  .skills {
+    padding: 2.4rem;
+    .skill-wrapper {
+      // grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+      grid-template-columns: repeat(6, 1fr);
 
-   }
+    }
 
-   .skill {
-    min-height: 150px;
-   }
- }
+    .skill {
+      min-height: 150px;
+    }
+  }
+ 
+  .projects {
+    padding: 2.4rem;
+    .project-wrapper {
+      flex-direction: row;
+      flex-wrap: wrap;
+      justify-content: space-between;
+    }
+
+    .project {
+      flex-basis: 33.33%;
+
+      &:nth-child(3) {
+        display: flex;
+        margin: auto;
+      }
+    }
+  }
 
 }
 
