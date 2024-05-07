@@ -16,9 +16,8 @@
   .hero > .role {
     height: 12.2rem;
   }
-
   
-.skills {
+  .skills {
   padding: 1.6rem;
   .skill-wrapper {
     grid-template-columns: repeat(4, 1fr);
@@ -29,7 +28,19 @@
     min-height: 100px; 
   }
  }
-}
+
+ .projects {
+  .project {
+    .project-number {
+      height: 26.6rem;
+  
+    
+    }
+  }
+  
+
+ }
+} 
 
 @media (min-width: 768px) {
  
@@ -78,6 +89,38 @@
    }
  }
 
+
+.projects {
+  padding: 2.4rem;
+  .project-wrapper {
+    flex-direction: row;
+    flex-wrap: wrap;
+    gap: 3.4rem;
+    justify-content: space-between;
+  }
+
+  .project {
+    flex-basis: calc(50% - 3.4rem);
+
+    &:nth-child(2) {
+      .project-number {
+        // right:auto;
+        left: 0;
+      }
+
+      .video-inner-wrapper {
+        justify-content: flex-end;
+      }
+    }
+
+    &:nth-child(3) {
+      margin: 0 auto;
+    }
+  }
+
+ }
+
+
 }
 
 @media(min-width: 1024px) {
@@ -92,5 +135,13 @@
   .hero > .role {
     height: 14.6rem;
   } 
+
+  .projects {
+    .project {
+      .project-number {
+        height: 29rem;
+      }
+    }
+  }
 }
 

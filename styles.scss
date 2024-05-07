@@ -1972,7 +1972,7 @@ textarea {
     display: flex;
     flex-direction: column;
     // overflow: scroll;
-    gap: 17.6rem;
+    // gap: 17.6rem;
     position: relative;
  
   }
@@ -2005,36 +2005,59 @@ textarea {
   .project {
     text-align: center;
     perspective: 1000px;
-    min-height: 250px;
+    min-height: 200px;
     display: flex;
     gap: 1.6rem;
     position: relative;
     z-index: 20;
+    margin-bottom: 17.6rem;
 
-    
+    &:nth-child(1) {
+      .video-inner-wrapper {
+        justify-content: flex-end;
+      }
+    }
 
+    &:nth-child(2) {
+      .video-inner-wrapper {
+        justify-content: flex-start;
+      }
+    }
 
+    &:nth-child(3) {
+      .video-inner-wrapper {
+        justify-content: flex-end;
+      }
+    }
 
     .video-wrapper {
       opacity: 0;
       position: relative;
       display: flex;
+      width: 100%;
+      
       
       transform: rotateX(-90deg);
       transition: opacity 1s ease-out 1s, transform 0.5s ease-out 1s;
     
     }
+    
+    .video-inner-wrapper {
+      display: flex;
+      // justify-content: flex-end;
+      width: 100%;
+    }
 
-
-
+    
     .project-number {
       position: absolute;
       z-index: -1;
       top: 0%;
-      left: 0%;
+      // left: 0%;
       transform: translateY(-13rem) translateX(0px);
       opacity: 0.3;
       height: 21.8rem;
+      // width: 13.4rem;
 
 
       path {
@@ -2062,19 +2085,19 @@ textarea {
       }
     }
 
-    // .project
-  
-
-    // .project
-    &:nth-child(even) {
+    &:nth-child(1) {
       .project-number {
-        left: 50%;
-        transform: translateY(-13rem) translateX(0rem);
+        left: 0%;
       }
 
-      .video-inner-wrapper {
-        justify-content: flex-start;
+    }
+
+    &:nth-child(2) {
+      .project-number {
+        right: 0%;
       }
+
+      
     }
 
 
@@ -2105,10 +2128,6 @@ textarea {
         }
       }
     }
-
-    
-
-
 
     &:hover {
       .video-wrapper {
@@ -2165,25 +2184,8 @@ textarea {
     }
 
     &.show {
-      .project-number {
-        // text-shadow: 
-        // 0 0 5px #fff,
-        // 0 0 10px #fff,
-        // 0 0 20px #fff,
-        // 0 0 40px #19aad2,
-        // 0 0 80px #19aad2, 
-        // 0 0 90px #19aad2,
-        // 0 0 100px #19aad2,
-        // 0 0 150px #19aad2;
-        // filter: 
-        // drop-shadow(0px 0px 5px #fff) 
-        // drop-shadow(0px 0px 5px #fff) 
-        // drop-shadow(0px 0px 5px #19aad2)
-        // drop-shadow(0px 0px 10px #19aad2);
-        
-        path {
-          // fill: #fff;
-          
+      .project-number { 
+        path {          
           stroke-dashoffset: 0;
                     
         }
@@ -2211,19 +2213,7 @@ textarea {
     }
   }
   
-   
-    
-    
-    
-    
-
-    .video-inner-wrapper {
-      display: flex;
-      justify-content: flex-end;
-      
-      
-    }
-
+ 
     video {
       box-shadow: 0 4px 6px rgba(0, 0, 0, 0.2);
       object-fit: cover;
@@ -2234,7 +2224,7 @@ textarea {
       transition: transform 0.5s cubic-bezier(0.25, 0.1, 0.25, 1.1);
 
      
-      width: 80%;
+      width: 85%;
       right: 0;
 
     
