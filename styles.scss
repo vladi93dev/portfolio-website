@@ -7,6 +7,10 @@
   padding: 0;
 }
 
+* {
+  -webkit-tap-highlight-color: rgba(0,0,0,0);
+}
+
 html, body {
   height: 100%;
 }
@@ -24,9 +28,7 @@ body {
   font-optical-sizing: auto;
   background: #333;
   color: #fff;  
-  
-  
-  // overflow-x: hidden;
+  overflow-x: hidden;
   // min-height: 100vh;
   position: relative;
 }
@@ -59,7 +61,7 @@ ul {
 }
 
 img {
-  max-width: 100%;
+  width: 100%;
 }
 
 // hr {
@@ -98,7 +100,6 @@ video {
 }
 
 main {
-  width: 100%;
   height: 100%;
 }
 
@@ -154,8 +155,7 @@ header {
   height: 70px;
   // padding: 0 2.4rem;
   padding: 0 0.8rem;
-  // display: flex;
-  display: none;
+  display: flex;
   align-items: center;
   z-index: 100;
   .toggler {
@@ -867,8 +867,7 @@ textarea {
   font-family: "Oswald", sans-serif;
   height: 100%;
   font-optical-sizing: auto;
-  // display: flex;
-  display: none;
+  display: flex;
   align-items: flex-start;
   background-position: center left;
   
@@ -1904,6 +1903,7 @@ textarea {
 .projects {
   // background-color:darken(#4C8C9D, 20%);
   background-color: #36454F;
+  ;
   // background-image: linear-gradient(45deg, $color-main, darken($color-main, 20%));
   color: #fff;
   flex-direction: column;
@@ -1974,7 +1974,6 @@ textarea {
     // overflow: scroll;
     gap: 17.6rem;
     position: relative;
-    width: 100%;
  
   }
   
@@ -2004,24 +2003,80 @@ textarea {
   }
 
   .project {
+    text-align: center;
     perspective: 1000px;
-    // min-height: 250px;
-    width: 100%;
+    min-height: 250px;
     display: flex;
     gap: 1.6rem;
     position: relative;
-    z-index: 20;    
+    z-index: 20;
 
+    
+
+
+
+    .video-wrapper {
+      opacity: 0;
+      position: relative;
+      display: flex;
+      
+      transform: rotateX(-90deg);
+      transition: opacity 1s ease-out 1s, transform 0.5s ease-out 1s;
+    
+    }
+
+
+
+    .project-number {
+      position: absolute;
+      z-index: -1;
+      top: 0%;
+      left: 0%;
+      transform: translateY(-13rem) translateX(0px);
+      opacity: 0.3;
+      height: 21.8rem;
+
+
+      path {
+        transition: stroke-dashoffset 1s ease-out, fill 0.5s ease-out 1s;
+        fill: transparent;
+        stroke-width: 3px;
+        stroke: lighten(#19aad2, 0%);
+
+        // stroke: 
+        filter: drop-shadow(0 0 3px lighten(#19aad2, 30%)) drop-shadow(0 0 20px #19aad2);
+        // opacity: 0.3;
+        // animation: numberBlink 3s linear infinite alternate;
+
+      }
+      
+    }
+
+    @keyframes numberBlink {
+      0% {
+        opacity: 0.3;
+      }
+
+      100% {
+        opacity: 1;
+      }
+    }
+
+    // .project
+  
+
+    // .project
     &:nth-child(even) {
       .project-number {
-        right: 0;
+        left: 50%;
+        transform: translateY(-13rem) translateX(0rem);
       }
 
-      .video-wrapper {
+      .video-inner-wrapper {
         justify-content: flex-start;
       }
-
     }
+
 
     &:nth-child(1) {
       .project-number {
@@ -2050,6 +2105,10 @@ textarea {
         }
       }
     }
+
+    
+
+
 
     &:hover {
       .video-wrapper {
@@ -2107,89 +2166,35 @@ textarea {
 
     &.show {
       .project-number {
+        // text-shadow: 
+        // 0 0 5px #fff,
+        // 0 0 10px #fff,
+        // 0 0 20px #fff,
+        // 0 0 40px #19aad2,
+        // 0 0 80px #19aad2, 
+        // 0 0 90px #19aad2,
+        // 0 0 100px #19aad2,
+        // 0 0 150px #19aad2;
+        // filter: 
+        // drop-shadow(0px 0px 5px #fff) 
+        // drop-shadow(0px 0px 5px #fff) 
+        // drop-shadow(0px 0px 5px #19aad2)
+        // drop-shadow(0px 0px 10px #19aad2);
+        
         path {
-          stroke-dashoffset: 0;      
+          // fill: #fff;
+          
+          stroke-dashoffset: 0;
+                    
         }
       }
+
 
       .video-wrapper {
         opacity: 1;
         transform: rotateX(0deg);
       }
     }
-
-
-
-    .video-wrapper {
-      width: 100%;
-      max-width: 650px;
-      opacity: 0;
-      position: relative;
-      display: flex;
-      justify-content: flex-end;
-     
-      // display: none;
-      
-
-      transform: rotateX(-90deg);
-      transition: opacity 1s ease-out 1s, transform 0.5s ease-out 1s;
-
-      // .video-inner-wrapper {
-        
-
-      // }
-    
-    }
-
-    video {
-      box-shadow: 0 4px 6px rgba(0, 0, 0, 0.2);
-      object-fit: cover;
-      border-radius: 3px;
-      transform: scale(1) translate(0);
-      transition: transform 0.5s cubic-bezier(0.25, 0.1, 0.25, 1.1);
-
-      width: 90%;
-    }
-
-
-    .project-number-wrapper {
-      position: relative;
-      width: 100%;
-      display: flex;
-      // justify-content: flex-end;
-    }
-
-    .project-number {
-      position: absolute;
-      z-index: -1;
-      top: 0%;
-      // left: 0;
-      transform: translateY(-13rem);
-      opacity: 0.3;
-      height: 21.8rem;
-
-
-      path {
-        transition: stroke-dashoffset 1s ease-out, fill 0.5s ease-out 1s;
-        fill: transparent;
-        stroke-width: 3px;
-        stroke: lighten(#19aad2, 0%);
-        filter: drop-shadow(0 0 3px lighten(#19aad2, 30%)) drop-shadow(0 0 20px #19aad2);
-      }
-      
-    }  
-
-    @keyframes numberBlink {
-      0% {
-        opacity: 0.3;
-      }
-
-      100% {
-        opacity: 1;
-      }
-    }
-
-   
   }
 
   @keyframes pulse {
@@ -2204,10 +2209,38 @@ textarea {
     100% {
       filter: blur(0px);
     }
-  }  
+  }
+  
+   
+    
+    
+    
     
 
-   
+    .video-inner-wrapper {
+      display: flex;
+      justify-content: flex-end;
+      
+      
+    }
+
+    video {
+      box-shadow: 0 4px 6px rgba(0, 0, 0, 0.2);
+      object-fit: cover;
+      border-radius: 3px;
+      // flex: 1;
+      transform: scale(1) translate(0);
+      // border-radius: 10px;
+      transition: transform 0.5s cubic-bezier(0.25, 0.1, 0.25, 1.1);
+
+     
+      width: 80%;
+      right: 0;
+
+    
+
+    }
+
     &.show {
       .image-wrapper {
         opacity: 1;
@@ -2228,13 +2261,13 @@ textarea {
     left: 0;
     right: 0;
     padding: 1.6rem;
-    // width: 100%;
-    // height: 250px;
+    width: 100%;
+    height: 250px;
     z-index: 50;
     opacity: 0;
     color: #FFF;
     transform: translateX(calc(-100% - 1.6rem));
-    // transition: opacity 0.5s ease-in 0.3s, background-color 1s ease-in, transform 0.3s ease-out;
+    transition: opacity 0.5s ease-in 0.3s, background-color 1s ease-in, transform 0.3s ease-out;
 
     &::before {
       opacity: 0;
@@ -2268,8 +2301,7 @@ textarea {
     overflow: hidden;
     position: relative;
     padding: 4rem 0.8rem;
-    display: none;
-    // display: flex;
+    display: flex;
     flex-direction: column;
     align-items: center;
     // background: red;
