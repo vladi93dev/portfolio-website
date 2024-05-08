@@ -2003,9 +2003,10 @@ textarea {
   }
 
   .project {
+    // overflow-y: hidden;
     text-align: center;
     perspective: 1000px;
-    min-height: 200px;
+    min-height: 250px;
     display: flex;
     gap: 1.6rem;
     position: relative;
@@ -2025,6 +2026,7 @@ textarea {
     }
 
     &:nth-child(3) {
+      margin-bottom: 0;
       .video-inner-wrapper {
         justify-content: flex-end;
       }
@@ -2035,7 +2037,7 @@ textarea {
       position: relative;
       display: flex;
       width: 100%;
-      
+    
       
       transform: rotateX(-90deg);
       transition: opacity 1s ease-out 1s, transform 0.5s ease-out 1s;
@@ -2044,7 +2046,6 @@ textarea {
     
     .video-inner-wrapper {
       display: flex;
-      // justify-content: flex-end;
       width: 100%;
     }
 
@@ -2130,32 +2131,33 @@ textarea {
     }
 
     &:hover {
-      .video-wrapper {
-        .project-description {
-          transform: translateX(0%);
-          backdrop-filter: blur(5px);
-          -webkit-backdrop-filter: blur(5px);
+      .project-description {
+        // transform: translateX(0%);
+        transform: scale(1);
+        backdrop-filter: blur(5px);
+        -webkit-backdrop-filter: blur(5px);
+        opacity: 1;
+        transition: transform 0.5s ease-out;
+        &::before {
           opacity: 1;
-          transition: transform 0.5s ease-out;
-          &::before {
-            opacity: 1;
-          }
-          .title {
-            transform: translateX(0%) scale(1);
-            transition: transform 0.5s ease-in;
-          }
-  
-          .text {
-            transform: translateX(0%);
-            transition: transform 0.5s ease-in 0.3s;  
-          }
-          
-          .button-wrapper {
-            transform: translateX(0%);
-            transition: transform 0.5s ease-in 0.5s;
-          }
         }
-  
+        .title {
+          transform: translateX(0%) scale(1);
+          transition: transform 0.5s ease-in;
+        }
+
+        .text {
+          transform: translateX(0%);
+          transition: transform 0.5s ease-in 0.3s;  
+        }
+        
+        .button-wrapper {
+          transform: translateX(0%);
+          transition: transform 0.5s ease-in 0.5s;
+        }
+      }
+
+      .video-wrapper {
         &::before {
           position: absolute;
           content: "";
@@ -2178,7 +2180,7 @@ textarea {
         
         
         // filter: blur(6px);
-        animation: pulse 2s ease-in infinite alternate;
+        // animation: pulse 2s ease-in infinite alternate;
      
       }
     }
@@ -2222,13 +2224,9 @@ textarea {
       transform: scale(1) translate(0);
       // border-radius: 10px;
       transition: transform 0.5s cubic-bezier(0.25, 0.1, 0.25, 1.1);
-
-     
+      
       width: 85%;
       right: 0;
-
-    
-
     }
 
     &.show {
@@ -2239,8 +2237,10 @@ textarea {
     }
   }
 
+  
+
   .project-description {
-    overflow: hidden;
+    // overflow: hidden;
     position: absolute;
     text-align: start;
     display: flex;
@@ -2250,22 +2250,22 @@ textarea {
     bottom: 0;
     left: 0;
     right: 0;
-    padding: 1.6rem;
+    // padding: 4rem;
     width: 100%;
-    height: 250px;
+    // min-height: 250px;
+    // max-width: 800px;
+    padding: 1.6rem;
     z-index: 50;
     opacity: 0;
     color: #FFF;
-    transform: translateX(calc(-100% - 1.6rem));
-    transition: opacity 0.5s ease-in 0.3s, background-color 1s ease-in, transform 0.3s ease-out;
+    transform: scale(0);
+    transition: background-color 1s ease-in, transform 0.3s ease-out, opacity 0.3s ease-in;
 
     &::before {
       opacity: 0;
       position: absolute;
       content: "";
       background:rgba(76, 140, 157, 0.2);
-      // background: rgba(255, 255, 255, 0.2);
-      // background: rgba(51, 51, 51, 0.2);
       border-radius: 5px;
       box-shadow: 0 4px 30px rgba(0, 0, 0, 1);
       border: 1px solid rgba(255, 255, 255, 0.3);
@@ -2274,6 +2274,7 @@ textarea {
       top: 0;
       left: 0;
       transition: opacity 0.5s ease-in;
+      // padding: 1.6rem;
     }
   
 
