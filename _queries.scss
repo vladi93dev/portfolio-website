@@ -9,6 +9,11 @@
     padding: 0 1.6rem;
   }
 
+
+  .contact-menu {
+    padding: 1.6rem;
+  }
+
   .hero {
     padding: 1.6rem;
   }
@@ -77,6 +82,12 @@
    }
  }
 
+ .contact-menu {
+  padding: 2.4rem;
+  &::after {
+    display: none;
+  }
+}
  
  .hero {
   padding: 2.4rem;

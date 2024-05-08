@@ -422,6 +422,7 @@ header {
   display: flex;
   z-index: 100;
   justify-content: center;
+  // align-items: center;
   gap: 3.2rem; 
   padding: 0.8rem; 
   flex-direction: column;
@@ -536,10 +537,15 @@ header {
     transition: transform 0.5s ease-in;
   }
 
+
+  
   form {
     filter: drop-shadow(0px 10px 10px rgba(76, 140, 157, 0.5));
     padding: 4rem 1.6rem;
     width: 100%;
+    max-width: 700px;
+    // transform: translateX(50%);
+    margin: 0 auto;
     overflow: hidden;
     background: rgba(51, 51, 51, 0.1);
     border-radius: 5px;
@@ -551,7 +557,7 @@ header {
     opacity: 0;
     visibility: hidden;
     backdrop-filter: blur(4px);
-    transform: perspective(1000px) rotateY(5deg) translateY(5px) translateX(calc(-100% - 0.8rem));
+    transform: perspective(1000px) rotateY(5deg) translateY(5px) translateX(calc(-150% - 0.8rem));
     transition: opacity 0.5s ease-in 1.5s, visibility 0.5s ease-in 1.5s;
     // transition: transform 0.5s ease-in 0.5s;
     // animation: moveForm 1s ease-in infinite alternate;
@@ -872,9 +878,6 @@ textarea {
   background-position: center left;
   
   background: #333;
-  // background: darken(#E5E4E2, 50%);
-
-  // background: darken(#fff, 40%);
   background-size:cover;
   background-repeat: no-repeat;
   flex-direction: column;
@@ -2490,54 +2493,7 @@ textarea {
       &::before {
         background: darken(rgba(232, 233, 235, 0.8), 10%);
       }
-
-      // .pricing-slide-button {
-      //   border-color: rgba(255, 255, 255, 0.7);
-      // }
-      // .top {
-      //   // background: #E8E9EB;
-      //   color: #333;
-      // }
-
-      // .bottom {
-      //   button {
-      //     border-color: #fff;
-      //     &:hover {
-      //       color: #333;
-      //     }
-
-      //     &::before {
-      //       background: #fff;
-            
-      //     }
-      //   }
-      // }
     }
-
-    // &.premium {
-    //   &::before {
-    //     background: lighten(rgba(238, 195, 115, 0.8), 10%);
-    //   }
-
-    //   .top {
-    //     background: #EEC373;
-    //     color: #333;
-    //   }
-
-    //   .bottom {
-    //     button {
-    //       border-color: #EEC373;
-    //       &:hover {
-    //         color: #333;
-    //       }
-
-    //       &::before {
-    //         background: #EEC373;
-            
-    //       }
-    //     }
-    //   }
-    // }
   }
 
 
