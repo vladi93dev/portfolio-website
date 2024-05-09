@@ -1042,7 +1042,7 @@ textarea {
   }
 }
 .skills .skill.html {
-  background: linear-gradient(to right, #36454f, #4d6271);
+  background: linear-gradient(to right, #36454f, #475b68);
   background-size: 1000px 1000px;
   background-position: 0% 0%;
   transform: translateX(calc(-100% - 0.8rem)) translateY(-50%);
@@ -1052,7 +1052,7 @@ textarea {
   background-position: 100% 100%;
 }
 .skills .skill.css {
-  background: linear-gradient(to right, #36454f, #648092);
+  background: linear-gradient(to right, #36454f, #587181);
   background-size: 1000px 1000px;
   background-position: 0% 0%;
   transform: translateX(calc(-200% - 1.6rem)) translateY(-50%);
@@ -1062,7 +1062,7 @@ textarea {
   background-position: 100% 100%;
 }
 .skills .skill.javascript {
-  background: linear-gradient(to right, #36454f, #849bab);
+  background: linear-gradient(to right, #36454f, #6b879a);
   background-size: 1000px 1000px;
   background-position: 0% 0%;
   transform: translateX(calc(-300% - 2.4rem)) translateY(-50%);
@@ -1072,7 +1072,7 @@ textarea {
   background-position: 100% 100%;
 }
 .skills .skill.reactjs {
-  background: linear-gradient(to right, #36454f, #a6b7c2);
+  background: linear-gradient(to right, #36454f, #849bab);
   background-size: 1000px 1000px;
   background-position: 0% 0%;
   transform: translateX(calc(-100% - 0.8rem)) translateY(-50%);
@@ -1082,9 +1082,9 @@ textarea {
   background-position: 100% 100%;
 }
 .skills .skill.tailwind {
-  transform: translateX(calc(-200% - 2.4rem)) translateY(-50%);
+  transform: translateX(calc(-200% - 1.6rem)) translateY(-50%);
   transition-delay: 0s, 0s, 0s, 0.4s;
-  background: linear-gradient(to right, #36454f, #c7d2d9);
+  background: linear-gradient(to right, #36454f, #9db0bc);
   background-size: 1000px 1000px;
   background-position: 0% 0%;
 }
@@ -1092,9 +1092,9 @@ textarea {
   background-position: 100% 100%;
 }
 .skills .skill.nextjs {
-  transform: translateX(calc(-200% - 2.4rem)) translateY(-50%);
-  transition-delay: 0s, 0s, 0s, 0.4s;
-  background: linear-gradient(to right, #36454f, #c7d2d9);
+  transform: translateX(calc(-300% - 2.4rem)) translateY(-50%);
+  transition-delay: 0s, 0s, 0s, 0.6s;
+  background: linear-gradient(to right, #36454f, #b7c4cd);
   background-size: 1000px 1000px;
   background-position: 0% 0%;
 }
@@ -1102,11 +1102,11 @@ textarea {
   background-position: 100% 100%;
 }
 .skills .skill.nodejs {
-  background: linear-gradient(to right, #36454f, #e9edf0);
+  background: linear-gradient(to right, #36454f, #d0d9df);
   background-size: 1000px 1000px;
   background-position: 0% 0%;
-  transform: translateX(calc(-300% - 1.6rem)) translateY(-50%);
-  transition-delay: 0s, 0s, 0s, 0.6s;
+  transform: translateX(calc(-100% - 0.8rem)) translateY(-50%);
+  transition-delay: 0s, 0s, 0s, 0.4s;
 }
 .skills .skill.nodejs.colored {
   background-position: 100% 100%;
@@ -1115,8 +1115,8 @@ textarea {
   background: linear-gradient(to right, #36454f, #e9edf0);
   background-size: 1000px 1000px;
   background-position: 0% 0%;
-  transform: translateX(calc(-100% - 0.8rem)) translateY(-50%);
-  transition-delay: 0s, 0s, 0s, 0.4s;
+  transform: translateX(calc(-200% - 1.6rem)) translateY(-50%);
+  transition-delay: 0s, 0s, 0s, 0.6s;
 }
 .skills .skill.nomysql.colored {
   background-position: 100% 100%;
@@ -1126,8 +1126,8 @@ textarea {
   background-size: 1000px 1000px;
   background-position: 0% 0%;
   animation-delay: 2.4s;
-  transform: translateX(calc(-200% - 1.6rem)) translateY(-50%);
-  transition-delay: 0s, 0s, 0s, 0.6s;
+  transform: translateX(calc(-300% - 2.4rem)) translateY(-50%);
+  transition-delay: 0s, 0s, 0s, 0.8s;
 }
 .skills .skill.github svg path {
   fill: none;
@@ -1140,10 +1140,30 @@ textarea {
   background: linear-gradient(to right, #36454f, white);
   background-size: 1000px 1000px;
   background-position: 0% 0%;
-  transform: translateX(calc(-300% - 2.4rem)) translateY(-50%);
-  transition-delay: 0s, 0s, 0s, 0.8s;
+  transform: translateX(calc(-100% - 0.8rem)) translateY(-50%);
+  transition-delay: 0s, 0s, 0s, 0.6s;
 }
 .skills .skill.figma.colored {
+  background-position: 100% 100%;
+}
+.skills .skill.responsive {
+  background: linear-gradient(to right, #36454f, white);
+  background-size: 1000px 1000px;
+  background-position: 0% 0%;
+  transform: translateX(calc(-200% - 1.6rem)) translateY(-50%);
+  transition-delay: 0s, 0s, 0s, 0.8s;
+}
+.skills .skill.responsive.colored {
+  background-position: 100% 100%;
+}
+.skills .skill.chatgpt {
+  background: linear-gradient(to right, #36454f, white);
+  background-size: 1000px 1000px;
+  background-position: 0% 0%;
+  transform: translateX(calc(-300% - 2.4rem)) translateY(-50%);
+  transition-delay: 0s, 0s, 0s, 1s;
+}
+.skills .skill.chatgpt.colored {
   background-position: 100% 100%;
 }
 .skills .skill.show {
@@ -1295,6 +1315,26 @@ textarea {
   stroke-width: 0.3px;
   stroke-dasharray: 175.0026702881;
   stroke-dashoffset: 175.0026702881;
+}
+.skills .skill-panel:nth-of-type(11) svg path:nth-of-type(1) {
+  stroke-width: 3px;
+  fill: none;
+  stroke-dasharray: 1799.3677978516;
+  stroke-dashoffset: 1799.3677978516;
+}
+.skills .skill-panel:nth-of-type(11) svg path:nth-of-type(2) {
+  stroke-width: 3px;
+  fill: none;
+  stroke-dasharray: 1321.5842285156;
+  stroke-dashoffset: 1321.5842285156;
+}
+.skills .skill-panel:nth-of-type(11).active svg path {
+  stroke-dashoffset: 0;
+}
+.skills .skill-panel:nth-of-type(12) svg path {
+  stroke-width: 0.3px;
+  stroke-dasharray: 282.729888916;
+  stroke-dashoffset: 282.729888916;
 }
 .skills .skill-panel.active {
   opacity: 1;

@@ -1364,12 +1364,7 @@ textarea {
     0 0 50px #19aad2;
     min-height: 100px;
     position: relative;
-    // width: 50px;
-    // height: 100%;
-    // background: #4C8C9D;
     border-radius: 3px;
-    // transform: translateX();
-    // clip-path: polygon(0% 0%, 80% 0%, 80% 20%, 80% 100%);
     animation: moveSkill 1s ease-in infinite alternate;
     transition: background 0.5s cubic-bezier(0.55, 0.055, 0.675, 0.19),  opacity 1.5s ease-in 5s, visibility 1.5s ease-in 5s, transform 0.3s ease-out, background-position 0.5s ease-in;
     cursor: pointer;
@@ -1378,10 +1373,6 @@ textarea {
     background-size: 500px 500px;
     background-position: 0% 0%;
     background: linear-gradient(#36454F, #36454F);
-
-
-  
-  
 
     svg {
       width: 100px;
@@ -1399,7 +1390,7 @@ textarea {
     }
 
     &.html {
-      background: linear-gradient(to right, lighten(#36454F, 0%), lighten(#36454F, 11.11%));
+      background: linear-gradient(to right, lighten(#36454F, 0%), lighten(#36454F, 8.33%));
       background-size: 1000px 1000px;
       background-position: 0% 0%;
       transform: translateX(calc(-100% - 0.8rem)) translateY(-50%);
@@ -1412,7 +1403,7 @@ textarea {
     }
 
     &.css {
-      background: linear-gradient(to right, lighten(#36454F, 0%), lighten(#36454F, 22.22%));
+      background: linear-gradient(to right, lighten(#36454F, 0%), lighten(#36454F, 16.66%));
       background-size: 1000px 1000px;
       background-position: 0% 0%;
 
@@ -1424,7 +1415,7 @@ textarea {
     }
 
     &.javascript {
-      background: linear-gradient(to right, lighten(#36454F, 0%), lighten(#36454F, 33.33%));
+      background: linear-gradient(to right, lighten(#36454F, 0%), lighten(#36454F, 25%));
       background-size: 1000px 1000px;
       background-position: 0% 0%;
 
@@ -1436,7 +1427,7 @@ textarea {
     }
 
     &.reactjs {
-      background: linear-gradient(to right, lighten(#36454F, 0%), lighten(#36454F, 44.44%));
+      background: linear-gradient(to right, lighten(#36454F, 0%), lighten(#36454F, 33.33%));
       background-size: 1000px 1000px;
       background-position: 0% 0%;
 
@@ -1449,10 +1440,10 @@ textarea {
     }
 
     &.tailwind {
-      transform: translateX(calc(-200% - 2.4rem)) translateY(-50%);
+      transform: translateX(calc(-200% - 1.6rem)) translateY(-50%);
       transition-delay: 0s, 0s, 0s, 0.4s;
 
-      background: linear-gradient(to right,  lighten(#36454F, 0%), lighten(#36454F, 55.55%));
+      background: linear-gradient(to right,  lighten(#36454F, 0%), lighten(#36454F, 41.66%));
       background-size: 1000px 1000px;
       background-position: 0% 0%;
      
@@ -1463,10 +1454,10 @@ textarea {
     }
 
     &.nextjs {
-      transform: translateX(calc(-200% - 2.4rem)) translateY(-50%);
-      transition-delay: 0s, 0s, 0s, 0.4s;
+      transform: translateX(calc(-300% - 2.4rem)) translateY(-50%);
+      transition-delay: 0s, 0s, 0s, 0.6s;
 
-      background: linear-gradient(to right,  lighten(#36454F, 0%), lighten(#36454F, 55.55%));
+      background: linear-gradient(to right,  lighten(#36454F, 0%), lighten(#36454F, 50%));
       background-size: 1000px 1000px;
       background-position: 0% 0%;
      
@@ -1476,16 +1467,13 @@ textarea {
       }
     }
 
-    
-
-
     &.nodejs {
-      background: linear-gradient(to right, darken(#36454F, 0%), lighten(#36454F, 66.66%));
+      background: linear-gradient(to right, darken(#36454F, 0%), lighten(#36454F, 58.33%));
       background-size: 1000px 1000px;
       background-position: 0% 0%;
 
-      transform: translateX(calc(-300% - 1.6rem)) translateY(-50%);
-      transition-delay: 0s, 0s, 0s, 0.6s;
+      transform: translateX(calc(-100% - 0.8rem)) translateY(-50%);
+      transition-delay: 0s, 0s, 0s, 0.4s;
       &.colored {
         background-position: 100% 100%;
       }
@@ -1498,8 +1486,8 @@ textarea {
       background-size: 1000px 1000px;
       background-position: 0% 0%;
 
-      transform: translateX(calc(-100% - 0.8rem)) translateY(-50%);
-      transition-delay: 0s, 0s, 0s, 0.4s;
+      transform: translateX(calc(-200% - 1.6rem)) translateY(-50%);
+      transition-delay: 0s, 0s, 0s, 0.6s;
       
       &.colored {
         background-position: 100% 100%;
@@ -1507,13 +1495,13 @@ textarea {
     }
 
     &.github {
-      background: linear-gradient(to right, lighten(#36454F, 0%), lighten(#36454F, 77.77%));
+      background: linear-gradient(to right, lighten(#36454F, 0%), lighten(#36454F, 75%));
       background-size: 1000px 1000px;
       background-position: 0% 0%;
       animation-delay: 2.4s;
 
-      transform: translateX(calc(-200% - 1.6rem)) translateY(-50%);
-      transition-delay: 0s, 0s, 0s, 0.6s;
+      transform: translateX(calc(-300% - 2.4rem)) translateY(-50%);
+      transition-delay: 0s, 0s, 0s, 0.8s;
 
       svg {
         path {
@@ -1528,12 +1516,37 @@ textarea {
     }
 
     &.figma {
-      background: linear-gradient(to right, lighten(#36454F, 0%), lighten(#36454F, 88.88%));
+      background: linear-gradient(to right, lighten(#36454F, 0%), lighten(#36454F, 83.33%));
+      background-size: 1000px 1000px;
+      background-position: 0% 0%;
+
+      transform: translateX(calc(-100% - 0.8rem)) translateY(-50%);
+      transition-delay: 0s, 0s, 0s, 0.6s;
+      &.colored {
+        background-position: 100% 100%;
+      }
+    }
+
+    &.responsive {
+      background: linear-gradient(to right, lighten(#36454F, 0%), lighten(#36454F, 91.66%));
+      background-size: 1000px 1000px;
+      background-position: 0% 0%;
+      transform: translateX(calc(-200% - 1.6rem)) translateY(-50%);
+      transition-delay: 0s, 0s, 0s, 0.8s;
+    
+
+      &.colored {
+        background-position: 100% 100%;
+      }
+    }
+
+    &.chatgpt {
+      background: linear-gradient(to right, lighten(#36454F, 0%), lighten(#36454F, 100%));
       background-size: 1000px 1000px;
       background-position: 0% 0%;
 
       transform: translateX(calc(-300% - 2.4rem)) translateY(-50%);
-      transition-delay: 0s, 0s, 0s, 0.8s;
+      transition-delay: 0s, 0s, 0s, 1s;
       &.colored {
         background-position: 100% 100%;
       }
@@ -1775,7 +1788,44 @@ textarea {
         }
       }
     }
+    
+    &:nth-of-type(11) {
+      svg {
+        path {
+          &:nth-of-type(1) {
+            stroke-width: 3px;
+            fill: none;
+            stroke-dasharray: 1799.3677978515625;
+            stroke-dashoffset: 1799.3677978515625;
+          }
 
+          &:nth-of-type(2) {
+            stroke-width: 3px;
+            fill: none;
+            stroke-dasharray: 1321.584228515625;
+            stroke-dashoffset: 1321.584228515625;
+          }
+        }
+      }
+
+      &.active {
+        svg {
+          path {
+            stroke-dashoffset: 0;
+          }
+        }
+      }
+    }
+
+    &:nth-of-type(12) {
+      svg {
+        path {
+         stroke-width: 0.3px;
+         stroke-dasharray: 282.7298889160156;
+         stroke-dashoffset: 282.7298889160156;
+        }
+      }
+    }
 
 
     &.active {
