@@ -48,6 +48,7 @@
 
  .pricing {
   padding: 4rem 1.6rem;
+  padding-bottom: 8rem;
 
   .pricing-inner-wrapper {
     padding: 1.6rem;
@@ -143,7 +144,11 @@
 
  .pricing {
   padding: 4rem 2.4rem;
+  padding-bottom: 8rem;
 
+  &::before {
+    width: 2000px;
+  }
   .pricing-inner-wrapper {
     padding: 0rem;
     gap: 3.2rem;
@@ -179,6 +184,15 @@
       .project-number {
         height: 29rem;
       }
+    }
+  }
+
+  .pricing {
+    padding: 4rem 3.2rem;
+    padding-bottom: 8.8rem;
+
+    &::before {
+      width: 2500px;
     }
   }
   

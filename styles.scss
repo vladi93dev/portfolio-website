@@ -45,7 +45,7 @@ h1 {
 }
 
 h2 {
-  font-size: 4.4rem;
+  font-size: 4rem;
 }
 
 h3 {
@@ -151,9 +151,8 @@ button {
 header {
   position: fixed;
   width: 100%;
-  // background: rgba(0, 0, 0, 0.3);
   height: 70px;
-  // padding: 0 2.4rem;
+
   padding: 0 0.8rem;
   display: flex;
   align-items: center;
@@ -330,7 +329,7 @@ header {
  padding-top: 70px;
  width: 100%;
  height: 100%;
- z-index: 60;
+ z-index: 70;
  
  display: flex;
  flex-direction: column;
@@ -553,14 +552,11 @@ header {
     flex-direction: column;
     gap: 1.6rem;
     z-index: 50;
-    // transform: skewY(deg)
     opacity: 0;
     visibility: hidden;
     backdrop-filter: blur(4px);
     transform: perspective(1000px) rotateY(5deg) translateY(5px) translateX(calc(-150% - 0.8rem));
     transition: opacity 0.5s ease-in 1.5s, visibility 0.5s ease-in 1.5s;
-    // transition: transform 0.5s ease-in 0.5s;
-    // animation: moveForm 1s ease-in infinite alternate;
 
     @keyframes moveInForm {
       0% {
@@ -606,8 +602,6 @@ header {
       overflow: hidden;
       left: -50%;
       top: -50%;
-      // filter: blur(10px);  
-      // background-position: l1;
     }
 
     span {
@@ -835,7 +829,7 @@ textarea {
   height: 30px;
   transform: scale(0);
   transition: transform 1s ease-in, opacity 0.2s ease-in, visibility 0.2s ease-in;
-  z-index: 50;
+  z-index: 60;
 }
 
 
@@ -2299,7 +2293,7 @@ textarea {
     flex-direction: column;
     align-items: center;
     // background: red;
-    padding-bottom: 80px;
+    padding-bottom: 7.2rem;
 
     &::before {
       content: "";
