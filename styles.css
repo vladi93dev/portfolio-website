@@ -101,6 +101,16 @@ button.filled:hover::after {
   width: 100%;
 }
 
+.overlay {
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  top: 0;
+  left: 0;
+  background: rgba(51, 51, 51, 0.9);
+  z-index: 50;
+}
+
 header {
   position: fixed;
   width: 100%;
@@ -341,9 +351,6 @@ header .contact-button.show {
   left: 0;
   clip-path: polygon(100% 0%, 100% 100%, 0% 80%);
   transform: translateX(100%);
-}
-.contact-menu > * {
-  z-index: 50;
 }
 .contact-menu .contact-menu-header {
   position: absolute;
@@ -596,8 +603,53 @@ header .contact-button.show {
 .contact-menu.open form {
   transform: perspective(1000px) rotateY(5deg) translateY(5px) translateX(0%);
   transition: transform 0.5s ease-in 0.6s;
-  opacity: 1;
-  visibility: visible;
+  opacity: 0;
+  visibility: hidden;
+}
+.contact-menu .submit-alert {
+  width: calc(100% - 0.8rem);
+  max-width: 480px;
+  min-height: 280px;
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translateY(-50%) translateX(-50%);
+  background-image: linear-gradient(to bottom, rgba(43, 79, 88, 0.65) 0%, rgba(50, 79, 88, 0.8) 67%);
+  border-radius: 7px;
+  display: flex;
+  flex-direction: column;
+  text-align: center;
+  justify-content: center;
+  gap: 15px;
+  font-size: 3rem;
+  font-weight: 100;
+  backdrop-filter: blur(10px);
+  z-index: 100;
+  box-shadow: 0 3px 15px 5px rgba(75, 225, 90, 0.24);
+  animation: hovering 1s ease-out infinite alternate;
+}
+@keyframes hovering {
+  100% {
+    transform: translateY(calc(-50% - 8px)) translateX(-50%);
+  }
+}
+.contact-menu .submit-alert::before {
+  content: "";
+  position: absolute;
+  height: 11rem;
+  width: 11rem;
+  background-image: url(./icons/check.svg), linear-gradient(to bottom, #518758, #84AD8A);
+  top: 0;
+  left: 50%;
+  transform: translateX(-50%) translateY(-50%);
+  border-radius: 100%;
+  background-repeat: no-repeat;
+  background-position: center;
+  box-shadow: 1px 4px 7px 0 rgba(51, 51, 51, 0.25);
+}
+.contact-menu .submit-alert h3 {
+  font-size: 4.4rem;
+  color: #CEFFD6;
 }
 
 @keyframes gradientChange {
