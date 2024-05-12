@@ -550,7 +550,7 @@ header {
     border-radius: 5px;
     display: flex;
     flex-direction: column;
-    gap: 1.6rem;
+    gap: 4rem;
     z-index: 50;
     opacity: 0;
     visibility: hidden;
@@ -662,7 +662,20 @@ header {
       background: #E8E9EB;
       z-index: 20;
     }
+
+    &.error {
+      .input-error {
+        color: #FF7F50;
+      }
+    }
     
+  }
+
+  .input-error {
+    font-size: 1.4rem;
+    position: absolute;
+    bottom: 0;
+    transform: translateY(2.4rem);
   }
 
   .input-inner-wrapper, .message-inner-wrapper {
@@ -699,6 +712,8 @@ header {
         width: 100%;
       }
     }
+
+    
   }
 
   @keyframes inputBorderMove {
@@ -798,7 +813,7 @@ input, textarea {
   border-radius: 3px;
   color: #FFF;
   outline: none;
-  padding: 1.6rem 0;
+  // padding: 0;
 }
 
 input {

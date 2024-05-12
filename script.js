@@ -334,15 +334,96 @@ window.addEventListener('load', () => {
 
 // EMAIL/CONTACT FORM SEND
 
-const contactFormEl = document.querySelector('.contact-menu > form');
+const contactFormEl = document.getElementById('contact-form');
 
-contactFormEl.addEventListener('submit', function(event) {
-  event.preventDefault();
-  emailjs.sendForm('contact_service', 'contact_form', this)
-  .then(() => {
-    console.log('SUCCESS');
-  }, (error) => {
-    console.log('FAILED');
-  })
+const contactNameInp = document.querySelector('[name="from_name"]');
+const contactEmailInp = document.querySelector('[name="from_email"]');
+const contactMessageInp = document.querySelector('[name="message"]');
 
-})
+contactFormEl.addEventListener('submit', async (e) => {
+  e.preventDefault();
+
+  if(!validateInputs()) return;
+
+  try {   
+    await emailjs.sendForm('service_cx4484g', 'template_nifwv3g', contactFormEl);
+
+    setTimeout(() => {
+      console.log('Message has been sent');
+    }, 3000);
+
+
+  } catch(error) {
+    console.log(error);
+    console.log('Failed to send email');
+  }
+});
+
+const setError = (element, message) => {
+  const inputControlEl = element.parentElement.parentElement;
+  const errorDisplay = inputControlEl.querySelector('.input-error');
+
+  errorDisplay.innerText = message;
+  inputControlEl.classList.add('error');
+  inputControlEl.classList.remove('success');
+}
+
+const setSuccess = (element) => {
+  const inputControlEl = element.parentElement.parentElement;
+  const errorDisplay = inputControlEl.querySelector('.input-error');
+
+  
+  errorDisplay.innerText = "";
+  inputControlEl.classList.add('success');
+  inputControlEl.classList.remove('error');
+
+  console.log(inputControlEl);
+}
+
+const isValidEmail = (email) => {
+  const re = /^[\w-\.]+@([\w-]+\.)+[\w-]{2,4}$/g; 
+  return re.test(String(email).toLowerCase());
+
+}
+
+const validateInputs = () => {
+  const contactNameVal = contactNameInp.value.trim();
+  const contactEmailVal = contactEmailInp.value.trim();
+  const contactMessageVal = contactMessageInp.value.trim();
+
+  let isNameValid = false;
+  let isEmailValid = false;
+  let isMessageValid = false;
+
+  if(contactNameVal === "") {
+    setError(contactNameInp, "Username is requried");
+  } else {
+    setSuccess(contactNameInp);
+
+    isNameValid = true;
+  }
+
+  if(contactEmailVal === "") {
+    setError(contactEmailInp, "Email is required");
+  } else if(!isValidEmail(contactEmailVal)) {
+    setError(contactEmailInp, "Provide a valid email address");
+  } else {
+    setSuccess(contactEmailInp);
+    
+    isEmailValid = true;
+  }
+
+  if(contactMessageVal === "") {
+    setError(contactMessageInp, "Message field must contain text");
+  } else {
+    setSuccess(contactMessageInp);
+
+    isMessageValid = true;
+  }
+
+  if(isNameValid && isEmailValid && isMessageValid) {
+    return true;
+  }
+}
+
+

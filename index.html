@@ -59,28 +59,31 @@
       <button class="contact-header-button" id="contact-header-button">Close</button>
     </div>
     <h2>Contact Me</h2>
-    <form>
+    <form id="contact-form">
       <span></span>
       <div class="input-wrapper">
         <label>Name</label>
         <div class="input-inner-wrapper">
-          <input type="text" class="contact-input"  />
+          <input type="text" class="contact-input" name="from_name"  />
         </div>
+        <div class="input-error"></div>
       </div>
       <div class="input-wrapper">
         <label>Email</label>
         <div class="input-inner-wrapper">
-          <input type="text" class="contact-input" />
+          <input type="text" class="contact-input" name="from_email" />
         </div>
+        <div class="input-error"></div>
       </div>
       <div class="message-wrapper">
         <label>Message</label>
         <div class="message-inner-wrapper">
-          <textarea class="contact-input" rows="1"></textarea>
+          <textarea class="contact-input" name="message"></textarea>
         </div>
+        <div class="input-error"></div>
       </div>
 
-      <button class="contact-button">Reach Me</button>
+      <button class="contact-button" type="submit">Reach Me</button>
     </form>
 
 
@@ -644,7 +647,7 @@
 <script type="text/javascript">
    (function(){
       emailjs.init({
-        publicKey: "QL4CNGgG8V2Bg1eCP",
+        publicKey: "ZPJfB7JgRCtD6D_Iq",
       });
       
    })();

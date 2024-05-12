@@ -404,7 +404,7 @@ header .contact-button.show {
   border-radius: 5px;
   display: flex;
   flex-direction: column;
-  gap: 1.6rem;
+  gap: 4rem;
   z-index: 50;
   opacity: 0;
   visibility: hidden;
@@ -495,6 +495,15 @@ header .contact-button.show {
   bottom: -3px;
   background: #E8E9EB;
   z-index: 20;
+}
+.contact-menu .input-wrapper.error .input-error, .contact-menu .message-wrapper.error .input-error {
+  color: #FF7F50;
+}
+.contact-menu .input-error {
+  font-size: 1.4rem;
+  position: absolute;
+  bottom: 0;
+  transform: translateY(2.4rem);
 }
 .contact-menu .input-inner-wrapper, .contact-menu .message-inner-wrapper {
   position: relative;
@@ -603,7 +612,6 @@ input, textarea {
   border-radius: 3px;
   color: #FFF;
   outline: none;
-  padding: 1.6rem 0;
 }
 
 input {
