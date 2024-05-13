@@ -108,7 +108,14 @@ button.filled:hover::after {
   top: 0;
   left: 0;
   background: rgba(51, 51, 51, 0.9);
-  z-index: 50;
+  z-index: 100;
+  opacity: 0;
+  visibility: hidden;
+  transition: opacity 0.5s ease-out, visibility 0.5s ease-out;
+}
+.overlay.show {
+  opacity: 1;
+  visibility: visible;
 }
 
 header {
@@ -401,6 +408,7 @@ header .contact-button.show {
   transition: transform 0.5s ease-in;
 }
 .contact-menu form {
+  position: relative;
   filter: drop-shadow(0px 10px 10px rgba(76, 140, 157, 0.5));
   padding: 4rem 1.6rem;
   width: 100%;
@@ -558,6 +566,10 @@ header .contact-button.show {
 .contact-menu .message-wrapper {
   margin-bottom: 1.6rem;
 }
+.contact-menu .contact-button-wrapper {
+  position: relative;
+  width: 100%;
+}
 .contact-menu .contact-button {
   position: relative;
   z-index: 50;
@@ -603,8 +615,56 @@ header .contact-button.show {
 .contact-menu.open form {
   transform: perspective(1000px) rotateY(5deg) translateY(5px) translateX(0%);
   transition: transform 0.5s ease-in 0.6s;
+  opacity: 1;
+  visibility: visible;
+}
+.contact-menu .contact-submit-loader {
   opacity: 0;
   visibility: hidden;
+  position: absolute;
+  z-index: 50;
+  display: flex;
+  align-items: flex-end;
+  gap: 1.6rem;
+  bottom: 50%;
+  right: 0;
+  transform: translateY(50%);
+}
+.contact-menu .contact-submit-loader.show {
+  opacity: 1;
+  visibility: visible;
+}
+.contact-menu .contact-submit-loader span {
+  position: relative;
+  background: #19aad2;
+  height: 8px;
+  width: 8px;
+  animation: animateLoader 1.5s ease-out infinite;
+  opacity: 1;
+  visibility: visible;
+}
+.contact-menu .contact-submit-loader span:nth-child(1) {
+  animation-delay: 0s;
+}
+.contact-menu .contact-submit-loader span:nth-child(2) {
+  animation-delay: 0.5s;
+}
+.contact-menu .contact-submit-loader span:nth-child(3) {
+  animation-delay: 1s;
+}
+@keyframes animateLoader {
+  0% {
+    opacity: 0;
+    visibility: hidden;
+  }
+  90% {
+    opacity: 1;
+    visibility: visible;
+  }
+  100% {
+    opacity: 1;
+    visibility: visible;
+  }
 }
 .contact-menu .submit-alert {
   width: calc(100% - 0.8rem);
@@ -613,7 +673,7 @@ header .contact-button.show {
   position: absolute;
   top: 50%;
   left: 50%;
-  transform: translateY(-50%) translateX(-50%);
+  transform: translateY(-50%) translateX(-50%) scale(0);
   background-image: linear-gradient(to bottom, rgba(43, 79, 88, 0.65) 0%, rgba(50, 79, 88, 0.8) 67%);
   border-radius: 7px;
   display: flex;
@@ -626,26 +686,61 @@ header .contact-button.show {
   backdrop-filter: blur(10px);
   z-index: 100;
   box-shadow: 0 3px 15px 5px rgba(75, 225, 90, 0.24);
-  animation: hovering 1s ease-out infinite alternate;
+  opacity: 0;
+  visibility: hidden;
 }
 @keyframes hovering {
   100% {
     transform: translateY(calc(-50% - 8px)) translateX(-50%);
   }
 }
-.contact-menu .submit-alert::before {
-  content: "";
+@keyframes alertAppear {
+  20% {
+    transform: translateY(-50%) translateX(-50%) scale(0.5);
+    opacity: 0;
+    visibility: visible;
+  }
+  100% {
+    transform: translateY(-50%) translateX(-50%) scale(1);
+    opacity: 1;
+    visibility: visible;
+  }
+}
+.contact-menu .submit-alert.show {
+  animation: alertAppear 0.8s ease-out forwards;
+}
+.contact-menu .submit-alert.show svg path {
+  animation: drawIcon 0.7s ease-out forwards alternate 0.5s, fillIcon 0.5s ease-out forwards 1s;
+}
+.contact-menu .submit-alert .alert-header {
   position: absolute;
-  height: 11rem;
-  width: 11rem;
-  background-image: url(./icons/check.svg), linear-gradient(to bottom, #518758, #84AD8A);
+  width: 150px;
+  height: 150px;
+  background: linear-gradient(to bottom, #518758, #98cba0);
   top: 0;
   left: 50%;
-  transform: translateX(-50%) translateY(-50%);
+  width: 11rem;
+  height: 11rem;
   border-radius: 100%;
-  background-repeat: no-repeat;
-  background-position: center;
-  box-shadow: 1px 4px 7px 0 rgba(51, 51, 51, 0.25);
+  transform: translateX(-50%) translateY(-50%);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.contact-menu .submit-alert svg path {
+  stroke-dashoffset: 192.647064209;
+  stroke-dasharray: 192.647064209;
+  fill: transparent;
+}
+@keyframes drawIcon {
+  100% {
+    stroke-dashoffset: 0;
+  }
+}
+@keyframes fillIcon {
+  100% {
+    fill: #38593D;
+  }
 }
 .contact-menu .submit-alert h3 {
   font-size: 4.4rem;

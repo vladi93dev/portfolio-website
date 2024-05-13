@@ -340,16 +340,33 @@ const contactNameInp = document.querySelector('[name="from_name"]');
 const contactEmailInp = document.querySelector('[name="from_email"]');
 const contactMessageInp = document.querySelector('[name="message"]');
 
+
+const submitAlertEl = document.getElementById('submit-alert');
+const contactSubmitLoaderEl = document.getElementById('contact-submit-loader');
+const overlayEl = document.getElementById('overlay');
+
 contactFormEl.addEventListener('submit', async (e) => {
   e.preventDefault();
 
   if(!validateInputs()) return;
 
+  contactSubmitLoaderEl.classList.add('show');
+
   try {   
     await emailjs.sendForm('service_cx4484g', 'template_nifwv3g', contactFormEl);
+    
+    overlayEl.classList.add('show')
+    submitAlertEl.classList.add('show');
+
+    contactSubmitLoaderEl.classList.remove('show');
+
+
+    
 
     setTimeout(() => {
       console.log('Message has been sent');
+      submitAlertEl.classList.remove('show');
+      contactMenuEl.classList.remove('open');
     }, 3000);
 
 
@@ -425,5 +442,7 @@ const validateInputs = () => {
     return true;
   }
 }
+
+
 
 

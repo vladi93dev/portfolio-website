@@ -54,8 +54,8 @@
   </div>
 
   
-  <div class="contact-menu open" id="contact-menu">
-    <div class="overlay show"></div>
+  <div class="contact-menu" id="contact-menu">
+    <div class="overlay" id="overlay"></div>
     <div class="contact-menu-header">
       <button class="contact-header-button" id="contact-header-button">Close</button>
     </div>
@@ -84,10 +84,29 @@
         <div class="input-error"></div>
       </div>
 
-      <button class="contact-button" type="submit">Reach Me</button>
+      <div class="contact-button-wrapper">
+        <button class="contact-button" type="submit">Reach Me</button>
+
+        
+      <div class="contact-submit-loader" id="contact-submit-loader">
+        <span></span>
+        <span></span>
+        <span></span>
+      </div>
+      </div>
+
+
+
+     
     </form>
 
-    <div class="submit-alert">
+    <div class="submit-alert" id="submit-alert">
+      <div class="alert-header">
+        <svg width="63" height="54" viewBox="0 0 63 54" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <path d="M1.30657 31.0448L1.30667 31.0447L1.29904 31.0361C1.04497 30.7495 0.850728 30.4149 0.72774 30.0522C0.604752 29.6894 0.555493 29.3057 0.582857 28.9237C0.610221 28.5416 0.713656 28.1689 0.887086 27.8273C1.06052 27.4858 1.30045 27.1824 1.59278 26.9349C1.88512 26.6874 2.22397 26.5008 2.58942 26.386C2.95488 26.2713 3.33958 26.2308 3.72092 26.2668C4.10227 26.3028 4.47256 26.4147 4.81007 26.5958C5.14758 26.777 5.44548 27.0237 5.68629 27.3216L5.6862 27.3217L5.69343 27.3302L21.5829 46.1087L21.9789 46.5767L22.3577 46.0948L56.9319 2.1152C57.4078 1.53202 58.0934 1.15869 58.8417 1.07551C59.5912 0.992174 60.3435 1.2067 60.9363 1.67284C61.5292 2.13898 61.9151 2.8194 62.011 3.56745C62.1067 4.31419 61.9057 5.06861 61.4512 5.66867L25.6013 51.2749C25.6013 51.275 25.6013 51.275 25.6013 51.275C25.183 51.807 24.6515 52.2393 24.0455 52.5405C23.4394 52.8417 22.7739 53.0043 22.0972 53.0166C21.4205 53.0288 20.7496 52.8903 20.1331 52.6112C19.5165 52.3321 18.9698 51.9193 18.5325 51.4027L1.30657 31.0448Z" stroke="#38593D" />
+        </svg>              
+      </div>
+
       <p>CONTACT</p>
       <p>DETAILS</p>
       <h3>SUBMITTED</h3>
