@@ -232,6 +232,7 @@ header {
     border: none;
     border-radius: 60px;
     font-size: 1.6rem;
+    padding: 0;
     color: #FFF;    
     font-size: 2rem;
     position: relative;
@@ -418,8 +419,9 @@ header {
   z-index: 100;
   justify-content: center;
   // align-items: center;
-  gap: 3.2rem; 
-  padding: 0.8rem; 
+  gap: 1.6rem;
+  
+  padding: 0rem 0.8rem; 
   flex-direction: column;
   transition: visibility 0.3s ease-in, opacity 0.3s ease-in, background-color 0.5s ease-in;
   // animation: gradientChange 10s ease-in-out infinite alternate;
@@ -476,7 +478,7 @@ header {
     display: flex;
     align-items: center;
     justify-content: end;
-    padding: 0 2.4rem;
+    // padding: 0 2.4rem;
     
   
   }
@@ -486,6 +488,7 @@ header {
     border: none;
     font-size: 2rem;
     position: relative;
+    z-index: 50;
     // transform: translateX(-120px);
     
 
@@ -547,7 +550,7 @@ header {
     border-radius: 5px;
     display: flex;
     flex-direction: column;
-    gap: 4rem;
+    // gap: 4rem;
     z-index: 50;
     opacity: 0;
     visibility: hidden;
@@ -645,6 +648,7 @@ header {
     position: relative;
     gap: 1.6rem;
     z-index: 50;
+    margin-bottom: 4rem;
 
     label {
       font-size: 1.4rem;
@@ -731,7 +735,7 @@ header {
 
   .message-wrapper {
     // flex: 1;
-    margin-bottom: 1.6rem;
+    // margin-bottom: 1.6rem;
   }
   
   .contact-button-wrapper {
@@ -747,6 +751,8 @@ header {
     border-color: #4C8C9D;
     color: #4C8C9D;
     overflow: hidden;
+    
+    
     
 
     &:hover {

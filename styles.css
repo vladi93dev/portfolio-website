@@ -181,6 +181,7 @@ header .contact-button {
   border: none;
   border-radius: 60px;
   font-size: 1.6rem;
+  padding: 0;
   color: #FFF;
   font-size: 2rem;
   position: relative;
@@ -326,8 +327,8 @@ header .contact-button.show {
   display: flex;
   z-index: 100;
   justify-content: center;
-  gap: 3.2rem;
-  padding: 0.8rem;
+  gap: 1.6rem;
+  padding: 0rem 0.8rem;
   flex-direction: column;
   transition: visibility 0.3s ease-in, opacity 0.3s ease-in, background-color 0.5s ease-in;
 }
@@ -368,13 +369,13 @@ header .contact-button.show {
   display: flex;
   align-items: center;
   justify-content: end;
-  padding: 0 2.4rem;
 }
 .contact-menu .contact-header-button {
   color: #fff;
   border: none;
   font-size: 2rem;
   position: relative;
+  z-index: 50;
 }
 .contact-menu .contact-header-button::before {
   content: "";
@@ -419,7 +420,6 @@ header .contact-button.show {
   border-radius: 5px;
   display: flex;
   flex-direction: column;
-  gap: 4rem;
   z-index: 50;
   opacity: 0;
   visibility: hidden;
@@ -498,6 +498,7 @@ header .contact-button.show {
   position: relative;
   gap: 1.6rem;
   z-index: 50;
+  margin-bottom: 4rem;
 }
 .contact-menu .input-wrapper label, .contact-menu .message-wrapper label {
   font-size: 1.4rem;
@@ -562,9 +563,6 @@ header .contact-button.show {
   100% {
     width: 100%;
   }
-}
-.contact-menu .message-wrapper {
-  margin-bottom: 1.6rem;
 }
 .contact-menu .contact-button-wrapper {
   position: relative;

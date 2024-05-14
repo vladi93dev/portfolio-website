@@ -345,6 +345,8 @@ const submitAlertEl = document.getElementById('submit-alert');
 const contactSubmitLoaderEl = document.getElementById('contact-submit-loader');
 const overlayEl = document.getElementById('overlay');
 
+
+
 contactFormEl.addEventListener('submit', async (e) => {
   e.preventDefault();
 
@@ -360,13 +362,17 @@ contactFormEl.addEventListener('submit', async (e) => {
 
     contactSubmitLoaderEl.classList.remove('show');
 
-
+    contactNameInp.value = "";
+    contactEmailInp.value = "";
+    contactMessageInp.value = "";
     
 
     setTimeout(() => {
       console.log('Message has been sent');
       submitAlertEl.classList.remove('show');
       contactMenuEl.classList.remove('open');
+      overlayEl.classList.remove('show');
+      contactBtn.classList.add('show');
     }, 3000);
 
 
