@@ -12,7 +12,13 @@
 
   .contact-menu {
     padding: 1.6rem;
+
+    .contact-menu-header {
+      padding: 1.6rem;
+    }
   }
+
+  
 
   .hero {
     padding: 1.6rem;
@@ -65,6 +71,7 @@
  }
 
  header {
+  padding: 2.4rem;
   .toggler {
     display: none;
    }
@@ -87,6 +94,10 @@
   padding: 2.4rem;
   &::after {
     display: none;
+  }
+
+  .contact-menu-header {
+    padding: 2.4rem;
   }
 }
  
@@ -170,6 +181,20 @@
     font-size: 9.6rem;
   }
   
+
+  header {
+    padding: 3.2rem;
+  }
+
+  .contact-menu {
+    padding: 3.2rem;
+
+    .contact-menu-header {
+      padding: 3.2rem;
+    }
+  }
+  
+
   .hero {
     padding: 3.2rem;
   }

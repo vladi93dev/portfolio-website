@@ -130,6 +130,7 @@ header {
 header .toggler {
   height: 50px;
   width: 50px;
+  padding: 0;
   background: none;
   border: none;
   position: relative;
@@ -192,13 +193,13 @@ header .contact-button {
 header .contact-button::before {
   content: "";
   position: absolute;
-  border: 5px solid rgba(43, 79, 88, 0.9);
-  top: 0;
+  background: rgba(76, 140, 157, 0.9);
+  top: -50%;
   left: 0;
-  height: 100%;
-  width: 40%;
+  height: 35px;
+  width: 35px;
   border-radius: 60px;
-  transform: scale(0.7);
+  transform: scale(0.7) translateX(-10px) translateY(5px);
   z-index: -1;
   opacity: 1;
   transition: background 0.3s ease-in;
@@ -231,7 +232,7 @@ header .contact-button.show {
 }
 @keyframes scaleBorder {
   100% {
-    transform: scale(1);
+    transform: scale(1) translateX(-10px) translateY(5px);
   }
 }
 @keyframes opacityBorder {
@@ -369,24 +370,27 @@ header .contact-button.show {
   display: flex;
   align-items: center;
   justify-content: end;
+  padding: 0 0.8rem;
 }
 .contact-menu .contact-header-button {
   color: #fff;
   border: none;
+  background: none;
   font-size: 2rem;
   position: relative;
   z-index: 50;
+  padding: 0;
 }
 .contact-menu .contact-header-button::before {
   content: "";
   position: absolute;
-  border: 5px solid rgba(153, 153, 153, 0.3);
+  background: rgba(232, 233, 235, 0.3);
   top: 50%;
   left: 0%;
   height: 35px;
   width: 35px;
   border-radius: 100px;
-  transform: translateY(-50%) translateX(5px) scale(0.7);
+  transform: translateY(-50%) translateX(-10px) scale(0.7);
   z-index: -1;
   opacity: 1;
   transition: background 0.3s ease-in;
@@ -397,16 +401,21 @@ header .contact-button.show {
 }
 @keyframes scaleBorder2 {
   0% {
-    transform: translateY(-50%) translateX(5px) scale(0.7);
+    transform: translateY(-50%) translateX(-10px) scale(0.7);
   }
   100% {
-    transform: translateY(-50%) translateX(5px) scale(1);
+    transform: translateY(-50%) translateX(-10px) scale(1);
   }
 }
 .contact-menu h2 {
   text-align: center;
   transform: translateX(-100%);
-  transition: transform 0.5s ease-in;
+  margin-bottom: 0.8rem;
+}
+.contact-menu .contact-form-wrapper {
+  padding-top: 5.6rem;
+  display: flex;
+  flex-direction: column;
 }
 .contact-menu form {
   position: relative;
@@ -609,6 +618,7 @@ header .contact-button.show {
 }
 .contact-menu.open h2 {
   transform: translateX(0%);
+  transition: transform 0.5s ease-in;
 }
 .contact-menu.open form {
   transform: perspective(1000px) rotateY(5deg) translateY(5px) translateX(0%);
@@ -2067,6 +2077,9 @@ footer .contact-wrapper:nth-child(3) svg {
   .contact-menu {
     padding: 1.6rem;
   }
+  .contact-menu .contact-menu-header {
+    padding: 1.6rem;
+  }
   .hero {
     padding: 1.6rem;
   }
@@ -2098,6 +2111,9 @@ footer .contact-wrapper:nth-child(3) svg {
   h1 {
     font-size: 8.6rem;
   }
+  header {
+    padding: 2.4rem;
+  }
   header .toggler {
     display: none;
   }
@@ -2113,6 +2129,9 @@ footer .contact-wrapper:nth-child(3) svg {
   }
   .contact-menu::after {
     display: none;
+  }
+  .contact-menu .contact-menu-header {
+    padding: 2.4rem;
   }
   .hero {
     padding: 2.4rem;
@@ -2171,6 +2190,15 @@ footer .contact-wrapper:nth-child(3) svg {
 @media (min-width: 1024px) {
   h1 {
     font-size: 9.6rem;
+  }
+  header {
+    padding: 3.2rem;
+  }
+  .contact-menu {
+    padding: 3.2rem;
+  }
+  .contact-menu .contact-menu-header {
+    padding: 3.2rem;
   }
   .hero {
     padding: 3.2rem;

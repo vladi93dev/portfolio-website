@@ -156,6 +156,7 @@ header {
   .toggler {
     height: 50px;
     width: 50px;  
+    padding: 0;
     // z-index: -1;
     background: none;
     border: none;
@@ -244,13 +245,14 @@ header {
     &::before {
       content: "";
       position: absolute;
-      border: 5px solid darken(rgba(76, 140, 157, 0.9), 20%);
-      top: 0;
+      // border: 5px solid darken(rgba(76, 140, 157, 0.9), 20%);
+      background: rgba(76, 140, 157, 0.9);
+      top: -50%;
       left: 0;
-      height: 100%;
-      width: 40%;
+      height: 35px;
+      width: 35px;
       border-radius: 60px;
-      transform: scale(0.7);
+      transform: scale(0.7) translateX(-10px) translateY(5px);
       z-index: -1;
       opacity: 1;
       transition: background 0.3s ease-in;
@@ -293,7 +295,7 @@ header {
 
 @keyframes scaleBorder {  
   100% {
-    transform: scale(1);
+    transform: scale(1) translateX(-10px)  translateY(5px);
   }
 }
 
@@ -478,7 +480,8 @@ header {
     display: flex;
     align-items: center;
     justify-content: end;
-    // padding: 0 2.4rem;
+    padding: 0 0.8rem;
+
     
   
   }
@@ -486,22 +489,25 @@ header {
   .contact-header-button {
     color: #fff;
     border: none;
+    background: none;
     font-size: 2rem;
     position: relative;
     z-index: 50;
     // transform: translateX(-120px);
+    padding: 0;
     
 
     &::before {
       content: "";
       position: absolute;
-      border: 5px solid rgba(153, 153, 153, 0.3);
+      // border: 5px solid rgba(153, 153, 153, 0.3);
+      background: rgba(232, 233, 235, 0.3);
       top: 50%;
       left: 0%;
       height: 35px;
       width: 35px;
       border-radius: 100px;
-      transform: translateY(-50%) translateX(5px) scale(0.7);
+      transform: translateY(-50%) translateX(-10px) scale(0.7);
       // transform: scale(0.7) translateY(100%);
       z-index: -1;
       opacity: 1;
@@ -521,20 +527,28 @@ header {
 
   @keyframes scaleBorder2 {
     0% {
-      transform: translateY(-50%) translateX(5px) scale(0.7);
+      transform: translateY(-50%) translateX(-10px) scale(0.7);
     }
 
     100% {
-      transform: translateY(-50%) translateX(5px) scale(1);
+      transform: translateY(-50%) translateX(-10px) scale(1);
     }
   }
 
   h2 {
     text-align: center;
     transform: translateX(-100%);
-    transition: transform 0.5s ease-in;
+    
+    margin-bottom: 0.8rem;
   }
 
+
+  .contact-form-wrapper {
+    padding-top: 5.6rem;
+    display: flex;
+    flex-direction: column;
+    // gap: 2rem;
+  }
 
   
   form {
@@ -796,6 +810,7 @@ header {
     
     h2 {
       transform: translateX(0%);
+      transition: transform 0.5s ease-in;
     }
 
     form {

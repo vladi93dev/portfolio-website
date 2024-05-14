@@ -90,6 +90,7 @@ let isContactPage = false;
 contactBtn.addEventListener('click', () => {
   contactBtn.classList.remove('show');
   contactMenuEl.classList.add('open');
+  document.body.style.overflowY = "hidden";
 })
 
 
@@ -106,6 +107,9 @@ contactInputEls.forEach(input => {
 contactHeaderBtn.addEventListener('click', () => {
   contactMenuEl.classList.remove('open');
   contactBtn.classList.add('show');
+  document.body.style.overflowY = "scroll";
+
+  
 })
 
 window.addEventListener('scroll', () => {
@@ -373,6 +377,7 @@ contactFormEl.addEventListener('submit', async (e) => {
       contactMenuEl.classList.remove('open');
       overlayEl.classList.remove('show');
       contactBtn.classList.add('show');
+      document.body.style.overflowY = "scroll";
     }, 3000);
 
 
