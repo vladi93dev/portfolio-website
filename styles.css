@@ -8,16 +8,13 @@
   -webkit-tap-highlight-color: rgba(0, 0, 0, 0);
 }
 
-html, body {
-  height: 100%;
-}
-
 html {
   font-size: 62.5%;
   scroll-behavior: smooth;
 }
 
 body {
+  height: 100%;
   font-size: 1.6rem;
   font-family: "Montserrat", sans-serif;
   font-optical-sizing: auto;
@@ -25,6 +22,10 @@ body {
   color: #fff;
   overflow-x: hidden;
   position: relative;
+}
+
+section {
+  min-height: 100vh;
 }
 
 a {
@@ -70,6 +71,7 @@ video {
 
 main {
   height: 100%;
+  padding-bottom: 260px;
 }
 
 button {
@@ -1840,19 +1842,6 @@ textarea {
   display: flex;
   flex-direction: column;
   align-items: center;
-  padding-bottom: 7.2rem;
-}
-.pricing::before {
-  content: "";
-  position: absolute;
-  top: 50%;
-  left: 50%;
-  transform: translateX(-15%) translateY(-15%);
-  width: 1500px;
-  height: 1500px;
-  background: rgba(177, 181, 188, 0.8);
-  border-radius: 100%;
-  transition: background 0.5s ease-in;
 }
 .pricing h2 {
   color: #4C8C9D;
@@ -2022,41 +2011,88 @@ textarea {
 }
 @keyframes slideInText {}
 footer {
-  height: 50px;
+  border-top: 1px solid rgba(255, 255, 255, 0.5);
   position: fixed;
   width: 100%;
   bottom: 0;
   background: rgb(51, 51, 51);
   display: flex;
-  align-items: center;
-  padding: 0 0.8rem;
+  flex-direction: column;
+  padding: 1.6rem;
   transform: translateY(200%);
   transition: transform 0.3s ease-in;
 }
 footer.open {
   transform: translateY(0%);
 }
-footer .contact-wrapper {
-  flex: 1;
+footer .footer-container {
   display: flex;
-  justify-content: center;
+  flex-direction: column;
+  gap: 1.6rem;
+  width: 100%;
+  max-width: 1024px;
+  margin: 0 auto;
+}
+footer .footer-top {
+  width: 100%;
+  display: flex;
+  padding-top: 3.6rem;
+  align-items: center;
+  justify-content: space-between;
+}
+footer .contact-wrapper {
+  display: flex;
   position: relative;
 }
 footer .contact-wrapper:nth-child(3) {
-  flex: 2;
+  width: 85px;
+  height: 85px;
+  background: #333;
+  border-radius: 100%;
+  box-shadow: 0px 3px 8px rgba(25, 170, 210, 0.6);
+  position: fixed;
+  top: 0;
+  transform: translateY(-50%) translateX(-50%);
+  left: 50%;
   display: flex;
   justify-content: center;
-  background: rgb(51, 51, 51);
-  height: 100px;
-  top: 0;
-  left: 0;
-  border-radius: 100%;
-  align-items: center;
-  transform: translateY(-10px);
+  transition: background 0.5s ease-out;
+  animation: hover 0.8s ease-out infinite alternate;
+  cursor: pointer;
+}
+footer .contact-wrapper:nth-child(3) svg path {
+  transition: fill 0.5s ease-out;
+}
+footer .contact-wrapper:nth-child(3):hover {
+  background: #fff;
+}
+footer .contact-wrapper:nth-child(3):hover svg path {
+  fill: #333;
+}
+@keyframes hover {
+  100% {
+    transform: translateY(calc(-50% - 5px)) translateX(-50%);
+  }
 }
 footer .contact-wrapper:nth-child(3) svg {
-  height: 70px;
-  animation: scaleIcon 0.7s ease-in infinite alternate;
+  width: 64px;
+}
+footer .footer-bottom {
+  display: flex;
+  flex-direction: column;
+  gap: 1.6rem;
+}
+footer .footer-bottom p {
+  font-size: 1.4rem;
+}
+footer .footer-bottom span {
+  font-size: 1.6rem;
+  color: #19aad2;
+  font-weight: 700;
+}
+footer .footer-bottom .technologies {
+  display: flex;
+  justify-content: space-between;
 }
 
 @keyframes scaleIcon {

@@ -12,7 +12,7 @@
 }
 
 html, body {
-  height: 100%;
+  // height: 100%;
 }
 
 html {
@@ -23,6 +23,7 @@ html {
 
 
 body {
+  height: 100%;
   font-size: 1.6rem;
   font-family: "Montserrat", sans-serif;
   font-optical-sizing: auto;
@@ -32,6 +33,11 @@ body {
   // min-height: 100vh;
   position: relative;
 }
+
+section {
+  min-height: 100vh;
+}
+
 
 a {
   color: #fff;
@@ -79,6 +85,9 @@ video {
 
 main {
   height: 100%;
+  padding-bottom: 260px;
+  
+  // padding-bottom: 300px;
 }
 
 
@@ -2564,20 +2573,22 @@ textarea {
     flex-direction: column;
     align-items: center;
     // background: red;
-    padding-bottom: 7.2rem;
+    // padding-bottom: 320px;
+    // margin-bottom: 500px;
 
-    &::before {
-      content: "";
-      position: absolute;
-      top: 50%;
-      left: 50%;
-      transform: translateX(-15%) translateY(-15%);
-      width: 1500px;
-      height: 1500px;
-      background: darken(rgba(232, 233, 235, 0.8), 20%);
-      border-radius: 100%;
-      transition: background 0.5s ease-in;
-    }
+
+    // &::before {
+    //   content: "";
+    //   position: absolute;
+    //   top: 50%;
+    //   left: 50%;
+    //   transform: translateX(-15%) translateY(-15%);
+    //   width: 1500px;
+    //   height: 1500px;
+    //   background: darken(rgba(232, 233, 235, 0.8), 20%);
+    //   border-radius: 100%;
+    //   transition: background 0.5s ease-in;
+    // }
 
     h2 {
       color: #4C8C9D;
@@ -2820,47 +2831,126 @@ textarea {
 }
 
 
+
+
 footer {
-  height: 50px;
+  // height: 50px;
+  border-top: 1px solid rgba(255, 255, 255, 0.5);
   position: fixed;
   width: 100%;
+  // height: 200px;
   bottom: 0;
   background: rgba(51, 51, 51, 1);
   display: flex;
-  align-items: center;
-  padding: 0 0.8rem;
+  flex-direction: column;
+  // align-items: center;
+  padding: 1.6rem;
   transform: translateY(200%);
   transition: transform 0.3s ease-in;
+
 
   &.open {
     transform: translateY(0%);
   }
 
-  .contact-wrapper {
-    flex: 1;
+  .footer-container {
     display: flex;
-    justify-content: center;
+    flex-direction: column;
+    gap: 1.6rem;
+    width: 100%;
+    max-width: 1024px;
+    margin: 0 auto;
+  }
+
+  .footer-top {
+    // flex: 1;
+    width: 100%;
+    display: flex;
+    padding-top: 3.6rem;
+    // padding-bottom: 2.4rem;
+    align-items: center;
+    justify-content: space-between;
+    
+  
+  }
+
+  .contact-wrapper {
+    // flex: 1;
+    display: flex;
     position: relative;
     
-
+    
     &:nth-child(3) {
-      flex: 2;
+      
+      width: 85px;
+      height: 85px;
+      // transform: translateY(-50%);
+      background: #333;
+      border-radius: 100%;
+      box-shadow: 0px 3px 8px rgba(25, 170, 210, 0.6);
+
+      
+      position: fixed;
+      top: 0;
+      transform: translateY(-50%) translateX(-50%);
+      left: 50%;
       display: flex;
       justify-content: center;
-      background: rgba(51, 51, 51, 1);
-      height: 100px;
-      // transform:
-      top: 0;
-      left: 0;
-      border-radius: 100%;
-      align-items: center;
-      transform: translateY(-10px);
-      
+      transition: background 0.5s ease-out;
+      animation: hover 0.8s ease-out infinite alternate;
+      cursor: pointer;
+
       svg {
-        height: 70px;
-        animation: scaleIcon 0.7s ease-in infinite alternate;
+        path {
+          transition: fill 0.5s ease-out;
+        }
       }
+
+      &:hover {
+        background: #fff;
+
+        svg {
+          path {
+            fill: #333;
+          }
+        }
+      }
+
+      @keyframes hover {
+        100% {
+          transform: translateY(calc(-50% - 5px)) translateX(-50%);
+        }
+      }
+
       
+    
+
+      svg {
+        width: 64px;
+      }
+    
+    }
+
+    
+  }
+
+  .footer-bottom {
+    display: flex;
+    flex-direction: column;
+    gap: 1.6rem;
+    p {
+      font-size: 1.4rem;
+    }
+
+    span {
+      font-size: 1.6rem;
+      color: #19aad2;
+      font-weight: 700;
+    }
+
+    .technologies {
+      display: flex;
+      justify-content: space-between;
     }
   }
 }
