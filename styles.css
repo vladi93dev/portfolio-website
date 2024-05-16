@@ -840,7 +840,7 @@ textarea {
   display: flex;
   align-items: center;
   background-position: center left;
-  background: #333;
+  background-image: linear-gradient(to bottom, #36454F, #333);
   background-size: cover;
   background-repeat: no-repeat;
   letter-spacing: 5px;
@@ -857,17 +857,6 @@ textarea {
   top: 0;
   display: block;
   z-index: 0;
-}
-.hero::after {
-  content: "";
-  position: absolute;
-  top: 0;
-  left: 0;
-  background: #36454F;
-  width: 100%;
-  height: 100%;
-  clip-path: polygon(0% 0%, 100% 0%, 100% 100%);
-  z-index: -1;
 }
 .hero .hero-container {
   display: flex;
@@ -1175,6 +1164,7 @@ textarea {
 }
 .skills {
   display: flex;
+  background-image: linear-gradient(to bottom, #333 80%, #36454F);
   flex-direction: column;
   align-items: center;
   width: 100%;
@@ -1600,7 +1590,7 @@ textarea {
 }
 
 .projects {
-  background-color: #36454F;
+  background-image: linear-gradient(#36454F, #333);
   color: #fff;
   flex-direction: column;
   align-items: center;

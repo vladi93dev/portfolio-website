@@ -1112,7 +1112,7 @@ textarea {
   // flex-direction: column;
   background-position: center left;
   
-  background: #333;
+  background-image: linear-gradient(to bottom, #36454F, #333);
   background-size:cover;
   background-repeat: no-repeat;
 
@@ -1132,17 +1132,17 @@ textarea {
     z-index: 0;
   }
 
-  &::after {
-    content: "";
-    position: absolute;
-    top: 0;
-    left: 0; 
-    background: #36454F;
-    width: 100%;
-    height: 100%;
-    clip-path: polygon(0% 0%, 100% 0%, 100% 100%);
-    z-index: -1;    
-  }
+  // &::after {
+  //   content: "";
+  //   position: absolute;
+  //   top: 0;
+  //   left: 0; 
+  //   background: #36454F;
+  //   width: 100%;
+  //   height: 100%;
+  //   clip-path: polygon(0% 0%, 100% 0%, 100% 100%);
+  //   z-index: -1;    
+  // }
 
   .hero-container {
     display: flex;
@@ -1574,7 +1574,7 @@ textarea {
 }
 .skills {
   display: flex;
- 
+  background-image: linear-gradient(to bottom, #333 80%, #36454F);
   flex-direction: column;
   align-items: center;
   // height: 100%;
@@ -2200,7 +2200,7 @@ textarea {
 
 .projects {
   // background-color:darken(#4C8C9D, 20%);
-  background-color: #36454F;
+  background-image: linear-gradient(#36454F, #333);
   ;
   // background-image: linear-gradient(45deg, $color-main, darken($color-main, 20%));
   color: #fff;
