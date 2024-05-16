@@ -1,5 +1,6 @@
 console.log('script.js is running');
 
+document.addEventListener('DOMContentLoaded', () => {
 // SIDENAV
 const togglerEl = document.getElementById("toggler");
 
@@ -454,6 +455,5 @@ const validateInputs = () => {
   }
 }
 
-
-
+})
 
