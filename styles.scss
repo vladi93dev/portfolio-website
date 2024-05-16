@@ -36,6 +36,7 @@ body {
 
 section {
   min-height: 100vh;
+  text-align: center;
 }
 
 .section-container {
@@ -2919,7 +2920,7 @@ footer {
       display: flex;
       justify-content: center;
       transition: background 0.5s ease-out;
-      animation: hover 0.8s ease-out infinite alternate;
+      // animation: hover 0.8s ease-out infinite alternate;
       cursor: pointer;
 
       svg {
