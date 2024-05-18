@@ -115,7 +115,7 @@ contactHeaderBtn.addEventListener('click', () => {
 
 window.addEventListener('scroll', () => {
   let scrolledTo = window.scrollY + window.innerHeight;
-  let threshold = 130;
+  let threshold = 80;
   let isReachedBottom = document.body.scrollHeight - threshold <= scrolledTo;
 
 
