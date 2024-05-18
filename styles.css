@@ -26,7 +26,7 @@ body {
 
 section {
   text-align: center;
-  padding: 7.2rem 0.8rem;
+  padding: 12.8rem 0.8rem;
 }
 
 .section-container {
@@ -1846,6 +1846,7 @@ textarea {
   display: flex;
   flex-direction: column;
   align-items: center;
+  padding-bottom: 6.4rem;
 }
 .pricing h2 {
   color: #4C8C9D;
