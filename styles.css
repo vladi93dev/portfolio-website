@@ -364,17 +364,6 @@ header .contact-button.show {
     clip-path: circle(30%);
   }
 }
-.contact-menu::after {
-  content: "";
-  position: absolute;
-  background: rgba(255, 255, 255, 0.7);
-  width: 100%;
-  height: 100%;
-  top: 0;
-  left: 0;
-  clip-path: polygon(100% 0%, 100% 100%, 0% 80%);
-  transform: translateX(100%);
-}
 .contact-menu .contact-menu-header {
   position: absolute;
   height: 70px;
@@ -423,7 +412,7 @@ header .contact-button.show {
 }
 .contact-menu h2 {
   text-align: center;
-  transform: translateX(-100%);
+  transform: translateX(100%);
   margin-bottom: 0.8rem;
 }
 .contact-menu .contact-form-wrapper {

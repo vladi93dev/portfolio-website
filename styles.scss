@@ -474,19 +474,17 @@ header {
     }
   }
 
-  &::after {
-    content: "";
-    position: absolute;
-    background: rgba(255, 255, 255, 0.7);
-    width: 100%;
-    height: 100%;
-    top: 0;
-    left: 0;
-    clip-path: polygon(100% 0%, 100% 100%, 0% 80%);
-    transform: translateX(100%);
-    // clip-path: polygon(0% 0%, 100% 0%, 30% 100%, 0% 100%)
-    // transition: transform 0.5s ease-in 1s;
-  }
+  // &::after {
+  //   content: "";
+  //   position: absolute;
+  //   background: rgba(255, 255, 255, 0.7);
+  //   width: 100%;
+  //   height: 100%;
+  //   top: 0;
+  //   left: 0;
+  //   clip-path: polygon(100% 0%, 100% 100%, 0% 80%);
+  //   transform: translateX(100%);
+  // }
 
   & > * {
     // z-index: 50;
@@ -559,7 +557,7 @@ header {
 
   h2 {
     text-align: center;
-    transform: translateX(-100%);
+    transform: translateX(100%);
     
     margin-bottom: 0.8rem;
   }
