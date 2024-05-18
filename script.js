@@ -455,5 +455,27 @@ const validateInputs = () => {
   }
 }
 
+
+
+// FOOTER 
+
+const footerElRect = footerEl.getBoundingClientRect();
+const footerHeight = footerElRect.height;
+const mainEl = document.getElementById('main');
+
+mainEl.style.paddingBottom = footerHeight + "px";
+
+window.addEventListener('resize', () => {
+  mainEl.style.paddingBottom = footerHeight + "px";
+})
+
+
+
+
+
+
+
+
+
 })
 
