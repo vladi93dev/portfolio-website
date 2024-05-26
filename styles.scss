@@ -92,7 +92,6 @@ video {
 
 main {
   height: 100%;
-  padding-top: 70px;
   background-image: linear-gradient(to bottom, #36454F, #333);
 
   
@@ -1150,7 +1149,7 @@ textarea {
   // flex-direction: column;
   background-position: center left;
   
-  background-image: linear-gradient(to bottom, #36454F, #333);
+  background-image: linear-gradient(to bottom, #A334D6 22%, #485ABA 52%, #282B3E);
   background-size:cover;
   background-repeat: no-repeat;
 
@@ -1322,11 +1321,11 @@ textarea {
     
     &.name {
      display: inline-block;
-     text-shadow: 
-      0 0 5px #fff,
-      0 0 10px #fff,
-      0 0 30px #19aad2,
-      0 0 80px #19aad2, 
+     color: #E9ECFE;
+     text-shadow: 0 0 5px rgba(255, 255, 255, 0.7),
+     0 0 10px rgba(255, 255, 255, 0.6), 
+     0 0 20px #A664B6;
+     
      
   
 
@@ -1531,7 +1530,7 @@ textarea {
       fill: transparent;
     }
     100% {
-      fill: #FFB7ED;
+      fill: #FFF;
     }
   }
 
@@ -1612,7 +1611,7 @@ textarea {
 }
 .skills {
   display: flex;
-  background-image: linear-gradient(to bottom, #333 80%, #36454F);
+  background-color: #282B3E;
   flex-direction: column;
   align-items: center;
   // height: 100%;
@@ -1646,11 +1645,11 @@ textarea {
 
 
   .skill {
-    box-shadow: 
-    0 0 5px #fff,
-    // 0 0 10px #fff,
-    0 0 0px rgba(25, 170, 210),
-    0 0 50px #19aad2;
+    // box-shadow: 
+    // 0 0 5px #fff,
+    // // 0 0 10px #fff,
+    // 0 0 0px rgba(25, 170, 210),
+    // 0 0 50px #19aad2;
     min-height: 100px;
     position: relative;
     border-radius: 3px;
@@ -1661,7 +1660,7 @@ textarea {
     visibility: hidden;
     background-size: 500px 500px;
     background-position: 0% 0%;
-    background: linear-gradient(#36454F, #36454F);
+    // background: linear-gradient(#36454F, #36454F);
 
     svg {
       width: 100px;
@@ -1679,7 +1678,7 @@ textarea {
     }
 
     &.html {
-      background: linear-gradient(to right, lighten(#36454F, 0%), lighten(#36454F, 8.33%));
+      background: linear-gradient(to right, lighten(#485ABA, 0%), lighten(#485ABA, 8.33%));
       background-size: 1000px 1000px;
       background-position: 0% 0%;
       transform: translateX(calc(-100% - 0.8rem)) translateY(-50%);
@@ -1692,7 +1691,7 @@ textarea {
     }
 
     &.css {
-      background: linear-gradient(to right, lighten(#36454F, 0%), lighten(#36454F, 16.66%));
+      background: linear-gradient(to right, lighten(#485ABA, 0%), lighten(#485ABA, 16.66%));
       background-size: 1000px 1000px;
       background-position: 0% 0%;
 
@@ -1704,7 +1703,7 @@ textarea {
     }
 
     &.javascript {
-      background: linear-gradient(to right, lighten(#36454F, 0%), lighten(#36454F, 25%));
+      background: linear-gradient(to right, lighten(#485ABA, 0%), lighten(#485ABA, 25%));
       background-size: 1000px 1000px;
       background-position: 0% 0%;
 
@@ -1716,7 +1715,7 @@ textarea {
     }
 
     &.reactjs {
-      background: linear-gradient(to right, lighten(#36454F, 0%), lighten(#36454F, 33.33%));
+      background: linear-gradient(to right, lighten(#485ABA, 0%), lighten(#485ABA, 33.33%));
       background-size: 1000px 1000px;
       background-position: 0% 0%;
 
@@ -1732,7 +1731,7 @@ textarea {
       transform: translateX(calc(-200% - 1.6rem)) translateY(-50%);
       transition-delay: 0s, 0s, 0s, 0.4s;
 
-      background: linear-gradient(to right,  lighten(#36454F, 0%), lighten(#36454F, 41.66%));
+      background: linear-gradient(to right,  lighten(#485ABA, 0%), lighten(#485ABA, 41.66%));
       background-size: 1000px 1000px;
       background-position: 0% 0%;
      
@@ -1746,7 +1745,7 @@ textarea {
       transform: translateX(calc(-300% - 2.4rem)) translateY(-50%);
       transition-delay: 0s, 0s, 0s, 0.6s;
 
-      background: linear-gradient(to right,  lighten(#36454F, 0%), lighten(#36454F, 50%));
+      background: linear-gradient(to right,  lighten(#485ABA, 0%), lighten(#485ABA, 50%));
       background-size: 1000px 1000px;
       background-position: 0% 0%;
      
@@ -1757,7 +1756,7 @@ textarea {
     }
 
     &.nodejs {
-      background: linear-gradient(to right, darken(#36454F, 0%), lighten(#36454F, 58.33%));
+      background: linear-gradient(to right, darken(#485ABA, 0%), lighten(#485ABA, 58.33%));
       background-size: 1000px 1000px;
       background-position: 0% 0%;
 
@@ -1771,7 +1770,7 @@ textarea {
   
 
     &.nomysql {
-      background: linear-gradient(to right, lighten(#36454F, 0%), lighten(#36454F, 66.66%));
+      background: linear-gradient(to right, lighten(#485ABA, 0%), lighten(#485ABA, 66.66%));
       background-size: 1000px 1000px;
       background-position: 0% 0%;
 
@@ -1784,7 +1783,7 @@ textarea {
     }
 
     &.github {
-      background: linear-gradient(to right, lighten(#36454F, 0%), lighten(#36454F, 75%));
+      background: linear-gradient(to right, lighten(#485ABA, 0%), lighten(#485ABA, 75%));
       background-size: 1000px 1000px;
       background-position: 0% 0%;
       animation-delay: 2.4s;
@@ -1805,7 +1804,7 @@ textarea {
     }
 
     &.figma {
-      background: linear-gradient(to right, lighten(#36454F, 0%), lighten(#36454F, 83.33%));
+      background: linear-gradient(to right, lighten(#485ABA, 0%), lighten(#485ABA, 83.33%));
       background-size: 1000px 1000px;
       background-position: 0% 0%;
 
@@ -1817,7 +1816,7 @@ textarea {
     }
 
     &.responsive {
-      background: linear-gradient(to right, lighten(#36454F, 0%), lighten(#36454F, 91.66%));
+      background: linear-gradient(to right, lighten(#485ABA, 0%), lighten(#485ABA, 91.66%));
       background-size: 1000px 1000px;
       background-position: 0% 0%;
       transform: translateX(calc(-200% - 1.6rem)) translateY(-50%);
@@ -1830,7 +1829,7 @@ textarea {
     }
 
     &.chatgpt {
-      background: linear-gradient(to right, lighten(#36454F, 0%), lighten(#36454F, 100%));
+      background: linear-gradient(to right, lighten(#485ABA, 0%), lighten(#485ABA, 100%));
       background-size: 1000px 1000px;
       background-position: 0% 0%;
 
@@ -2238,9 +2237,9 @@ textarea {
 
 .projects {
   // background-color:darken(#4C8C9D, 20%);
-  background-image: linear-gradient(#36454F, #333);
-  ;
-  // background-image: linear-gradient(45deg, $color-main, darken($color-main, 20%));
+  // background-image: linear-gradient(#36454F, #333);
+  // ;
+  background-image: linear-gradient(10deg, #282B3E 32%, #822BAB 52%, #485ABA, #282B3E 91%);
   color: #fff;
   flex-direction: column;
   align-items: center;
@@ -2395,16 +2394,20 @@ textarea {
       opacity: 0.3;
       height: 21.8rem;
       // width: 13.4rem;
+      -webkit-filter: drop-shadow( 3px 3px 2px rgba(0, 0, 0, .7));
+      filter: drop-shadow( 0px 0px 10px rgb(255, 255, 255)) drop-shadow( 0px 0px 40px rgb(255, 255, 255)) drop-shadow(0px 0px 20px #A0087D)
+      drop-shadow(0px 0px 40px #A0087D);
 
 
       path {
         transition: stroke-dashoffset 1s ease-out, fill 0.5s ease-out 1s;
         fill: transparent;
         stroke-width: 3px;
-        stroke: lighten(#19aad2, 0%);
+        stroke: hsl(281, 100%, 51%);
+        
 
         // stroke: 
-        filter: drop-shadow(0 0 3px lighten(#19aad2, 30%)) drop-shadow(0 0 20px #19aad2);
+       
         // opacity: 0.3;
         // animation: numberBlink 3s linear infinite alternate;
 
@@ -2627,6 +2630,7 @@ textarea {
     width: 100%;
     overflow: hidden;
     position: relative;
+    background-image: linear-gradient(to bottom, #282B3E, #21223D);
     // padding: 4rem 0.8rem;
     display: flex;
     flex-direction: column;
@@ -2667,7 +2671,7 @@ textarea {
       position: absolute;
       transform: translateY(50%);
       // background: rgba(51, 51, 51, 0.3);
-      height: 50px;
+      height: 50px; 
       width: 50px;
       border-radius: 100%;
       top: 50%;
@@ -2677,6 +2681,7 @@ textarea {
       justify-content: center;
       align-items: center;
       // color: #fff;
+      border-color: #784585;
 
       &:nth-of-type(1) {
         left: -0.8rem;
@@ -2726,10 +2731,10 @@ textarea {
       flex: 0 0 100%;
       background: none;
       border-radius: 10px;
-      background: darken(rgba(76, 141, 158, 0.5), 20%);
-      box-shadow: 0 0 30px rgba(25, 170, 210, 0.8);
-      backdrop-filter: blur(20px);
-      transform: translateY(10px);
+      // background: darken(rgba(76, 141, 158, 0.5), 20%);
+      // box-shadow: 0 0 30px rgba(25, 170, 210, 0.8);
+      // backdrop-filter: blur(20px);
+      // transform: translateY(10px);
       animation: cardHover 1s linear alternate infinite;
       
 
@@ -2743,12 +2748,19 @@ textarea {
       }
       
       .top {
+        position: relative;
         transition: background 0.5s ease-in, color 0.3s ease-in;
-        box-shadow: 0px 3px 10px 5px darken(rgba(76, 140, 157, 0.7), 20%);
+        // box-shadow: 0px 3px 10px 5px darken(rgba(76, 140, 157, 0.7), 20%);
         padding: 1.6rem;
         border-radius: 10px;
-        background: #4C8C9D;
+        // background: #4C8C9D;
+        background: linear-gradient(-62deg, rgba(163, 177, 214, 0.4), rgba(163, 177, 214, 0.2) 40%, rgba(163, 177, 214, 0.1) 62%), ;
         // color: red;
+        // border: 1px solid #
+        overflow: hidden;
+        // border: 
+        
+       
 
         .header {
           display: flex;
@@ -2773,7 +2785,7 @@ textarea {
           font-size: 1.6rem;
           
           i {
-            color: #9E4C66;
+            color: #784585;
           }
 
           &.disabled {
@@ -2788,7 +2800,7 @@ textarea {
           position: relative;
           width: 100%;
           font-size: 2.4rem;
-          border-color:#4C8C9D;
+          border-color: #784585;
           color: #fff;
 
           &::before {
@@ -2796,7 +2808,7 @@ textarea {
             position: absolute;
             width: 0%;
             height: 100%;
-            background: #4C8C9D;
+            background: #784585;
             top: 0;
             left: 0;
             transition: width 0.3s ease-in;
@@ -2896,22 +2908,22 @@ textarea {
 footer {
   // height: 50px;
   border-top: 1px solid rgba(255, 255, 255, 0.5);
-  position: fixed;
   width: 100%;
   // height: 200px;
   bottom: 0;
   background: rgba(51, 51, 51, 1);
+  // display: flex;
   display: flex;
   flex-direction: column;
   // align-items: center;
   padding: 1.6rem;
   transform: translateY(200%);
-  transition: transform 0.3s ease-in;
+  // transition: transform 0.3s ease-in;
 
 
-  &.open {
-    transform: translateY(0%);
-  }
+  // &.open {
+    // transform: translateY(0%);
+  // }
 
   .footer-container {
     display: flex;

@@ -113,19 +113,19 @@ contactHeaderBtn.addEventListener('click', () => {
   
 })
 
-window.addEventListener('scroll', () => {
-  let scrolledTo = window.scrollY + window.innerHeight;
-  let threshold = 80;
-  let isReachedBottom = document.body.scrollHeight - threshold <= scrolledTo;
+// window.addEventListener('scroll', () => {
+//   let scrolledTo = window.scrollY + window.innerHeight;
+//   let threshold = 80;
+//   let isReachedBottom = document.body.scrollHeight - threshold <= scrolledTo;
 
 
 
-  if(isReachedBottom) {
-   footerEl.classList.add('open');
-  } else {
-    footerEl.classList.remove('open');
-  } 
-})
+//   if(isReachedBottom) {
+//    footerEl.classList.add('open');
+//   } else {
+//     footerEl.classList.remove('open');
+//   } 
+// })
 
 
 // SKILLS SECTION
@@ -463,11 +463,11 @@ const footerElRect = footerEl.getBoundingClientRect();
 const footerHeight = footerElRect.height;
 const mainEl = document.getElementById('main');
 
-mainEl.style.paddingBottom = footerHeight + "px";
+// mainEl.style.paddingBottom = footerHeight + "px";
 
-window.addEventListener('resize', () => {
-  mainEl.style.paddingBottom = footerHeight + "px";
-})
+// window.addEventListener('resize', () => {
+//   mainEl.style.paddingBottom = footerHeight + "px";
+// })
 
 
 

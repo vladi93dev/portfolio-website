@@ -78,7 +78,6 @@ video {
 
 main {
   height: 100%;
-  padding-top: 70px;
   background-image: linear-gradient(to bottom, #36454F, #333);
 }
 
@@ -823,7 +822,7 @@ textarea {
   display: flex;
   align-items: center;
   background-position: center left;
-  background-image: linear-gradient(to bottom, #36454F, #333);
+  background-image: linear-gradient(to bottom, #A334D6 22%, #485ABA 52%, #282B3E);
   background-size: cover;
   background-repeat: no-repeat;
   letter-spacing: 5px;
@@ -935,7 +934,8 @@ textarea {
 }
 .hero .text.name {
   display: inline-block;
-  text-shadow: 0 0 5px #fff, 0 0 10px #fff, 0 0 30px #19aad2, 0 0 80px #19aad2;
+  color: #E9ECFE;
+  text-shadow: 0 0 5px rgba(255, 255, 255, 0.7), 0 0 10px rgba(255, 255, 255, 0.6), 0 0 20px #A664B6;
 }
 .hero .letter {
   opacity: 0;
@@ -1078,7 +1078,7 @@ textarea {
     fill: transparent;
   }
   100% {
-    fill: #FFB7ED;
+    fill: #FFF;
   }
 }
 .hero .button-wrapper {
@@ -1146,7 +1146,7 @@ textarea {
 }
 .skills {
   display: flex;
-  background-image: linear-gradient(to bottom, #333 80%, #36454F);
+  background-color: #282B3E;
   flex-direction: column;
   align-items: center;
   width: 100%;
@@ -1170,7 +1170,6 @@ textarea {
   height: 100%;
 }
 .skills .skill {
-  box-shadow: 0 0 5px #fff, 0 0 0px rgb(25, 170, 210), 0 0 50px #19aad2;
   min-height: 100px;
   position: relative;
   border-radius: 3px;
@@ -1181,7 +1180,6 @@ textarea {
   visibility: hidden;
   background-size: 500px 500px;
   background-position: 0% 0%;
-  background: linear-gradient(#36454F, #36454F);
 }
 .skills .skill svg {
   width: 100px;
@@ -1195,7 +1193,7 @@ textarea {
   }
 }
 .skills .skill.html {
-  background: linear-gradient(to right, #36454f, #475b68);
+  background: linear-gradient(to right, #485aba, #6776c6);
   background-size: 1000px 1000px;
   background-position: 0% 0%;
   transform: translateX(calc(-100% - 0.8rem)) translateY(-50%);
@@ -1205,7 +1203,7 @@ textarea {
   background-position: 100% 100%;
 }
 .skills .skill.css {
-  background: linear-gradient(to right, #36454f, #587181);
+  background: linear-gradient(to right, #485aba, #8692d1);
   background-size: 1000px 1000px;
   background-position: 0% 0%;
   transform: translateX(calc(-200% - 1.6rem)) translateY(-50%);
@@ -1215,7 +1213,7 @@ textarea {
   background-position: 100% 100%;
 }
 .skills .skill.javascript {
-  background: linear-gradient(to right, #36454f, #6b879a);
+  background: linear-gradient(to right, #485aba, #a5addd);
   background-size: 1000px 1000px;
   background-position: 0% 0%;
   transform: translateX(calc(-300% - 2.4rem)) translateY(-50%);
@@ -1225,7 +1223,7 @@ textarea {
   background-position: 100% 100%;
 }
 .skills .skill.reactjs {
-  background: linear-gradient(to right, #36454f, #849bab);
+  background: linear-gradient(to right, #485aba, #c3c9e9);
   background-size: 1000px 1000px;
   background-position: 0% 0%;
   transform: translateX(calc(-100% - 0.8rem)) translateY(-50%);
@@ -1237,7 +1235,7 @@ textarea {
 .skills .skill.tailwind {
   transform: translateX(calc(-200% - 1.6rem)) translateY(-50%);
   transition-delay: 0s, 0s, 0s, 0.4s;
-  background: linear-gradient(to right, #36454f, #9db0bc);
+  background: linear-gradient(to right, #485aba, #e2e5f4);
   background-size: 1000px 1000px;
   background-position: 0% 0%;
 }
@@ -1247,7 +1245,7 @@ textarea {
 .skills .skill.nextjs {
   transform: translateX(calc(-300% - 2.4rem)) translateY(-50%);
   transition-delay: 0s, 0s, 0s, 0.6s;
-  background: linear-gradient(to right, #36454f, #b7c4cd);
+  background: linear-gradient(to right, #485aba, white);
   background-size: 1000px 1000px;
   background-position: 0% 0%;
 }
@@ -1255,7 +1253,7 @@ textarea {
   background-position: 100% 100%;
 }
 .skills .skill.nodejs {
-  background: linear-gradient(to right, #36454f, #d0d9df);
+  background: linear-gradient(to right, #485aba, white);
   background-size: 1000px 1000px;
   background-position: 0% 0%;
   transform: translateX(calc(-100% - 0.8rem)) translateY(-50%);
@@ -1265,7 +1263,7 @@ textarea {
   background-position: 100% 100%;
 }
 .skills .skill.nomysql {
-  background: linear-gradient(to right, #36454f, #e9edf0);
+  background: linear-gradient(to right, #485aba, white);
   background-size: 1000px 1000px;
   background-position: 0% 0%;
   transform: translateX(calc(-200% - 1.6rem)) translateY(-50%);
@@ -1275,7 +1273,7 @@ textarea {
   background-position: 100% 100%;
 }
 .skills .skill.github {
-  background: linear-gradient(to right, #36454f, white);
+  background: linear-gradient(to right, #485aba, white);
   background-size: 1000px 1000px;
   background-position: 0% 0%;
   animation-delay: 2.4s;
@@ -1290,7 +1288,7 @@ textarea {
   background-position: 100% 100%;
 }
 .skills .skill.figma {
-  background: linear-gradient(to right, #36454f, white);
+  background: linear-gradient(to right, #485aba, white);
   background-size: 1000px 1000px;
   background-position: 0% 0%;
   transform: translateX(calc(-100% - 0.8rem)) translateY(-50%);
@@ -1300,7 +1298,7 @@ textarea {
   background-position: 100% 100%;
 }
 .skills .skill.responsive {
-  background: linear-gradient(to right, #36454f, white);
+  background: linear-gradient(to right, #485aba, white);
   background-size: 1000px 1000px;
   background-position: 0% 0%;
   transform: translateX(calc(-200% - 1.6rem)) translateY(-50%);
@@ -1310,7 +1308,7 @@ textarea {
   background-position: 100% 100%;
 }
 .skills .skill.chatgpt {
-  background: linear-gradient(to right, #36454f, white);
+  background: linear-gradient(to right, #485aba, white);
   background-size: 1000px 1000px;
   background-position: 0% 0%;
   transform: translateX(calc(-300% - 2.4rem)) translateY(-50%);
@@ -1571,7 +1569,7 @@ textarea {
 }
 
 .projects {
-  background-image: linear-gradient(#36454F, #333);
+  background-image: linear-gradient(10deg, #282B3E 32%, #822BAB 52%, #485ABA, #282B3E 91%);
   color: #fff;
   flex-direction: column;
   align-items: center;
@@ -1684,13 +1682,14 @@ textarea {
   transform: translateY(-13rem) translateX(0px);
   opacity: 0.3;
   height: 21.8rem;
+  -webkit-filter: drop-shadow(3px 3px 2px rgba(0, 0, 0, 0.7));
+  filter: drop-shadow(0px 0px 10px rgb(255, 255, 255)) drop-shadow(0px 0px 40px rgb(255, 255, 255)) drop-shadow(0px 0px 20px #A0087D) drop-shadow(0px 0px 40px #A0087D);
 }
 .projects .project .project-number path {
   transition: stroke-dashoffset 1s ease-out, fill 0.5s ease-out 1s;
   fill: transparent;
   stroke-width: 3px;
-  stroke: #19aad2;
-  filter: drop-shadow(0 0 3px #92ddf2) drop-shadow(0 0 20px #19aad2);
+  stroke: hsl(281, 100%, 51%);
 }
 @keyframes numberBlink {
   0% {
@@ -1825,6 +1824,7 @@ textarea {
   width: 100%;
   overflow: hidden;
   position: relative;
+  background-image: linear-gradient(to bottom, #282B3E, #21223D);
   display: flex;
   flex-direction: column;
   align-items: center;
@@ -1850,6 +1850,7 @@ textarea {
   display: flex;
   justify-content: center;
   align-items: center;
+  border-color: #784585;
 }
 .pricing .pricing-slide-button:nth-of-type(1) {
   left: -0.8rem;
@@ -1890,10 +1891,6 @@ textarea {
   flex: 0 0 100%;
   background: none;
   border-radius: 10px;
-  background: rgba(43, 80, 89, 0.5);
-  box-shadow: 0 0 30px rgba(25, 170, 210, 0.8);
-  backdrop-filter: blur(20px);
-  transform: translateY(10px);
   animation: cardHover 1s linear alternate infinite;
 }
 @keyframes cardHover {
@@ -1905,11 +1902,12 @@ textarea {
   }
 }
 .pricing .pricing-item .top {
+  position: relative;
   transition: background 0.5s ease-in, color 0.3s ease-in;
-  box-shadow: 0px 3px 10px 5px rgba(43, 79, 88, 0.7);
   padding: 1.6rem;
   border-radius: 10px;
-  background: #4C8C9D;
+  background: linear-gradient(-62deg, rgba(163, 177, 214, 0.4), rgba(163, 177, 214, 0.2) 40%, rgba(163, 177, 214, 0.1) 62%);
+  overflow: hidden;
 }
 .pricing .pricing-item .top .header {
   display: flex;
@@ -1933,7 +1931,7 @@ textarea {
   font-size: 1.6rem;
 }
 .pricing .pricing-item .bottom li i {
-  color: #9E4C66;
+  color: #784585;
 }
 .pricing .pricing-item .bottom li.disabled {
   opacity: 0.6;
@@ -1945,7 +1943,7 @@ textarea {
   position: relative;
   width: 100%;
   font-size: 2.4rem;
-  border-color: #4C8C9D;
+  border-color: #784585;
   color: #fff;
 }
 .pricing .pricing-item .bottom button::before {
@@ -1953,7 +1951,7 @@ textarea {
   position: absolute;
   width: 0%;
   height: 100%;
-  background: #4C8C9D;
+  background: #784585;
   top: 0;
   left: 0;
   transition: width 0.3s ease-in;
@@ -1999,7 +1997,6 @@ textarea {
 @keyframes slideInText {}
 footer {
   border-top: 1px solid rgba(255, 255, 255, 0.5);
-  position: fixed;
   width: 100%;
   bottom: 0;
   background: rgb(51, 51, 51);
@@ -2007,10 +2004,6 @@ footer {
   flex-direction: column;
   padding: 1.6rem;
   transform: translateY(200%);
-  transition: transform 0.3s ease-in;
-}
-footer.open {
-  transform: translateY(0%);
 }
 footer .footer-container {
   display: flex;
