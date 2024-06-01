@@ -2384,10 +2384,10 @@ textarea {
         transition: stroke-dashoffset 1s ease-out, fill 0.5s ease-out 1s;
         fill: transparent;
         stroke-width: 3px;
-        stroke: lighten(#19aad2, 0%);
+        stroke:#72B5CA;
 
         // stroke: 
-        filter: drop-shadow(0 0 3px lighten(#19aad2, 30%)) drop-shadow(0 0 20px #19aad2);
+        // filter: drop-shadow(0 0 3px lighten(#19aad2, 30%)) drop-shadow(0 0 20px #19aad2);
         // opacity: 0.3;
         // animation: numberBlink 3s linear infinite alternate;
 

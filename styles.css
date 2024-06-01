@@ -1685,8 +1685,7 @@ textarea {
   transition: stroke-dashoffset 1s ease-out, fill 0.5s ease-out 1s;
   fill: transparent;
   stroke-width: 3px;
-  stroke: #19aad2;
-  filter: drop-shadow(0 0 3px #92ddf2) drop-shadow(0 0 20px #19aad2);
+  stroke: #72B5CA;
 }
 @keyframes numberBlink {
   0% {
@@ -2144,13 +2143,13 @@ footer .footer-bottom .technologies {
     justify-content: space-between;
   }
   .projects .project {
-    flex-basis: calc(50% - 3.4rem);
+    flex-basis: calc(50% - 2.4rem);
   }
   .projects .project:nth-child(2) .project-number {
-    left: 0;
+    right: 0%;
   }
   .projects .project:nth-child(2) .video-inner-wrapper {
-    justify-content: flex-end;
+    justify-content: center;
   }
   .projects .project:nth-child(3) {
     margin: 0 auto;
