@@ -823,7 +823,7 @@ textarea {
   display: flex;
   align-items: center;
   background-position: center left;
-  background-image: linear-gradient(to bottom, #36454F, #333);
+  background-image: linear-gradient(to bottom, #36454F, #333333);
   background-size: cover;
   background-repeat: no-repeat;
   letter-spacing: 5px;
@@ -1003,70 +1003,70 @@ textarea {
   height: 11rem;
 }
 .hero .role path {
-  stroke: #FFB7ED;
+  stroke: #72B5CA;
 }
 .hero .role path.show {
-  animation: drawText 0.2s ease-in-out forwards, fillText 0.2s forwards;
+  animation: drawText 0.3s ease-in-out forwards, fillText 0.3s forwards;
 }
 .hero .role path:nth-child(3) {
   animation-delay: 0s, 0.3s;
-  stroke-dasharray: 671.2753295898;
-  stroke-dashoffset: 671.2753295898;
+  stroke-dasharray: 231.0936431885;
+  stroke-dashoffset: 231.0936431885;
 }
 .hero .role path:nth-child(2) {
   animation-delay: 0.3s, 0.5s;
-  stroke-dasharray: 222.4545440674;
-  stroke-dashoffset: 222.4545440674;
+  stroke-dasharray: 101.0943908691;
+  stroke-dashoffset: 101.0943908691;
 }
 .hero .role path:nth-child(1) {
   animation-delay: 0.6s, 0.8s;
-  stroke-dasharray: 336.4844970703;
-  stroke-dashoffset: 336.4844970703;
+  stroke-dasharray: 147.4348907471;
+  stroke-dashoffset: 147.4348907471;
 }
 .hero .role path:nth-child(12) {
   animation-delay: 0.9s, 1.1s;
-  stroke-dasharray: 521.2612304688;
-  stroke-dashoffset: 521.2612304688;
+  stroke-dasharray: 220.072555542;
+  stroke-dashoffset: 220.072555542;
 }
 .hero .role path:nth-child(11) {
   animation-delay: 1.2s, 1.5s;
-  stroke-dasharray: 222.4546661377;
-  stroke-dashoffset: 222.4546661377;
+  stroke-dasharray: 101.0945358276;
+  stroke-dashoffset: 101.0945358276;
 }
 .hero .role path:nth-child(10) {
   animation-delay: 1.5s, 1.7s;
-  stroke-dasharray: 155.7728881836;
-  stroke-dashoffset: 155.7728881836;
+  stroke-dasharray: 73.3337631226;
+  stroke-dashoffset: 73.3337631226;
 }
 .hero .role path:nth-child(9) {
   animation-delay: 1.8s, 2s;
-  stroke-dasharray: 244.5567169189;
-  stroke-dashoffset: 244.5567169189;
+  stroke-dasharray: 101.0944519043;
+  stroke-dashoffset: 101.0944519043;
 }
 .hero .role path:nth-child(8) {
   animation-delay: 2.1s, 2.3s;
-  stroke-dasharray: 168.5893249512;
-  stroke-dashoffset: 168.5893249512;
+  stroke-dasharray: 90.1091308594;
+  stroke-dashoffset: 90.1091308594;
 }
 .hero .role path:nth-child(7) {
   animation-delay: 2.4s, 2.6s;
-  stroke-dasharray: 214.7923278809;
-  stroke-dashoffset: 214.7923278809;
+  stroke-dasharray: 81.4455413818;
+  stroke-dashoffset: 81.4455413818;
 }
 .hero .role path:nth-child(6) {
   animation-delay: 2.7s, 2.9s;
-  stroke-dasharray: 214.7923278809;
-  stroke-dashoffset: 214.7923278809;
+  stroke-dasharray: 151.9341583252;
+  stroke-dashoffset: 151.9341583252;
 }
 .hero .role path:nth-child(5) {
   animation-delay: 3s, 3.2s;
-  stroke-dasharray: 222.4547119141;
-  stroke-dashoffset: 222.4547119141;
+  stroke-dasharray: 101.0941238403;
+  stroke-dashoffset: 101.0941238403;
 }
 .hero .role path:nth-child(4) {
   animation-delay: 3.3s, 3.5s;
-  stroke-dasharray: 176.6273803711;
-  stroke-dashoffset: 176.6273803711;
+  stroke-dasharray: 73.9482421875;
+  stroke-dashoffset: 73.9482421875;
 }
 @keyframes drawText {
   100% {
@@ -1074,11 +1074,8 @@ textarea {
   }
 }
 @keyframes fillText {
-  0% {
-    fill: transparent;
-  }
   100% {
-    fill: #FFB7ED;
+    fill: #72B5CA;
   }
 }
 .hero .button-wrapper {
@@ -1146,7 +1143,7 @@ textarea {
 }
 .skills {
   display: flex;
-  background-image: linear-gradient(to bottom, #333 80%, #36454F);
+  background-image: linear-gradient(to bottom, #333333, #36454F);
   flex-direction: column;
   align-items: center;
   width: 100%;
@@ -1163,7 +1160,6 @@ textarea {
 }
 .skills .skill-wrapper {
   position: relative;
-  padding: 0.8rem;
   display: grid;
   grid-template-columns: repeat(3, 1fr);
   gap: 0.8rem;
@@ -1720,8 +1716,8 @@ textarea {
 }
 .projects .project:hover .project-description {
   transform: scale(1);
-  backdrop-filter: blur(5px);
-  -webkit-backdrop-filter: blur(5px);
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
   opacity: 1;
   transition: transform 0.5s ease-out;
 }
@@ -1807,7 +1803,6 @@ textarea {
   opacity: 0;
   position: absolute;
   content: "";
-  background: rgba(76, 140, 157, 0.2);
   border-radius: 5px;
   box-shadow: 0 7px 15px 5px rgba(41, 38, 38, 0.4);
   border: 1px solid rgba(255, 255, 255, 0.3);
@@ -1825,6 +1820,7 @@ textarea {
   width: 100%;
   overflow: hidden;
   position: relative;
+  background: linear-gradient(to bottom, #333333, #36454F);
   display: flex;
   flex-direction: column;
   align-items: center;
@@ -1999,14 +1995,12 @@ textarea {
 @keyframes slideInText {}
 footer {
   border-top: 1px solid rgba(255, 255, 255, 0.5);
-  position: fixed;
   width: 100%;
   bottom: 0;
-  background: rgb(51, 51, 51);
+  background-image: linear-gradient(to bottom, #36454F, #333333);
   display: flex;
   flex-direction: column;
   padding: 1.6rem;
-  transform: translateY(200%);
   transition: transform 0.3s ease-in;
 }
 footer.open {
@@ -2031,38 +2025,6 @@ footer .footer-top {
 footer .contact-wrapper {
   display: flex;
   position: relative;
-}
-footer .contact-wrapper:nth-child(3) {
-  width: 85px;
-  height: 85px;
-  background: #333;
-  border-radius: 100%;
-  box-shadow: 0px 3px 8px rgba(25, 170, 210, 0.6);
-  position: fixed;
-  top: 0;
-  transform: translateY(-50%) translateX(-50%);
-  left: 50%;
-  display: flex;
-  justify-content: center;
-  transition: background 0.5s ease-out;
-  cursor: pointer;
-}
-footer .contact-wrapper:nth-child(3) svg path {
-  transition: fill 0.5s ease-out;
-}
-footer .contact-wrapper:nth-child(3):hover {
-  background: #fff;
-}
-footer .contact-wrapper:nth-child(3):hover svg path {
-  fill: #333;
-}
-@keyframes hover {
-  100% {
-    transform: translateY(calc(-50% - 5px)) translateX(-50%);
-  }
-}
-footer .contact-wrapper:nth-child(3) svg {
-  width: 64px;
 }
 footer .footer-bottom {
   display: flex;

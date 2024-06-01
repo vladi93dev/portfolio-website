@@ -1150,7 +1150,7 @@ textarea {
   // flex-direction: column;
   background-position: center left;
   
-  background-image: linear-gradient(to bottom, #36454F, #333);
+  background-image: linear-gradient(to bottom, #36454F, #333333);
   background-size:cover;
   background-repeat: no-repeat;
 
@@ -1422,98 +1422,84 @@ textarea {
   .role {
     height: 11rem;
     path {
-      stroke: #FFB7ED;
-      // stroke-width: 1px;
-      // 671.2754516601562
+    
+      stroke: #72B5CA;
       &.show {
-        animation: drawText 0.2s ease-in-out forwards, fillText 0.2s  forwards;
+        animation: drawText 0.3s ease-in-out forwards, fillText 0.3s  forwards;
       }
     
       &:nth-child(3) {
         animation-delay: 0s, 0.3s;
-        stroke-dasharray: 671.2753295898438;
-        stroke-dashoffset: 671.2753295898438;
-        // 671.2753295898438
-
-        // &.show {
-        //   animation: drawText 0.3s linear forwards, fillText 0.3s linear forwards;
-        // }
-        
+        stroke-dasharray: 231.09364318847656;
+        stroke-dashoffset: 231.09364318847656;
+      
       }
 
       &:nth-child(2) {
+     
         animation-delay: 0.3s, 0.5s;
-        stroke-dasharray: 222.4545440673828;
-        stroke-dashoffset: 222.4545440673828;
-        // 222.4545440673828
+        stroke-dasharray: 101.09439086914062;
+        stroke-dashoffset: 101.09439086914062;
+
       }
       &:nth-child(1) {
         animation-delay: 0.6s, 0.8s;
-        stroke-dasharray: 336.4844970703125;
-        stroke-dashoffset: 336.4844970703125;
-        // 222.4545440673828
+        stroke-dasharray: 147.4348907470703;
+        stroke-dashoffset: 147.4348907470703;
       }
       &:nth-child(12) {
+      
         animation-delay: 0.9s, 1.1s;
-        stroke-dasharray: 521.26123046875;
-        stroke-dashoffset: 521.26123046875;
-        // 222.4545440673828
+        stroke-dasharray: 220.0725555419922;
+        stroke-dashoffset: 220.0725555419922;
       }
       &:nth-child(11) {
         animation-delay: 1.2s, 1.5s;
-        stroke-dasharray: 222.4546661376953;
-        stroke-dashoffset: 222.4546661376953;
-        // 222.4545440673828
+        stroke-dasharray: 101.09453582763672;
+        stroke-dashoffset: 101.09453582763672;
       }
       &:nth-child(10) {
+    
         animation-delay: 1.5s, 1.7s;
-        stroke-dasharray: 155.77288818359375;
-        stroke-dashoffset: 155.77288818359375;
-        // 222.4545440673828
+        stroke-dasharray: 73.3337631225586;
+        stroke-dashoffset: 73.3337631225586;
       }
       &:nth-child(9) {
+       
         animation-delay: 1.8s, 2s;
-        stroke-dasharray: 244.5567169189453;
-        stroke-dashoffset: 244.5567169189453;
-        // 244.5567169189453
+        stroke-dasharray: 101.09445190429688;
+        stroke-dashoffset: 101.09445190429688;
       }
       &:nth-child(8) {
+        
         animation-delay: 2.1s, 2.3s;
-        stroke-dasharray: 168.58932495117188;
-        stroke-dashoffset: 168.58932495117188;
-        // 222.4545440673828
+        stroke-dasharray: 90.109130859375;
+        stroke-dashoffset: 90.109130859375;
       }
       &:nth-child(7) {
+     
         animation-delay: 2.4s, 2.6s;
-        stroke-dasharray: 214.79232788085938;
-        stroke-dashoffset: 214.79232788085938;
-        // 222.4545440673828
+        stroke-dasharray: 81.44554138183594;
+        stroke-dashoffset: 81.44554138183594;
       }
       &:nth-child(6) {
+      
         animation-delay: 2.7s, 2.9s;
-        stroke-dasharray: 214.79232788085938;
-        stroke-dashoffset: 214.79232788085938;
-        // 222.4545440673828
+        stroke-dasharray: 151.9341583251953;
+        stroke-dashoffset: 151.9341583251953;
       }
       &:nth-child(5) {
+       
         animation-delay: 3s, 3.2s;
-        stroke-dasharray: 222.4547119140625;
-        stroke-dashoffset: 222.4547119140625;
-        // 222.4545440673828
+        stroke-dasharray: 101.09412384033203;
+        stroke-dashoffset: 101.09412384033203;
+
       }
       &:nth-child(4) {
         animation-delay: 3.3s, 3.5s;
-        stroke-dasharray: 176.62738037109375;
-        stroke-dashoffset: 176.62738037109375;
-        // 222.4545440673828
+        stroke-dasharray: 73.9482421875;
+        stroke-dashoffset: 73.9482421875;
       }
-
-      // &.show {
-      //   path {
-      //     animation: drawText 0.3s linear forwards, fillText 0.3s linear forwards;
-      //   }
-      // }
-    
     }
 
   
@@ -1527,11 +1513,8 @@ textarea {
   }
 
   @keyframes fillText {
-    0% {
-      fill: transparent;
-    }
     100% {
-      fill: #FFB7ED;
+      fill: #72B5CA;
     }
   }
 
@@ -1612,7 +1595,7 @@ textarea {
 }
 .skills {
   display: flex;
-  background-image: linear-gradient(to bottom, #333 80%, #36454F);
+  background-image: linear-gradient(to bottom, #333333, #36454F);
   flex-direction: column;
   align-items: center;
   // height: 100%;
@@ -1634,7 +1617,7 @@ textarea {
 
   .skill-wrapper {
     position: relative;
-    padding: 0.8rem;
+    // padding: 0.8rem;
     display: grid;
     grid-template-columns: repeat(3, 1fr);
     gap: 0.8rem;
@@ -2470,8 +2453,8 @@ textarea {
       .project-description {
         // transform: translateX(0%);
         transform: scale(1);
-        backdrop-filter: blur(5px);
-        -webkit-backdrop-filter: blur(5px);
+        backdrop-filter: blur(16px);
+        -webkit-backdrop-filter: blur(16px);
         opacity: 1;
         transition: transform 0.5s ease-out;
         &::before {
@@ -2601,7 +2584,7 @@ textarea {
       opacity: 0;
       position: absolute;
       content: "";
-      background:rgba(76, 140, 157, 0.2);
+      // background:rgba(76, 140, 157, 0.2);
       border-radius: 5px;
       box-shadow: 0 7px 15px 5px rgb(41 38 38 / 40%);
       border: 1px solid rgba(255, 255, 255, 0.3);
@@ -2627,6 +2610,7 @@ textarea {
     width: 100%;
     overflow: hidden;
     position: relative;
+    background: linear-gradient(to bottom, #333333, #36454F);
     // padding: 4rem 0.8rem;
     display: flex;
     flex-direction: column;
@@ -2896,16 +2880,16 @@ textarea {
 footer {
   // height: 50px;
   border-top: 1px solid rgba(255, 255, 255, 0.5);
-  position: fixed;
+  // position: fixed;
   width: 100%;
   // height: 200px;
   bottom: 0;
-  background: rgba(51, 51, 51, 1);
+  background-image: linear-gradient(to bottom, #36454F, #333333);
   display: flex;
   flex-direction: column;
   // align-items: center;
   padding: 1.6rem;
-  transform: translateY(200%);
+  // transform: translateY(200%);
   transition: transform 0.3s ease-in;
 
 
@@ -2941,57 +2925,7 @@ footer {
     display: flex;
     position: relative;
     
-    
-    &:nth-child(3) {
-      
-      width: 85px;
-      height: 85px;
-      // transform: translateY(-50%);
-      background: #333;
-      border-radius: 100%;
-      box-shadow: 0px 3px 8px rgba(25, 170, 210, 0.6);
-
-      
-      position: fixed;
-      top: 0;
-      transform: translateY(-50%) translateX(-50%);
-      left: 50%;
-      display: flex;
-      justify-content: center;
-      transition: background 0.5s ease-out;
-      // animation: hover 0.8s ease-out infinite alternate;
-      cursor: pointer;
-
-      svg {
-        path {
-          transition: fill 0.5s ease-out;
-        }
-      }
-
-      &:hover {
-        background: #fff;
-
-        svg {
-          path {
-            fill: #333;
-          }
-        }
-      }
-
-      @keyframes hover {
-        100% {
-          transform: translateY(calc(-50% - 5px)) translateX(-50%);
-        }
-      }
-
-      
-    
-
-      svg {
-        width: 64px;
-      }
-    
-    }
+  
 
     
   }
