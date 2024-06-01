@@ -678,7 +678,7 @@ header {
     span {
       position: absolute;
       inset: 3px;
-      background: rgb(51, 51, 51);
+      background: #151A1E;
       // background: #4C8C9D;
       border-radius: 5px;
       z-index: 1;
@@ -1150,7 +1150,7 @@ textarea {
   // flex-direction: column;
   background-position: center left;
   
-  background-image: linear-gradient(to bottom, #36454F, #333333);
+  background-image: linear-gradient(to bottom, #36454F, #151A1E);
   background-size:cover;
   background-repeat: no-repeat;
 
@@ -1595,7 +1595,7 @@ textarea {
 }
 .skills {
   display: flex;
-  background-image: linear-gradient(to bottom, #333333, #36454F);
+  background-image: linear-gradient(to bottom, #151A1E, #36454F);
   flex-direction: column;
   align-items: center;
   // height: 100%;
@@ -2221,7 +2221,7 @@ textarea {
 
 .projects {
   // background-color:darken(#4C8C9D, 20%);
-  background-image: linear-gradient(#36454F, #333);
+  background-image: linear-gradient(#36454F, #151A1E);
   ;
   // background-image: linear-gradient(45deg, $color-main, darken($color-main, 20%));
   color: #fff;
@@ -2610,7 +2610,7 @@ textarea {
     width: 100%;
     overflow: hidden;
     position: relative;
-    background: linear-gradient(to bottom, #333333, #36454F);
+    background: linear-gradient(to bottom, #151A1E, #36454F);
     // padding: 4rem 0.8rem;
     display: flex;
     flex-direction: column;
@@ -2884,7 +2884,7 @@ footer {
   width: 100%;
   // height: 200px;
   bottom: 0;
-  background-image: linear-gradient(to bottom, #36454F, #333333);
+  background-image: linear-gradient(to bottom, #36454F, #151A1E);
   display: flex;
   flex-direction: column;
   // align-items: center;
