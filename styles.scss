@@ -37,7 +37,7 @@ body {
 section {
   text-align: center;
   // padding: 7.2rem 0.8rem;
-  padding: 12.8rem 0.8rem;
+  padding: 6.4rem 0.8rem;
 }
 
 .section-container {
@@ -523,6 +523,13 @@ header {
   
   }
 
+  .contact-form-wrapper {
+    padding-top: 6.4rem;
+    display: flex;
+    flex-direction: column;
+    // gap: 2rem;
+  }
+
 
   .contact-header-button-wrapper {
     position: relative;
@@ -582,6 +589,7 @@ header {
      
   }
 
+
   @keyframes scaleBorder2 {
     0% {
       transform: translateY(-50%) translateX(-10px) scale(0.7);
@@ -596,26 +604,22 @@ header {
     text-align: center;
     transform: translateX(100%);
     
-    margin-bottom: 0.8rem;
+    // margin-bottom: 0.8rem;
   }
 
 
-  .contact-form-wrapper {
-    padding-top: 5.6rem;
-    display: flex;
-    flex-direction: column;
-    // gap: 2rem;
-  }
+ 
 
-  
   form {
     position: relative;
     filter: drop-shadow(0px 10px 10px rgba(76, 140, 157, 0.5));
     padding: 4rem 1.6rem;
     width: 100%;
     max-width: 700px;
+    // margin-top: 
     // transform: translateX(50%);
     margin: 0 auto;
+    margin-top: 3.2rem;
     overflow: hidden;
     background: rgba(51, 51, 51, 0.1);
     border-radius: 5px;
@@ -836,13 +840,13 @@ header {
       width: 100%;
       height: 100%;
       // background: #4C8C9D;
-      background: linear-gradient(#4C8C9D, #9E4C66);
+      background: #4C8C9D;
       background-size: 1000px 1000px;
       background-position: 0% 0%;
       inset: 0px;
-      transform: translateY(100%);
+      transform: translateX(-100%);
       transition: width 0.5s ease-in;
-      clip-path: polygon(100% 100%, 0% 100%, 0% 0%);
+      // clip-path: polygon(100% 100%, 0% 100%, 0% 0%);
       transition: transform 0.2s ease-in;
       // display: block;
       z-index: -1;
@@ -1101,7 +1105,8 @@ textarea {
   visibility: hidden;
   top: 0;
   left: 0;
-  background: rgba(51, 51, 51, 0.9);
+  // background: rgba(51, 51, 51, 0.9);
+  background-image: linear-gradient(to bottom, #36454F, #151A1E);
   border-radius: 100%;
   width: 30px;
   height: 30px;
@@ -1595,7 +1600,7 @@ textarea {
 }
 .skills {
   display: flex;
-  background-image: linear-gradient(to bottom, #151A1E, #36454F);
+  background-image: linear-gradient(to bottom,#36454F, #151A1E);
   flex-direction: column;
   align-items: center;
   // height: 100%;
@@ -2221,7 +2226,7 @@ textarea {
 
 .projects {
   // background-color:darken(#4C8C9D, 20%);
-  background-image: linear-gradient(#36454F, #151A1E);
+  background-image: linear-gradient(#151A1E, #36454F,);
   ;
   // background-image: linear-gradient(45deg, $color-main, darken($color-main, 20%));
   color: #fff;
@@ -2287,7 +2292,7 @@ textarea {
   
   .project-wrapper {
     padding: 0rem 0.8rem;
-    padding-top: 17.6rem;
+    padding-top: 16.8rem;
     display: flex;
     flex-direction: column;
     // overflow: scroll;
@@ -2601,6 +2606,15 @@ textarea {
       padding-top: 2.4rem;
       // transform: translateX(-100%);
       // transition: transform 0.5s ease-in 0.2s;
+    }
+
+    button {
+      border-color: #4C8C9D;
+      color: #4C8C9D;
+
+      &::after {
+        background: #4C8C9D;
+      }
     }
     
 

@@ -15,6 +15,17 @@ togglerEl.addEventListener('click', (e) => {
   // document.body.style.overflow = "hidden";
 })
 
+// const F``
+const sidenavItemWrapperEls = document.querySelectorAll('.item-wrapper');
+
+sidenavItemWrapperEls.forEach(item => {
+  item.addEventListener('click', () => {
+    togglerEl.classList.remove('open');
+    sidenavOverlayEl.classList.remove('open');
+    sidenavEl.classList.remove('open');
+  })
+})
+
 
 
 // PRICING SECTION
