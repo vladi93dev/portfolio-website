@@ -31,6 +31,7 @@ section {
 
 .section-container {
   width: 100%;
+  height: 100%;
   max-width: 1024px;
   margin: 0 auto;
 }
@@ -1141,428 +1142,37 @@ textarea {
   }
 }
 .skills {
-  display: flex;
-  background-image: linear-gradient(to bottom, #36454F, #151A1E);
-  flex-direction: column;
-  align-items: center;
-  width: 100%;
-  z-index: 50;
+  background-image: linear-gradient(#36454F, #151A1E);
 }
-.skills h2 {
-  color: #4C8C9D;
-}
-.skills .skill-container {
-  width: 100%;
-  height: 100%;
-  position: relative;
+.skills .skill-grid {
   padding-top: 6.2rem;
-}
-.skills .skill-wrapper {
-  position: relative;
   display: grid;
-  grid-template-columns: repeat(3, 1fr);
+  grid-template-columns: repeat(4, 1fr);
   gap: 0.8rem;
-  height: 100%;
 }
-.skills .skill {
-  box-shadow: 0 0 5px #fff, 0 0 0px rgb(25, 170, 210), 0 0 50px #19aad2;
-  min-height: 100px;
-  position: relative;
-  border-radius: 3px;
-  animation: moveSkill 1s ease-in infinite alternate;
-  transition: background 0.5s cubic-bezier(0.55, 0.055, 0.675, 0.19), opacity 1.5s ease-in 5s, visibility 1.5s ease-in 5s, transform 0.3s ease-out, background-position 0.5s ease-in;
-  cursor: pointer;
-  opacity: 0;
-  visibility: hidden;
-  background-size: 500px 500px;
-  background-position: 0% 0%;
-  background: linear-gradient(#36454F, #36454F);
-}
-.skills .skill svg {
-  width: 100px;
-}
-.skills .skill svg path {
-  fill: #FFF;
-}
-@keyframes moveGradient {
-  100% {
-    background-position: 100% 100%;
-  }
-}
-.skills .skill.html {
-  background: linear-gradient(to right, #36454f, #475b68);
-  background-size: 1000px 1000px;
-  background-position: 0% 0%;
-  transform: translateX(calc(-100% - 0.8rem)) translateY(-50%);
-  transition-delay: 0s, 0s, 0s, 0s;
-}
-.skills .skill.html.colored {
-  background-position: 100% 100%;
-}
-.skills .skill.css {
-  background: linear-gradient(to right, #36454f, #587181);
-  background-size: 1000px 1000px;
-  background-position: 0% 0%;
-  transform: translateX(calc(-200% - 1.6rem)) translateY(-50%);
-  transition-delay: 0s, 0s, 0s, 0.2s;
-}
-.skills .skill.css.colored {
-  background-position: 100% 100%;
-}
-.skills .skill.javascript {
-  background: linear-gradient(to right, #36454f, #6b879a);
-  background-size: 1000px 1000px;
-  background-position: 0% 0%;
-  transform: translateX(calc(-300% - 2.4rem)) translateY(-50%);
-  transition-delay: 0s, 0s, 0s, 0.4s;
-}
-.skills .skill.javascript.colored {
-  background-position: 100% 100%;
-}
-.skills .skill.reactjs {
-  background: linear-gradient(to right, #36454f, #849bab);
-  background-size: 1000px 1000px;
-  background-position: 0% 0%;
-  transform: translateX(calc(-100% - 0.8rem)) translateY(-50%);
-  transition-delay: 0s, 0s, 0s, 0.2s;
-}
-.skills .skill.reactjs.colored {
-  background-position: 100% 100%;
-}
-.skills .skill.tailwind {
-  transform: translateX(calc(-200% - 1.6rem)) translateY(-50%);
-  transition-delay: 0s, 0s, 0s, 0.4s;
-  background: linear-gradient(to right, #36454f, #9db0bc);
-  background-size: 1000px 1000px;
-  background-position: 0% 0%;
-}
-.skills .skill.tailwind.colored {
-  background-position: 100% 100%;
-}
-.skills .skill.nextjs {
-  transform: translateX(calc(-300% - 2.4rem)) translateY(-50%);
-  transition-delay: 0s, 0s, 0s, 0.6s;
-  background: linear-gradient(to right, #36454f, #b7c4cd);
-  background-size: 1000px 1000px;
-  background-position: 0% 0%;
-}
-.skills .skill.nextjs.colored {
-  background-position: 100% 100%;
-}
-.skills .skill.nodejs {
-  background: linear-gradient(to right, #36454f, #d0d9df);
-  background-size: 1000px 1000px;
-  background-position: 0% 0%;
-  transform: translateX(calc(-100% - 0.8rem)) translateY(-50%);
-  transition-delay: 0s, 0s, 0s, 0.4s;
-}
-.skills .skill.nodejs.colored {
-  background-position: 100% 100%;
-}
-.skills .skill.nomysql {
-  background: linear-gradient(to right, #36454f, #e9edf0);
-  background-size: 1000px 1000px;
-  background-position: 0% 0%;
-  transform: translateX(calc(-200% - 1.6rem)) translateY(-50%);
-  transition-delay: 0s, 0s, 0s, 0.6s;
-}
-.skills .skill.nomysql.colored {
-  background-position: 100% 100%;
-}
-.skills .skill.github {
-  background: linear-gradient(to right, #36454f, white);
-  background-size: 1000px 1000px;
-  background-position: 0% 0%;
-  animation-delay: 2.4s;
-  transform: translateX(calc(-300% - 2.4rem)) translateY(-50%);
-  transition-delay: 0s, 0s, 0s, 0.8s;
-}
-.skills .skill.github svg path {
-  fill: none;
-  stroke: #fff;
-}
-.skills .skill.github.colored {
-  background-position: 100% 100%;
-}
-.skills .skill.figma {
-  background: linear-gradient(to right, #36454f, white);
-  background-size: 1000px 1000px;
-  background-position: 0% 0%;
-  transform: translateX(calc(-100% - 0.8rem)) translateY(-50%);
-  transition-delay: 0s, 0s, 0s, 0.6s;
-}
-.skills .skill.figma.colored {
-  background-position: 100% 100%;
-}
-.skills .skill.responsive {
-  background: linear-gradient(to right, #36454f, white);
-  background-size: 1000px 1000px;
-  background-position: 0% 0%;
-  transform: translateX(calc(-200% - 1.6rem)) translateY(-50%);
-  transition-delay: 0s, 0s, 0s, 0.8s;
-}
-.skills .skill.responsive.colored {
-  background-position: 100% 100%;
-}
-.skills .skill.chatgpt {
-  background: linear-gradient(to right, #36454f, white);
-  background-size: 1000px 1000px;
-  background-position: 0% 0%;
-  transform: translateX(calc(-300% - 2.4rem)) translateY(-50%);
-  transition-delay: 0s, 0s, 0s, 1s;
-}
-.skills .skill.chatgpt.colored {
-  background-position: 100% 100%;
-}
-.skills .skill.show {
-  transform: translateX(0%) translateY(0%);
-  visibility: visible;
-  opacity: 1;
-}
-.skills .skill:hover {
-  animation: skillMoveHover 1s ease-in alternate infinite, animateCards 0.5s ease-in alternate infinite;
-  z-index: 50;
-}
-@keyframes skillMoveHover {
-  100% {
-    background-position: 100% 100%;
-  }
-}
-@keyframes animateCards {
-  0% {
-    transform: tranlate(0, 0px);
-  }
-  100% {
-    transform: translate(0, 10px);
-  }
-}
-.skills .skill.hidden {
-  opacity: 0;
-  visibility: hidden;
-}
-.skills .skill svg {
-  position: absolute;
-  top: 50%;
-  left: 50%;
-  transform: translateY(-50%) translateX(-50%);
-}
-@keyframes moveSkill {
-  0% {
-    transform: persepective(100px) translateY(-3px) translateZ(30px);
-  }
-  100% {
-    transform: persepective(100px) translateY(0px) translateZ(30px);
-  }
-}
-.skills .skill-panel-wrapper {
-  opacity: 0;
-  visibility: hidden;
-  position: absolute;
-  height: 100%;
-  width: 100%;
-  padding: 0.8rem;
-  top: 0;
-  left: 0;
-  transition: opacity 0.5s ease-in, visibility 0.5s ease-in;
-}
-.skills .skill-panel-wrapper.show {
-  visibility: visible;
-  opacity: 1;
-}
-.skills .skill-panel-close {
-  position: absolute;
-  bottom: 0;
-  left: 50%;
-  transform: translateX(-50%);
-  border: none;
-  z-index: 10;
-}
-.skills .skill-panel-close svg {
-  width: 30px;
-  height: 30px;
-  stroke: #fff;
-  transform: translateX(-10px);
-  animation: moveButton 0.5s ease-in infinite alternate;
-}
-@keyframes moveButton {
-  0% {
-    transform: translateX(-10px);
-  }
-  100% {
-    transform: translateX(0px);
-  }
-}
-.skills .skill-panel {
-  position: absolute;
-  opacity: 0;
-  height: 100%;
-  top: 0;
-  visibility: hidden;
+.skills .skill-item {
+  transform: scale(0.7);
   display: flex;
   flex-direction: column;
-  justify-content: center;
-  text-align: center;
-  gap: 1.6rem;
-  transition: opacity 0.5s ease-in, visibility 0.5s ease-in;
-}
-.skills .skill-panel svg {
-  height: 150px;
-}
-.skills .skill-panel svg path {
-  fill: transparent;
-  stroke: #fff;
-}
-.skills .skill-panel:nth-of-type(1) svg path {
-  fill: transparent;
-  stroke-width: 0.3px;
-  stroke: #fff;
-  stroke-dasharray: 139.310333252;
-  stroke-dashoffset: 139.310333252;
-}
-.skills .skill-panel:nth-of-type(2) svg path {
-  stroke-width: 0.3px;
-  stroke-dasharray: 136.8102416992;
-  stroke-dashoffset: 136.8102416992;
-}
-.skills .skill-panel:nth-of-type(3) svg path {
-  stroke-width: 0.3px;
-  stroke-dasharray: 144.731262207;
-  stroke-dashoffset: 144.731262207;
-}
-.skills .skill-panel:nth-of-type(4) svg path {
-  stroke-width: 0.3px;
-  stroke-dasharray: 402.6604919434;
-  stroke-dashoffset: 402.6604919434;
-}
-.skills .skill-panel:nth-of-type(5) svg path {
-  stroke-width: 0.3px;
-  stroke-dasharray: 53.5294342041;
-  stroke-dashoffset: 53.5294342041;
-}
-.skills .skill-panel:nth-of-type(6) svg path {
-  stroke-width: 0.3px;
-  stroke-dasharray: 153.4385681152;
-  stroke-dashoffset: 153.4385681152;
-}
-.skills .skill-panel:nth-of-type(7) svg path {
-  stroke-width: 0.3px;
-  stroke-dasharray: 130.9531860352;
-  stroke-dashoffset: 130.9531860352;
-}
-.skills .skill-panel:nth-of-type(8) svg path {
-  stroke-width: 0.3px;
-  stroke-dasharray: 179.3860931396;
-  stroke-dashoffset: 179.3860931396;
-}
-.skills .skill-panel:nth-of-type(9) svg path {
-  stroke-width: 0.3px;
-  stroke-dasharray: 132.6709899902;
-  stroke-dashoffset: 132.6709899902;
-}
-.skills .skill-panel:nth-of-type(10) svg path {
-  stroke-width: 0.3px;
-  stroke-dasharray: 175.0026702881;
-  stroke-dashoffset: 175.0026702881;
-}
-.skills .skill-panel:nth-of-type(11) svg path:nth-of-type(1) {
-  stroke-width: 3px;
-  fill: none;
-  stroke-dasharray: 1799.3677978516;
-  stroke-dashoffset: 1799.3677978516;
-}
-.skills .skill-panel:nth-of-type(11) svg path:nth-of-type(2) {
-  stroke-width: 3px;
-  fill: none;
-  stroke-dasharray: 1321.5842285156;
-  stroke-dashoffset: 1321.5842285156;
-}
-.skills .skill-panel:nth-of-type(11).active svg path {
-  stroke-dashoffset: 0;
-}
-.skills .skill-panel:nth-of-type(12) svg path {
-  stroke-width: 0.3px;
-  stroke-dasharray: 282.729888916;
-  stroke-dashoffset: 282.729888916;
-}
-.skills .skill-panel.active {
-  opacity: 1;
-  visibility: visible;
-}
-.skills .skill-panel.active svg path {
-  stroke-dashoffset: 0;
-  fill: #fff;
-  transition: stroke-dashoffset 2s ease-in 50ms, fill 1s ease-in 1s;
-}
-@keyframes draw {
-  0% {
-    stroke-dashoffset: 139.310333252;
-  }
-  100% {
-    stroke-dashoffset: 0;
-  }
-}
-@keyframes fill {
-  0% {
-    fill: transparent;
-  }
-  100% {
-    fill: #fff;
-  }
-}
-.skills .skill-panel .skill-panel-title-wrapper,
-.skills .skill-panel .skill-panel-text-wrapper {
-  overflow: hidden;
-}
-.skills .skill-panel .skill-panel-title {
-  transform: translateY(100%);
-  font-size: 5rem;
-}
-.skills .skill-panel .skill-panel-text {
-  transform: translateY(100%);
-}
-.skills .outer-icon-wrapper {
-  overflow: hidden;
-  display: flex;
-  justify-content: center;
-}
-.skills .icon-wrapper {
-  position: relative;
-  width: 100px;
-  height: 100px;
-  background: transparent;
-  border-radius: 100%;
-  display: flex;
+  gap: 0.8rem;
   align-items: center;
-  justify-content: center;
-  overflow: hidden;
-  transform: translateY(100%);
-  transition: transform 0.3s ease-in;
+  cursor: pointer;
+  transition: transform 300ms ease-in-out;
 }
-.skills .icon-wrapper::before {
-  position: absolute;
-  content: "";
-  width: 50px;
-  height: 150%;
-  background: linear-gradient(#9E4C66, #4C8C9D);
-  animation: rotate 2s linear infinite;
-  filter: blur(5px);
+.skills .skill-item:hover {
+  transform: scale(1);
 }
-.skills .icon-wrapper::after {
-  content: "";
-  position: absolute;
-  background: #333;
-  inset: 5px;
-  border-radius: 100%;
+.skills .skill-item:hover span {
+  opacity: 1;
 }
-.skills .title {
-  text-align: center;
-  width: 0%;
+.skills span {
+  transition: opacity 300ms ease-in-out;
   opacity: 0;
 }
 .skills svg {
-  z-index: 5;
-  fill: transparent;
-  height: 65px;
+  width: 48px;
+  height: 48px;
+  fill: #FFF;
 }
 
 .projects {

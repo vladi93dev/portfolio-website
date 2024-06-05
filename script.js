@@ -140,134 +140,134 @@ contactHeaderBtn.addEventListener('click', () => {
 
 
 // SKILLS SECTION
-const skillSectionEls = document.querySelectorAll('.skill');
-const skillPanelEls = document.querySelectorAll('.skill-panel');
-const skillPanelWrapperEl = document.querySelector('.skill-panel-wrapper');
-const skillPanelCloseBtn = document.getElementById('skill-panel-close');
-const skillSectionEl = document.getElementById('skills');
-const skillOuterWrapperEls = document.querySelectorAll('.skill-outer-wrapper');
+// const skillSectionEls = document.querySelectorAll('.skill');
+// const skillPanelEls = document.querySelectorAll('.skill-panel');
+// const skillPanelWrapperEl = document.querySelector('.skill-panel-wrapper');
+// const skillPanelCloseBtn = document.getElementById('skill-panel-close');
+// const skillSectionEl = document.getElementById('skills');
+// const skillOuterWrapperEls = document.querySelectorAll('.skill-outer-wrapper');
 
 
-let observer = new IntersectionObserver((entries => {
-  entries.forEach((entry) => {
-    if(entry.isIntersecting) {
-     setTimeout(() => {
-      entry.target.querySelector('.skill').classList.add('show');
-     })
+// let observer = new IntersectionObserver((entries => {
+//   entries.forEach((entry) => {
+//     if(entry.isIntersecting) {
+//      setTimeout(() => {
+//       entry.target.querySelector('.skill').classList.add('show');
+//      })
      
-    } 
-  })
-}), {
-  threshold: 0.8
-});
+//     } 
+//   })
+// }), {
+//   threshold: 0.8
+// });
 
-skillOuterWrapperEls.forEach(skill => {
-  observer.observe(skill);
-})
-
-
+// skillOuterWrapperEls.forEach(skill => {
+//   observer.observe(skill);
+// })
 
 
 
 
 
-let transitionFlag = false;
 
-let currentSkill;
 
-skillSectionEls.forEach(skillEl => {
-  skillEl.addEventListener('click', (e) => {
-    transitionFlag = true;
+// let transitionFlag = false;
 
-    console.log(skillEl);
+// let currentSkill;
 
-    const activeSkillEl = document.querySelector('.skill.active');
+// skillSectionEls.forEach(skillEl => {
+//   skillEl.addEventListener('click', (e) => {
+//     transitionFlag = true;
 
-    if(activeSkillEl) {
-      activeSkillEl.classList.remove('active');
-    }
+//     console.log(skillEl);
+
+//     const activeSkillEl = document.querySelector('.skill.active');
+
+//     if(activeSkillEl) {
+//       activeSkillEl.classList.remove('active');
+//     }
     
     
-    e.target.closest('.skill').classList.add('active');
+//     e.target.closest('.skill').classList.add('active');
     
-    currentSkill = e.target.closest('.skill').id;
+//     currentSkill = e.target.closest('.skill').id;
   
-    let seconds = 0;
+//     let seconds = 0;
 
-    for(let i = 0; i < skillSectionEls.length; i++) {
-      setTimeout(() => {
-        if(i < skillSectionEls.length - 2) { 
-          skillSectionEls[i].classList.add('colored');
-        } else {
-          skillSectionEls[i].classList.add('colored');
+//     for(let i = 0; i < skillSectionEls.length; i++) {
+//       setTimeout(() => {
+//         if(i < skillSectionEls.length - 2) { 
+//           skillSectionEls[i].classList.add('colored');
+//         } else {
+//           skillSectionEls[i].classList.add('colored');
 
-          skillSectionEls[i].addEventListener('transitionend', () => {
-            if(transitionFlag){
-              console.log(transitionFlag);
-              skillSectionEls.forEach((skill) => {
-                skill.classList.add('hidden');
-              });
+//           skillSectionEls[i].addEventListener('transitionend', () => {
+//             if(transitionFlag){
+//               console.log(transitionFlag);
+//               skillSectionEls.forEach((skill) => {
+//                 skill.classList.add('hidden');
+//               });
 
-              skillPanelWrapperEl.classList.add('show');
+//               skillPanelWrapperEl.classList.add('show');
 
 
-              skillPanelEls.forEach(skillPanel => {
-                if(skillPanel.dataset.panel === currentSkill) {
-                  skillPanel.classList.add('active');
+//               skillPanelEls.forEach(skillPanel => {
+//                 if(skillPanel.dataset.panel === currentSkill) {
+//                   skillPanel.classList.add('active');
 
-                  const skillPanelTitleEl = skillPanel.querySelector('.skill-panel-title');
+//                   const skillPanelTitleEl = skillPanel.querySelector('.skill-panel-title');
 
-                  skillPanelTitleEl.animate([
-                    { transform: "translateY(0%)" }
-                  ], {
-                    duration: 500,
-                    easing: "ease-in",
-                    fill: "forwards"
-                  });
+//                   skillPanelTitleEl.animate([
+//                     { transform: "translateY(0%)" }
+//                   ], {
+//                     duration: 500,
+//                     easing: "ease-in",
+//                     fill: "forwards"
+//                   });
 
-                  const skillPanelTextEl = skillPanel.querySelector('.skill-panel-text');
+//                   const skillPanelTextEl = skillPanel.querySelector('.skill-panel-text');
 
-                  skillPanelTextEl.animate([
-                    { transform: "translateY(0%)" },
-                  ], {
-                    duration: 500,
-                    easing: "ease-in",
-                    fill: "forwards",
-                    delay: 500
-                  });
+//                   skillPanelTextEl.animate([
+//                     { transform: "translateY(0%)" },
+//                   ], {
+//                     duration: 500,
+//                     easing: "ease-in",
+//                     fill: "forwards",
+//                     delay: 500
+//                   });
 
-                }
-              })
-            }
+//                 }
+//               })
+//             }
 
-            transitionFlag = false;
+//             transitionFlag = false;
             
-          })    
-        }
+//           })    
+//         }
     
-      }, seconds);
-      seconds += 100; 
-    }  
-  })
-})
+//       }, seconds);
+//       seconds += 100; 
+//     }  
+//   })
+// })
 
-skillPanelCloseBtn.addEventListener('click', () => {
-  currentSkill = undefined; 
+// skillPanelCloseBtn.addEventListener('click', () => {
+//   currentSkill = undefined; 
 
-  const skillPanelActiveEl = document.querySelector('.skill-panel.active');
+//   const skillPanelActiveEl = document.querySelector('.skill-panel.active');
   
   
   
-  skillPanelActiveEl.classList.remove('active');
+//   skillPanelActiveEl.classList.remove('active');
   
-  skillPanelWrapperEl.classList.remove('show');
-  const skillHiddenEls = document.querySelectorAll('.skill.hidden');
+//   skillPanelWrapperEl.classList.remove('show');
+//   const skillHiddenEls = document.querySelectorAll('.skill.hidden');
 
-  skillHiddenEls.forEach(skillEl => {
-    skillEl.classList.remove('hidden', 'colored');
-  });
+//   skillHiddenEls.forEach(skillEl => {
+//     skillEl.classList.remove('hidden', 'colored');
+//   });
 
-});
+// });
 
 
 // PROJECTS SECTION

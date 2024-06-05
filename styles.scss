@@ -42,6 +42,7 @@ section {
 
 .section-container {
   width: 100%;
+  height: 100%;
   max-width: 1024px;
   margin: 0 auto;
 }
@@ -1598,630 +1599,694 @@ textarea {
     transform: rotate(360deg);
   }
 }
-.skills {
-  display: flex;
-  background-image: linear-gradient(to bottom,#36454F, #151A1E);
-  flex-direction: column;
-  align-items: center;
-  // height: 100%;
-  width: 100%;
-  // padding: 4rem  0rem;
-  z-index: 50;
+// .skills {
+//   display: flex;
+//   background-image: linear-gradient(to bottom,#36454F, #151A1E);
+//   flex-direction: column;
+//   align-items: center;
+//   // height: 100%;
+//   width: 100%;
+//   height: 100%;
+//   // padding: 4rem  0rem;
+//   z-index: 50;
 
 
-  h2 {
-    color: $color-main;
-  }
+//   h2 {
+//     color: $color-main;
+//   }
 
-  .skill-container {
-    width: 100%;
-    height: 100%;
-    position: relative;
-    padding-top: 6.2rem;
-  }
+//   .skill-container {
+//     width: 100%;
+//     height: 100%;
+//     position: relative;
+//     // padding-top: 6.2rem;
+//   }
 
-  .skill-wrapper {
-    position: relative;
-    // padding: 0.8rem;
-    display: grid;
-    grid-template-columns: repeat(3, 1fr);
-    gap: 0.8rem;
-    height: 100%;
+
+
+//   .skill-wrapper {
+//     position: relative;
+//     // padding: 0.8rem;
+//     display: grid;
+//     grid-template-columns: repeat(4, 1fr);
+//     gap: 1.6rem;
+//     font-size: 1.2rem;
+//     text-align: center;
+//     // text-align: center;
+  
 
     
 
-  }
+//   }
 
 
-  .skill {
-    box-shadow: 
-    0 0 5px #fff,
-    // 0 0 10px #fff,
-    0 0 0px rgba(25, 170, 210),
-    0 0 50px #19aad2;
-    min-height: 100px;
-    position: relative;
-    border-radius: 3px;
-    animation: moveSkill 1s ease-in infinite alternate;
-    transition: background 0.5s cubic-bezier(0.55, 0.055, 0.675, 0.19),  opacity 1.5s ease-in 5s, visibility 1.5s ease-in 5s, transform 0.3s ease-out, background-position 0.5s ease-in;
-    cursor: pointer;
-    opacity: 0;
-    visibility: hidden;
-    background-size: 500px 500px;
-    background-position: 0% 0%;
-    background: linear-gradient(#36454F, #36454F);
+//   .skill-outer-wrapper {
+//     height: 120px;
+//   }
 
-    svg {
-      width: 100px;
+//   .skill {
+//     position: relative;
+//     border-radius: 3px;
+//     // height: 100px;
+  
+   
+//     // transition: background 0.5s cubic-bezier(0.55, 0.055, 0.675, 0.19),  opacity 1.5s ease-in 5s, visibility 1.5s ease-in 5s, transform 0.3s ease-out, background-position 0.5s ease-in;
+//     cursor: pointer;
+//     opacity: 0;
+//     visibility: hidden;
+//     background-size: 500px 500px;
+//     background-position: 0% 0%;
+//     display: flex;
+//     flex-direction: column;
+//     // flex-direction: column-reverse;
+//     // gap: 1.6rem;
+//     // gap: 1.6rem;
+//     // transform: scale(0.3);
+  
+
+    
+//     // background: linear-gradient(#36454F, #36454F);
+
+//     svg {
+//       // object-fit: cover;
+//       // width: 40px;
+  
+    
       
-      path {
-        fill: #FFF;
-      }
-    }
+//       path {
+//         fill: #FFF;
+//       }
 
+      
+//     }
+//     @keyframes moveGradient {
+//       100% {
+//         background-position: 100% 100%;
+//       }
+//     }
 
-    @keyframes moveGradient {
-      100% {
-        background-position: 100% 100%;
-      }
-    }
-
-    &.html {
-      background: linear-gradient(to right, lighten(#36454F, 0%), lighten(#36454F, 8.33%));
-      background-size: 1000px 1000px;
-      background-position: 0% 0%;
-      transform: translateX(calc(-100% - 0.8rem)) translateY(-50%);
-      transition-delay: 0s, 0s, 0s, 0s;
+//     &.html {
+//       // background: linear-gradient(to right, lighten(#36454F, 0%), lighten(#36454F, 8.33%));
+//       background-size: 1000px 1000px;
+//       background-position: 0% 0%;
+//       transform: translateX(calc(-100% - 0.8rem)) translateY(-50%);
+//       transition-delay: 0s, 0s, 0s, 0s;
     
 
-      &.colored {
-        background-position: 100% 100%;
-      }
-    }
+//       &.colored {
+//         background-position: 100% 100%;
+//       }
+//     }
 
-    &.css {
-      background: linear-gradient(to right, lighten(#36454F, 0%), lighten(#36454F, 16.66%));
-      background-size: 1000px 1000px;
-      background-position: 0% 0%;
+//     &.css {
+//       // background: linear-gradient(to right, lighten(#36454F, 0%), lighten(#36454F, 16.66%));
+//       background-size: 1000px 1000px;
+//       background-position: 0% 0%;
 
-      transform: translateX(calc(-200% - 1.6rem)) translateY(-50%);
-      transition-delay: 0s, 0s, 0s, 0.2s;
-      &.colored {
-        background-position: 100% 100%;
-      }
-    }
+//       transform: translateX(calc(-200% - 1.6rem)) translateY(-50%);
+//       transition-delay: 0s, 0s, 0s, 0.2s;
+//       &.colored {
+//         background-position: 100% 100%;
+//       }
+//     }
 
-    &.javascript {
-      background: linear-gradient(to right, lighten(#36454F, 0%), lighten(#36454F, 25%));
-      background-size: 1000px 1000px;
-      background-position: 0% 0%;
+//     &.javascript {
+//       // background: linear-gradient(to right, lighten(#36454F, 0%), lighten(#36454F, 25%));
+//       background-size: 1000px 1000px;
+//       background-position: 0% 0%;
 
-      transform: translateX(calc(-300% - 2.4rem)) translateY(-50%);
-      transition-delay: 0s, 0s, 0s, 0.4s;
-      &.colored {
-        background-position: 100% 100%;
-      }
-    }
+//       transform: translateX(calc(-300% - 2.4rem)) translateY(-50%);
+//       transition-delay: 0s, 0s, 0s, 0.4s;
+//       &.colored {
+//         background-position: 100% 100%;
+//       }
+//     }
 
-    &.reactjs {
-      background: linear-gradient(to right, lighten(#36454F, 0%), lighten(#36454F, 33.33%));
-      background-size: 1000px 1000px;
-      background-position: 0% 0%;
+//     &.reactjs {
+//       // background: linear-gradient(to right, lighten(#36454F, 0%), lighten(#36454F, 33.33%));
+//       background-size: 1000px 1000px;
+//       background-position: 0% 0%;
 
-      transform: translateX(calc(-100% - 0.8rem)) translateY(-50%);
-      transition-delay: 0s, 0s, 0s, 0.2s;
+//       transform: translateX(calc(-100% - 0.8rem)) translateY(-50%);
+//       transition-delay: 0s, 0s, 0s, 0.2s;
 
-      &.colored {
-        background-position: 100% 100%;
-      }
-    }
+//       &.colored {
+//         background-position: 100% 100%;
+//       }
+//     }
 
-    &.tailwind {
-      transform: translateX(calc(-200% - 1.6rem)) translateY(-50%);
-      transition-delay: 0s, 0s, 0s, 0.4s;
+//     &.tailwind {
+//       transform: translateX(calc(-200% - 1.6rem)) translateY(-50%);
+//       transition-delay: 0s, 0s, 0s, 0.4s;
 
-      background: linear-gradient(to right,  lighten(#36454F, 0%), lighten(#36454F, 41.66%));
-      background-size: 1000px 1000px;
-      background-position: 0% 0%;
+//       // background: linear-gradient(to right,  lighten(#36454F, 0%), lighten(#36454F, 41.66%));
+//       background-size: 1000px 1000px;
+//       background-position: 0% 0%;
      
 
-      &.colored {
-        background-position: 100% 100%;
-      }
-    }
+//       &.colored {
+//         background-position: 100% 100%;
+//       }
+//     }
 
-    &.nextjs {
-      transform: translateX(calc(-300% - 2.4rem)) translateY(-50%);
-      transition-delay: 0s, 0s, 0s, 0.6s;
+//     &.nextjs {
+//       transform: translateX(calc(-300% - 2.4rem)) translateY(-50%);
+//       transition-delay: 0s, 0s, 0s, 0.6s;
 
-      background: linear-gradient(to right,  lighten(#36454F, 0%), lighten(#36454F, 50%));
-      background-size: 1000px 1000px;
-      background-position: 0% 0%;
+//       // background: linear-gradient(to right,  lighten(#36454F, 0%), lighten(#36454F, 50%));
+//       background-size: 1000px 1000px;
+//       background-position: 0% 0%;
      
 
-      &.colored {
-        background-position: 100% 100%;
-      }
-    }
+//       &.colored {
+//         background-position: 100% 100%;
+//       }
+//     }
 
-    &.nodejs {
-      background: linear-gradient(to right, darken(#36454F, 0%), lighten(#36454F, 58.33%));
-      background-size: 1000px 1000px;
-      background-position: 0% 0%;
+//     &.nodejs {
+//       // background: linear-gradient(to right, darken(#36454F, 0%), lighten(#36454F, 58.33%));
+//       background-size: 1000px 1000px;
+//       background-position: 0% 0%;
 
-      transform: translateX(calc(-100% - 0.8rem)) translateY(-50%);
-      transition-delay: 0s, 0s, 0s, 0.4s;
-      &.colored {
-        background-position: 100% 100%;
-      }
-    }
+//       transform: translateX(calc(-100% - 0.8rem)) translateY(-50%);
+//       transition-delay: 0s, 0s, 0s, 0.4s;
+//       &.colored {
+//         background-position: 100% 100%;
+//       }
+//     }
 
   
 
-    &.nomysql {
-      background: linear-gradient(to right, lighten(#36454F, 0%), lighten(#36454F, 66.66%));
-      background-size: 1000px 1000px;
-      background-position: 0% 0%;
+//     &.nomysql {
+//       // background: linear-gradient(to right, lighten(#36454F, 0%), lighten(#36454F, 66.66%));
+//       background-size: 1000px 1000px;
+//       background-position: 0% 0%;
 
-      transform: translateX(calc(-200% - 1.6rem)) translateY(-50%);
-      transition-delay: 0s, 0s, 0s, 0.6s;
+//       transform: translateX(calc(-200% - 1.6rem)) translateY(-50%);
+//       transition-delay: 0s, 0s, 0s, 0.6s;
       
-      &.colored {
-        background-position: 100% 100%;
-      }
-    }
+//       &.colored {
+//         background-position: 100% 100%;
+//       }
+//     }
 
-    &.github {
-      background: linear-gradient(to right, lighten(#36454F, 0%), lighten(#36454F, 75%));
-      background-size: 1000px 1000px;
-      background-position: 0% 0%;
-      animation-delay: 2.4s;
+//     &.github {
+//       // background: linear-gradient(to right, lighten(#36454F, 0%), lighten(#36454F, 75%));
+//       background-size: 1000px 1000px;
+//       background-position: 0% 0%;
+//       animation-delay: 2.4s;
 
-      transform: translateX(calc(-300% - 2.4rem)) translateY(-50%);
-      transition-delay: 0s, 0s, 0s, 0.8s;
+//       transform: translateX(calc(-300% - 2.4rem)) translateY(-50%);
+//       transition-delay: 0s, 0s, 0s, 0.8s;
 
-      svg {
-        path {
-          fill: none;
-          stroke: #fff;
-        }
-      }
+//       svg {
+//         path {
+//           fill: none;
+//           stroke: #fff;
+//         }
+//       }
 
-      &.colored {
-        background-position: 100% 100%;
-      }
-    }
+//       &.colored {
+//         background-position: 100% 100%;
+//       }
+//     }
 
-    &.figma {
-      background: linear-gradient(to right, lighten(#36454F, 0%), lighten(#36454F, 83.33%));
-      background-size: 1000px 1000px;
-      background-position: 0% 0%;
+//     &.figma {
+//       // background: linear-gradient(to right, lighten(#36454F, 0%), lighten(#36454F, 83.33%));
+//       background-size: 1000px 1000px;
+//       background-position: 0% 0%;
 
-      transform: translateX(calc(-100% - 0.8rem)) translateY(-50%);
-      transition-delay: 0s, 0s, 0s, 0.6s;
-      &.colored {
-        background-position: 100% 100%;
-      }
-    }
+//       transform: translateX(calc(-100% - 0.8rem)) translateY(-50%);
+//       transition-delay: 0s, 0s, 0s, 0.6s;
+//       &.colored {
+//         background-position: 100% 100%;
+//       }
+//     }
 
-    &.responsive {
-      background: linear-gradient(to right, lighten(#36454F, 0%), lighten(#36454F, 91.66%));
-      background-size: 1000px 1000px;
-      background-position: 0% 0%;
-      transform: translateX(calc(-200% - 1.6rem)) translateY(-50%);
-      transition-delay: 0s, 0s, 0s, 0.8s;
+//     &.responsive {
+//       // background: linear-gradient(to right, lighten(#36454F, 0%), lighten(#36454F, 91.66%));
+//       background-size: 1000px 1000px;
+//       background-position: 0% 0%;
+//       transform: translateX(calc(-200% - 1.6rem)) translateY(-50%);
+//       transition-delay: 0s, 0s, 0s, 0.8s;
     
 
-      &.colored {
-        background-position: 100% 100%;
-      }
-    }
+//       &.colored {
+//         background-position: 100% 100%;
+//       }
+//     }
 
-    &.chatgpt {
-      background: linear-gradient(to right, lighten(#36454F, 0%), lighten(#36454F, 100%));
-      background-size: 1000px 1000px;
-      background-position: 0% 0%;
+//     &.chatgpt {
+//       // background: linear-gradient(to right, lighten(#36454F, 0%), lighten(#36454F, 100%));
+//       background-size: 1000px 1000px;
+//       background-position: 0% 0%;
 
-      transform: translateX(calc(-300% - 2.4rem)) translateY(-50%);
-      transition-delay: 0s, 0s, 0s, 1s;
-      &.colored {
-        background-position: 100% 100%;
-      }
-    }
+//       transform: translateX(calc(-300% - 2.4rem)) translateY(-50%);
+//       transition-delay: 0s, 0s, 0s, 1s;
+//       &.colored {
+//         background-position: 100% 100%;
+//       }
+//     }
      
-    &.show {
-      transform: translateX(0%) translateY(0%);
-      visibility: visible;
-      opacity: 1;
-    }
+//     &.show {
+//       transform: translateX(0%) translateY(0%);
+//       visibility: visible;
+//       opacity: 1;
+//     }
 
 
 
+
+
+//     &:hover {
+//       // animation: skillMoveHover 1s ease-in alternate infinite, animateCards 0.5s ease-in alternate infinite;
+//       z-index: 50;
+//     }
+
+//     @keyframes skillMoveHover {
+//       100% {
+//         background-position: 100% 100%;
+//       }
+//     }
+
+//     @keyframes animateCards {
+//       0% {
+//         transform: tranlate(0, 0px)
+//       }
+
+//       100% {
+//         transform: translate(0, 10px)
+//       }
+//     }
+  
+
+//     &.hidden {
+//       opacity: 0;
+//       visibility: hidden;
+//     }
+
+//     svg {
+//       position: absolute;
+//       top: 50%;
+//       left: 50%;
+//       transform: translateY(-50%) translateX(-50%);
+      
+//     }
+
+//   }
+
+
+//   @keyframes moveSkill {
+//     0% {
+//       transform: persepective(100px) translateY(-3px) translateZ(30px);
+//     }
+
+//     100% {
+//       transform: persepective(100px) translateY(0px) translateZ(30px);
+//     }
+//   }
+
+//   .skill-panel-wrapper {
+//     opacity: 0;
+//     visibility: hidden;
+//     position: absolute;
+//     height: 100%;
+//     width: 100%;
+//     padding: 0.8rem;
+//     top: 0;
+//     left: 0;
+//     transition: opacity 0.5s ease-in, visibility 0.5s ease-in;
+
+
+//     &.show {
+//       visibility: visible;
+//       opacity: 1;
+//     }
+//   }
+
+//   .skill-panel-close {
+//     position: absolute;
+//     bottom: 0;
+//     left: 50%;
+//     transform: translateX(-50%);
+//     border: none;
+//     z-index: 10;
+
+
+//     svg {
+//       width: 30px;
+//       height: 30px;
+//       stroke: #fff;
+//       // transform: translateX(-3px);
+//       transform: translateX(-10px);
+//       animation: moveButton 0.5s ease-in infinite alternate;
+//     }
+//   }
+
+//   @keyframes moveButton {
+//     0% {
+//       transform: translateX(-10px);
+//     }
+
+//     100% {
+//       transform: translateX(0px);
+//     }
+//   }
+
+//   .skill-panel {
+//     position: absolute;
+//     opacity: 0;
+//     height: 100%;
+//     top: 0;
+//     visibility: hidden;
+//     display: flex;
+//     flex-direction: column;
+//     justify-content: center;
+//     text-align: center;
+//     gap: 1.6rem;
+//     transition: opacity 0.5s ease-in, visibility 0.5s ease-in;
+
+   
+//     svg {
+//       height: 150px;
+//       path {
+//         fill: transparent;
+//         stroke: #fff;
+//         // stroke-width: 1px;
+       
+//       }
+//     }
+
+//     &:nth-of-type(1) {
+//       svg {
+//         path {
+//           // height: 150px;
+//           // width: 150px;
+//           fill: transparent;
+//           stroke-width: 0.3px;
+//           stroke: #fff;
+//           stroke-dasharray: 139.31033325195312;
+//           stroke-dashoffset: 139.31033325195312;
+          
+//           // animation: draw 1.5s ease-in forwards, fill 1.5s ease-in forwards;
+//         }
+//       }
+//     }
+
+//     &:nth-of-type(2) {
+//       svg {
+//         path {
+//           stroke-width: 0.3px;
+//           stroke-dasharray: 136.81024169921875;
+//           stroke-dashoffset: 136.81024169921875;
+//         }
+//       }
+//     }
+
+//     &:nth-of-type(3) {
+//       svg {
+//         path {
+//           stroke-width: 0.3px;
+//           stroke-dasharray: 144.73126220703125;
+//           stroke-dashoffset: 144.73126220703125;
+//         }
+//       }
+//     }
+
+//     &:nth-of-type(4) {
+//       svg {
+//         path {
+         
+//           stroke-width: 0.3px;
+//           stroke-dasharray: 402.6604919433594;
+//           stroke-dashoffset: 402.6604919433594;
+//         }
+//       }
+//     }
+
+//     &:nth-of-type(5) {
+//       svg {
+//         path {
+//           stroke-width: 0.3px;
+//           stroke-dasharray: 53.52943420410156;
+//           stroke-dashoffset: 53.52943420410156;
+//         }
+//       }
+//     }
+
+//     &:nth-of-type(6) {
+//       svg {
+//         path {
+//           stroke-width: 0.3px;
+//           stroke-dasharray: 153.43856811523438;
+//           stroke-dashoffset: 153.43856811523438;
+//         }
+//       }
+//     }
+
+//     &:nth-of-type(7) {
+//       svg {
+//         path {
+//           stroke-width: 0.3px;
+//           stroke-dasharray: 130.95318603515625;
+//           stroke-dashoffset: 130.95318603515625;
+        
+//         }
+//       }
+//     }
+
+//     &:nth-of-type(8) {
+//       svg {
+//         path {
+//           stroke-width: 0.3px;
+//           stroke-dasharray: 179.38609313964844;
+//           stroke-dashoffset: 179.38609313964844;
+//         }
+//       }
+//     }
+
+//     &:nth-of-type(9) {
+//       svg {
+//         path {
+      
+//           stroke-width: 0.3px;
+//           stroke-dasharray: 132.67098999023438;
+//           stroke-dashoffset: 132.67098999023438;
+//         }
+//       }
+//     }
+
+//     &:nth-of-type(10) {
+//       svg {
+//         path {
+//           stroke-width: 0.3px;
+//           stroke-dasharray: 175.00267028808594;
+//           stroke-dashoffset: 175.00267028808594;
+//         }
+//       }
+//     }
+    
+//     &:nth-of-type(11) {
+//       svg {
+//         path {
+//           &:nth-of-type(1) {
+//             stroke-width: 3px;
+//             fill: none;
+//             stroke-dasharray: 1799.3677978515625;
+//             stroke-dashoffset: 1799.3677978515625;
+//           }
+
+//           &:nth-of-type(2) {
+//             stroke-width: 3px;
+//             fill: none;
+//             stroke-dasharray: 1321.584228515625;
+//             stroke-dashoffset: 1321.584228515625;
+//           }
+//         }
+//       }
+
+//       &.active {
+//         svg {
+//           path {
+//             stroke-dashoffset: 0;
+//           }
+//         }
+//       }
+//     }
+
+//     &:nth-of-type(12) {
+//       svg {
+//         path {
+//          stroke-width: 0.3px;
+//          stroke-dasharray: 282.7298889160156;
+//          stroke-dashoffset: 282.7298889160156;
+//         }
+//       }
+//     }
+
+
+//     &.active {
+//       opacity: 1;
+//       visibility: visible;
+
+//       svg {
+//         path {
+//           stroke-dashoffset: 0;
+//           fill: #fff;
+//           transition: stroke-dashoffset 2s ease-in 50ms, fill 1s ease-in 1s;
+//         }
+//       }
+//     }
+
+
+//     @keyframes draw {
+//       0% {
+//         stroke-dashoffset:  139.31033325195312;
+//       }
+
+//       100% {
+//         stroke-dashoffset: 0;
+//       }
+//     }
+
+//     @keyframes fill {
+//       0% {
+//         fill: transparent;
+//       }
+
+//       100% {
+//         fill: #fff;
+//       }
+//     } 
+
+//     .skill-panel-title-wrapper,
+//     .skill-panel-text-wrapper {
+//       overflow: hidden;
+//     }
+
+//     .skill-panel-title {
+//       transform: translateY(100%);
+//       font-size: 5rem;
+      
+//     }
+
+//     .skill-panel-text {
+//       transform: translateY(100%);
+//     }
+
+
+
+//   }
+
+
+  
+
+//   .outer-icon-wrapper {
+//     overflow: hidden;
+//     display: flex;
+//     justify-content: center;
+//   }
+
+//   .icon-wrapper {
+//     position: relative;
+//     width: 100px;
+//     height: 100px;
+//     background: transparent;
+//     border-radius: 100%;
+//     display: flex;
+//     align-items: center;
+//     justify-content: center;
+//     overflow: hidden;
+//     transform: translateY(100%);
+//     transition: transform 0.3s ease-in;
+    
+
+//     &::before {
+//       position: absolute;
+//       content: "";
+//       width: 50px;
+//       height: 150%;
+//       background: linear-gradient(#9E4C66, #4C8C9D);
+
+//       // transform: translateY(0%);
+//       animation: rotate 2s linear infinite;
+//       filter: blur(5px);
+     
+//     }
+
+//     &::after {
+//       content: "";
+//       position: absolute;
+//       background: #333;
+//       inset: 5px;
+//       border-radius: 100%; 
+//     }
+//   }
+
+//   .title {
+//     text-align: center;
+//     width: 0%;
+//     opacity: 0;
+//     // width: 100%;
+//   }
+
+//   svg {
+//     z-index: 5;
+//     fill: transparent;
+//     height: 65px;
+
+   
+   
+    
+//     // object-fit: cover;
+//     // transform: scale(0.8);
+//   }
+  
+// }
+
+.skills {
+  background-image: linear-gradient( #36454F, #151A1E,);
+
+  .skill-grid {
+    padding-top: 6.2rem;
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 0.8rem;
+  }
+
+  .skill-item {
+    transform: scale(0.7);
+    display: flex;
+    flex-direction: column;
+    gap: 0.8rem;
+    align-items: center;
+    cursor: pointer;
+    transition: transform 300ms ease-in-out;
+ 
 
 
     &:hover {
-      animation: skillMoveHover 1s ease-in alternate infinite, animateCards 0.5s ease-in alternate infinite;
-      z-index: 50;
-    }
-
-    @keyframes skillMoveHover {
-      100% {
-        background-position: 100% 100%;
-      }
-    }
-
-    @keyframes animateCards {
-      0% {
-        transform: tranlate(0, 0px)
-      }
-
-      100% {
-        transform: translate(0, 10px)
-      }
-    }
-  
-
-    &.hidden {
-      opacity: 0;
-      visibility: hidden;
-    }
-
-    svg {
-      position: absolute;
-      top: 50%;
-      left: 50%;
-      transform: translateY(-50%) translateX(-50%);
+      transform: scale(1);
       
-    }
-
-  }
-
-  @keyframes moveSkill {
-    0% {
-      transform: persepective(100px) translateY(-3px) translateZ(30px);
-    }
-
-    100% {
-      transform: persepective(100px) translateY(0px) translateZ(30px);
-    }
-  }
-
-  .skill-panel-wrapper {
-    opacity: 0;
-    visibility: hidden;
-    position: absolute;
-    height: 100%;
-    width: 100%;
-    padding: 0.8rem;
-    top: 0;
-    left: 0;
-    transition: opacity 0.5s ease-in, visibility 0.5s ease-in;
-
-
-    &.show {
-      visibility: visible;
-      opacity: 1;
-    }
-  }
-
-  .skill-panel-close {
-    position: absolute;
-    bottom: 0;
-    left: 50%;
-    transform: translateX(-50%);
-    border: none;
-    z-index: 10;
-
-
-    svg {
-      width: 30px;
-      height: 30px;
-      stroke: #fff;
-      // transform: translateX(-3px);
-      transform: translateX(-10px);
-      animation: moveButton 0.5s ease-in infinite alternate;
-    }
-  }
-
-  @keyframes moveButton {
-    0% {
-      transform: translateX(-10px);
-    }
-
-    100% {
-      transform: translateX(0px);
-    }
-  }
-
-  .skill-panel {
-    position: absolute;
-    opacity: 0;
-    height: 100%;
-    top: 0;
-    visibility: hidden;
-    display: flex;
-    flex-direction: column;
-    justify-content: center;
-    text-align: center;
-    gap: 1.6rem;
-    transition: opacity 0.5s ease-in, visibility 0.5s ease-in;
-
-   
-    svg {
-      height: 150px;
-      path {
-        fill: transparent;
-        stroke: #fff;
-        // stroke-width: 1px;
-       
+      span {
+        opacity: 1;
       }
-    }
-
-    &:nth-of-type(1) {
-      svg {
-        path {
-          // height: 150px;
-          // width: 150px;
-          fill: transparent;
-          stroke-width: 0.3px;
-          stroke: #fff;
-          stroke-dasharray: 139.31033325195312;
-          stroke-dashoffset: 139.31033325195312;
-          
-          // animation: draw 1.5s ease-in forwards, fill 1.5s ease-in forwards;
-        }
-      }
-    }
-
-    &:nth-of-type(2) {
-      svg {
-        path {
-          stroke-width: 0.3px;
-          stroke-dasharray: 136.81024169921875;
-          stroke-dashoffset: 136.81024169921875;
-        }
-      }
-    }
-
-    &:nth-of-type(3) {
-      svg {
-        path {
-          stroke-width: 0.3px;
-          stroke-dasharray: 144.73126220703125;
-          stroke-dashoffset: 144.73126220703125;
-        }
-      }
-    }
-
-    &:nth-of-type(4) {
-      svg {
-        path {
-         
-          stroke-width: 0.3px;
-          stroke-dasharray: 402.6604919433594;
-          stroke-dashoffset: 402.6604919433594;
-        }
-      }
-    }
-
-    &:nth-of-type(5) {
-      svg {
-        path {
-          stroke-width: 0.3px;
-          stroke-dasharray: 53.52943420410156;
-          stroke-dashoffset: 53.52943420410156;
-        }
-      }
-    }
-
-    &:nth-of-type(6) {
-      svg {
-        path {
-          stroke-width: 0.3px;
-          stroke-dasharray: 153.43856811523438;
-          stroke-dashoffset: 153.43856811523438;
-        }
-      }
-    }
-
-    &:nth-of-type(7) {
-      svg {
-        path {
-          stroke-width: 0.3px;
-          stroke-dasharray: 130.95318603515625;
-          stroke-dashoffset: 130.95318603515625;
-        
-        }
-      }
-    }
-
-    &:nth-of-type(8) {
-      svg {
-        path {
-          stroke-width: 0.3px;
-          stroke-dasharray: 179.38609313964844;
-          stroke-dashoffset: 179.38609313964844;
-        }
-      }
-    }
-
-    &:nth-of-type(9) {
-      svg {
-        path {
-      
-          stroke-width: 0.3px;
-          stroke-dasharray: 132.67098999023438;
-          stroke-dashoffset: 132.67098999023438;
-        }
-      }
-    }
-
-    &:nth-of-type(10) {
-      svg {
-        path {
-          stroke-width: 0.3px;
-          stroke-dasharray: 175.00267028808594;
-          stroke-dashoffset: 175.00267028808594;
-        }
-      }
-    }
     
-    &:nth-of-type(11) {
-      svg {
-        path {
-          &:nth-of-type(1) {
-            stroke-width: 3px;
-            fill: none;
-            stroke-dasharray: 1799.3677978515625;
-            stroke-dashoffset: 1799.3677978515625;
-          }
-
-          &:nth-of-type(2) {
-            stroke-width: 3px;
-            fill: none;
-            stroke-dasharray: 1321.584228515625;
-            stroke-dashoffset: 1321.584228515625;
-          }
-        }
-      }
-
-      &.active {
-        svg {
-          path {
-            stroke-dashoffset: 0;
-          }
-        }
-      }
-    }
-
-    &:nth-of-type(12) {
-      svg {
-        path {
-         stroke-width: 0.3px;
-         stroke-dasharray: 282.7298889160156;
-         stroke-dashoffset: 282.7298889160156;
-        }
-      }
-    }
-
-
-    &.active {
-      opacity: 1;
-      visibility: visible;
-
-      svg {
-        path {
-          stroke-dashoffset: 0;
-          fill: #fff;
-          transition: stroke-dashoffset 2s ease-in 50ms, fill 1s ease-in 1s;
-        }
-      }
-    }
-
-
-    @keyframes draw {
-      0% {
-        stroke-dashoffset:  139.31033325195312;
-      }
-
-      100% {
-        stroke-dashoffset: 0;
-      }
-    }
-
-    @keyframes fill {
-      0% {
-        fill: transparent;
-      }
-
-      100% {
-        fill: #fff;
-      }
-    } 
-
-    .skill-panel-title-wrapper,
-    .skill-panel-text-wrapper {
-      overflow: hidden;
-    }
-
-    .skill-panel-title {
-      transform: translateY(100%);
-      font-size: 5rem;
-      
-    }
-
-    .skill-panel-text {
-      transform: translateY(100%);
-    }
-
-
-
-  }
-
-
-  
-
-  .outer-icon-wrapper {
-    overflow: hidden;
-    display: flex;
-    justify-content: center;
-  }
-
-  .icon-wrapper {
-    position: relative;
-    width: 100px;
-    height: 100px;
-    background: transparent;
-    border-radius: 100%;
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    overflow: hidden;
-    transform: translateY(100%);
-    transition: transform 0.3s ease-in;
-    
-
-    &::before {
-      position: absolute;
-      content: "";
-      width: 50px;
-      height: 150%;
-      background: linear-gradient(#9E4C66, #4C8C9D);
-
-      // transform: translateY(0%);
-      animation: rotate 2s linear infinite;
-      filter: blur(5px);
-     
-    }
-
-    &::after {
-      content: "";
-      position: absolute;
-      background: #333;
-      inset: 5px;
-      border-radius: 100%; 
     }
   }
 
-  .title {
-    text-align: center;
-    width: 0%;
+  span {
+    transition: opacity 300ms ease-in-out;
     opacity: 0;
-    // width: 100%;
   }
 
   svg {
-    z-index: 5;
-    fill: transparent;
-    height: 65px;
-
-   
-   
-    
+    width: 48px;
+    height: 48px;
     // object-fit: cover;
-    // transform: scale(0.8);
+    fill: #FFF;
+   
   }
-  
 }
 
 .projects {
