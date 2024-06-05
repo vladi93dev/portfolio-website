@@ -1502,11 +1502,61 @@ textarea {
   flex: 0 0 100%;
   background: none;
   border-radius: 10px;
-  background: rgba(43, 80, 89, 0.5);
-  box-shadow: 0 0 30px rgba(25, 170, 210, 0.8);
   backdrop-filter: blur(20px);
   transform: translateY(10px);
   animation: cardHover 1s linear alternate infinite;
+  box-shadow: 0 4px 12px rgba(37, 37, 37, 0.6);
+}
+.pricing .pricing-item.basic {
+  background: rgba(111, 170, 185, 0.1);
+}
+.pricing .pricing-item.basic .top {
+  padding: 3.2rem;
+  color: #26434B;
+  background: linear-gradient(to bottom, #4C8C9D, #6FAAB9);
+}
+.pricing .pricing-item.basic .bottom button {
+  border-color: #6FAAB9;
+}
+.pricing .pricing-item.basic .bottom button::before {
+  background: #6FAAB9;
+}
+.pricing .pricing-item.basic .bottom button:hover {
+  color: #26434B;
+}
+.pricing .pricing-item.plus {
+  background: rgba(255, 255, 255, 0.1);
+}
+.pricing .pricing-item.plus .top {
+  padding: 3.2rem;
+  color: #4D4D4D;
+  background: linear-gradient(to bottom, #E0E0E0, #FFFFFF);
+}
+.pricing .pricing-item.plus .bottom button {
+  border-color: #FFFFFF;
+}
+.pricing .pricing-item.plus .bottom button::before {
+  background: #FFFFFF;
+}
+.pricing .pricing-item.plus .bottom button:hover {
+  color: #4D4D4D;
+}
+.pricing .pricing-item.premium {
+  background: rgba(242, 231, 192, 0.1);
+}
+.pricing .pricing-item.premium .top {
+  padding: 3.2rem;
+  color: #3D3929;
+  background: linear-gradient(to bottom, #F0DA89, #F2E7C0);
+}
+.pricing .pricing-item.premium .bottom button {
+  border-color: #F2E7C0;
+}
+.pricing .pricing-item.premium .bottom button::before {
+  background: #F2E7C0;
+}
+.pricing .pricing-item.premium .bottom button:hover {
+  color: #3D3929;
 }
 @keyframes cardHover {
   0% {
@@ -1576,9 +1626,6 @@ textarea {
 }
 .pricing .pricing-item .bottom button:hover::before {
   width: 100%;
-}
-.pricing.pro::before {
-  background: rgba(205, 207, 211, 0.8);
 }
 
 @keyframes changeColor {
