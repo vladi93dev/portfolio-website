@@ -1499,6 +1499,7 @@ textarea {
   padding: 0.8rem;
 }
 .pricing .pricing-item {
+  position: relative;
   flex: 0 0 100%;
   background: none;
   border-radius: 10px;
@@ -1507,13 +1508,24 @@ textarea {
   animation: cardHover 1s linear alternate infinite;
   box-shadow: 0 4px 12px rgba(37, 37, 37, 0.6);
 }
+.pricing .pricing-item::before {
+  content: "";
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  transform: translateY(-10px);
+  width: 200px;
+  height: 200px;
+  background: rgba(110, 169, 184, 0.6);
+  border-radius: 100%;
+  filter: blur(50px);
+  mix-blend-mode: overlay;
+}
+.pricing .pricing-item .top {
+  color: #26434B;
+}
 .pricing .pricing-item.basic {
   background: rgba(111, 170, 185, 0.1);
-}
-.pricing .pricing-item.basic .top {
-  padding: 3.2rem;
-  color: #26434B;
-  background: linear-gradient(to bottom, #4C8C9D, #6FAAB9);
 }
 .pricing .pricing-item.basic .bottom button {
   border-color: #6FAAB9;
@@ -1527,10 +1539,8 @@ textarea {
 .pricing .pricing-item.plus {
   background: rgba(255, 255, 255, 0.1);
 }
-.pricing .pricing-item.plus .top {
-  padding: 3.2rem;
-  color: #4D4D4D;
-  background: linear-gradient(to bottom, #E0E0E0, #FFFFFF);
+.pricing .pricing-item.plus::before {
+  background: rgba(250, 250, 250, 0.5);
 }
 .pricing .pricing-item.plus .bottom button {
   border-color: #FFFFFF;
@@ -1544,10 +1554,8 @@ textarea {
 .pricing .pricing-item.premium {
   background: rgba(242, 231, 192, 0.1);
 }
-.pricing .pricing-item.premium .top {
-  padding: 3.2rem;
-  color: #3D3929;
-  background: linear-gradient(to bottom, #F0DA89, #F2E7C0);
+.pricing .pricing-item.premium::before {
+  background: rgba(242, 229, 182, 0.5);
 }
 .pricing .pricing-item.premium .bottom button {
   border-color: #F2E7C0;
@@ -1569,7 +1577,7 @@ textarea {
 .pricing .pricing-item .top {
   transition: background 0.5s ease-in, color 0.3s ease-in;
   box-shadow: 0px 3px 10px 5px rgba(43, 79, 88, 0.7);
-  padding: 1.6rem;
+  padding: 3.2rem;
   border-radius: 10px;
   background: #4C8C9D;
 }
