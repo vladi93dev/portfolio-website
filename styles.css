@@ -1507,6 +1507,7 @@ textarea {
   transform: translateY(10px);
   animation: cardHover 1s linear alternate infinite;
   box-shadow: 0 4px 12px rgba(37, 37, 37, 0.6);
+  box-shadow: 0px 3px 10px 5px rgba(43, 79, 88, 0.7);
 }
 .pricing .pricing-item::before {
   content: "";
@@ -1521,29 +1522,33 @@ textarea {
   filter: blur(50px);
   mix-blend-mode: overlay;
 }
-.pricing .pricing-item .top {
-  color: #26434B;
-}
 .pricing .pricing-item.basic {
   background: rgba(111, 170, 185, 0.1);
+  color: #CDE0E5;
+}
+.pricing .pricing-item.basic .top {
+  background: linear-gradient(to bottom, #000000, #223C44);
 }
 .pricing .pricing-item.basic .bottom button {
-  border-color: #6FAAB9;
+  border-color: #223C44;
+  color: #CDE0E5;
 }
 .pricing .pricing-item.basic .bottom button::before {
-  background: #6FAAB9;
-}
-.pricing .pricing-item.basic .bottom button:hover {
-  color: #26434B;
+  background: #223C44;
 }
 .pricing .pricing-item.plus {
   background: rgba(255, 255, 255, 0.1);
+  color: #D3DBDE;
 }
 .pricing .pricing-item.plus::before {
   background: rgba(250, 250, 250, 0.5);
 }
+.pricing .pricing-item.plus .top {
+  background: linear-gradient(to bottom, #000000, #333333);
+}
 .pricing .pricing-item.plus .bottom button {
   border-color: #FFFFFF;
+  color: #D3DBDE;
 }
 .pricing .pricing-item.plus .bottom button::before {
   background: #FFFFFF;
@@ -1553,9 +1558,13 @@ textarea {
 }
 .pricing .pricing-item.premium {
   background: rgba(242, 231, 192, 0.1);
+  color: #D7DBD8;
 }
 .pricing .pricing-item.premium::before {
-  background: rgba(242, 229, 182, 0.5);
+  background: rgba(242, 229, 182, 0.4);
+}
+.pricing .pricing-item.premium .top {
+  background: linear-gradient(to bottom, #000000, rgba(68, 55, 9, 0.4));
 }
 .pricing .pricing-item.premium .bottom button {
   border-color: #F2E7C0;
@@ -1576,10 +1585,8 @@ textarea {
 }
 .pricing .pricing-item .top {
   transition: background 0.5s ease-in, color 0.3s ease-in;
-  box-shadow: 0px 3px 10px 5px rgba(43, 79, 88, 0.7);
   padding: 3.2rem;
   border-radius: 10px;
-  background: #4C8C9D;
 }
 .pricing .pricing-item .top .header {
   display: flex;

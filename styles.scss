@@ -2798,6 +2798,7 @@ textarea {
       transform: translateY(10px);
       animation: cardHover 1s linear alternate infinite;
       box-shadow: 0 4px 12px rgba(37, 37, 37, 0.6);
+      box-shadow: 0px 3px 10px 5px darken(rgba(76, 140, 157, 0.7), 20%);
       
       &::before {
         content: "";
@@ -2814,33 +2815,35 @@ textarea {
       }
 
       .top {
-        color: #26434B;
+        // color: #26434B;
       }
       
      
       &.basic {
         background: rgba(111, 170, 185, 0.10);
+        color: #CDE0E5;
 
         
         .top {
     
     
-          // background: linear-gradient(to bottom, #4C8C9D, #6FAAB9);
+          background: linear-gradient(to bottom, #000000, #223C44);
           
         }
 
        .bottom {
       
         button {
-          border-color: #6FAAB9;
+          border-color: #223C44;
+          color: #CDE0E5;
 
           &::before {
-            background: #6FAAB9;
+            background: #223C44;
            
           }
 
           &:hover {
-            color: #26434B;
+            // color: #26434B; 
           }
           
         }
@@ -2849,6 +2852,7 @@ textarea {
 
       &.plus {
         background: rgba(255, 255, 255, 0.10);
+        color: #D3DBDE;
         // box-shadow: 0px 4px 12px rgba(0, 0, 0, 0.6), 0px 0px 26px 2px rgba(247, 247, 247, 0.87);
         &::before {
           background: rgba(250, 250, 250, 0.5);
@@ -2857,12 +2861,13 @@ textarea {
         .top {
           // padding: 3.2rem;
           // color: #4D4D4D;
-          // background: linear-gradient(to bottom, #E0E0E0, #FFFFFF) 
+          background: linear-gradient(to bottom, #000000, #333333) 
         }
 
         .bottom {
           button {
             border-color: #FFFFFF;
+            color: #D3DBDE;
 
             &::before {
               background: #FFFFFF;
@@ -2879,15 +2884,16 @@ textarea {
       &.premium {
         //  box-shadow: 0px 4px 12px rgba(0, 0, 0, 0.6), 0px 0px 12px 1px rgba(240, 218, 137, 0.5);
         background: rgba(242, 231, 192, 0.10);
+        color: #D7DBD8;
 
         &::before {
-          background: rgba(242, 229, 182, 0.5);
+          background: rgba(242, 229, 182, 0.4);
         }
 
         .top {
           // padding: 3.2rem;
           // color: #3D3929;
-          // background: linear-gradient(to bottom, #F0DA89, #F2E7C0); 
+          background: linear-gradient(to bottom, #000000, rgba(68, 55, 9, 0.4)); 
         }
 
         .bottom {
@@ -2919,10 +2925,10 @@ textarea {
       
       .top {
         transition: background 0.5s ease-in, color 0.3s ease-in;
-        box-shadow: 0px 3px 10px 5px darken(rgba(76, 140, 157, 0.7), 20%);
+        
         padding: 3.2rem;
         border-radius: 10px;
-        background: #4C8C9D;
+      
         // color: red;
 
         .header {
