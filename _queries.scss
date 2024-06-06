@@ -30,10 +30,10 @@
   
   .skills {
   padding: 1.6rem;
-  .skill-wrapper {
-    grid-template-columns: repeat(4, 1fr);
+  // .skill-wrapper {
+  //   grid-template-columns: repeat(4, 1fr);
     
-  }
+  // }
 
   .skill {
     min-height: 100px; 
@@ -111,7 +111,7 @@
 
 .skills {
   padding: 2.4rem;
-  .skill-wrapper {
+  .skill-grid {
     // grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
     grid-template-columns: repeat(6, 1fr);
 

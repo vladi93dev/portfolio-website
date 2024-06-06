@@ -1152,7 +1152,7 @@ textarea {
   gap: 0.8rem;
 }
 .skills .skill-item {
-  transform: scale(0.7);
+  transform: scale(0.8);
   display: flex;
   flex-direction: column;
   gap: 0.8rem;
@@ -1171,8 +1171,8 @@ textarea {
   opacity: 0;
 }
 .skills svg {
-  width: 48px;
-  height: 48px;
+  width: 56px;
+  height: 56px;
   fill: #FFF;
 }
 
@@ -1746,9 +1746,6 @@ footer .footer-bottom .technologies {
   .skills {
     padding: 1.6rem;
   }
-  .skills .skill-wrapper {
-    grid-template-columns: repeat(4, 1fr);
-  }
   .skills .skill {
     min-height: 100px;
   }
@@ -1799,7 +1796,7 @@ footer .footer-bottom .technologies {
   .skills {
     padding: 2.4rem;
   }
-  .skills .skill-wrapper {
+  .skills .skill-grid {
     grid-template-columns: repeat(6, 1fr);
   }
   .skills .skill {
