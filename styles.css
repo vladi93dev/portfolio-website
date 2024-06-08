@@ -1501,7 +1501,8 @@ textarea {
 .pricing .pricing-item {
   position: relative;
   flex: 0 0 100%;
-  background: none;
+  background: rgba(111, 170, 185, 0.1);
+  color: #CDE0E5;
   border-radius: 10px;
   backdrop-filter: blur(20px);
   transform: translateY(10px);
@@ -1522,58 +1523,15 @@ textarea {
   filter: blur(50px);
   mix-blend-mode: overlay;
 }
-.pricing .pricing-item.basic {
-  background: rgba(111, 170, 185, 0.1);
-  color: #CDE0E5;
-}
-.pricing .pricing-item.basic .top {
+.pricing .pricing-item .top {
   background: linear-gradient(to bottom, #000000, #223C44);
 }
-.pricing .pricing-item.basic .bottom button {
+.pricing .pricing-item .bottom button {
   border-color: #223C44;
   color: #CDE0E5;
 }
-.pricing .pricing-item.basic .bottom button::before {
+.pricing .pricing-item .bottom button::before {
   background: #223C44;
-}
-.pricing .pricing-item.plus {
-  background: rgba(255, 255, 255, 0.1);
-  color: #D3DBDE;
-}
-.pricing .pricing-item.plus::before {
-  background: rgba(250, 250, 250, 0.5);
-}
-.pricing .pricing-item.plus .top {
-  background: linear-gradient(to bottom, #000000, #333333);
-}
-.pricing .pricing-item.plus .bottom button {
-  border-color: #FFFFFF;
-  color: #D3DBDE;
-}
-.pricing .pricing-item.plus .bottom button::before {
-  background: #FFFFFF;
-}
-.pricing .pricing-item.plus .bottom button:hover {
-  color: #4D4D4D;
-}
-.pricing .pricing-item.premium {
-  background: rgba(242, 231, 192, 0.1);
-  color: #D7DBD8;
-}
-.pricing .pricing-item.premium::before {
-  background: rgba(242, 229, 182, 0.4);
-}
-.pricing .pricing-item.premium .top {
-  background: linear-gradient(to bottom, #000000, rgba(68, 55, 9, 0.4));
-}
-.pricing .pricing-item.premium .bottom button {
-  border-color: #F2E7C0;
-}
-.pricing .pricing-item.premium .bottom button::before {
-  background: #F2E7C0;
-}
-.pricing .pricing-item.premium .bottom button:hover {
-  color: #3D3929;
 }
 @keyframes cardHover {
   0% {
@@ -1622,7 +1580,7 @@ textarea {
   position: relative;
   width: 100%;
   font-size: 2.4rem;
-  border-color: #4C8C9D;
+  border-color: #223C44;
   color: #fff;
 }
 .pricing .pricing-item .bottom button::before {
@@ -1630,7 +1588,7 @@ textarea {
   position: absolute;
   width: 0%;
   height: 100%;
-  background: #4C8C9D;
+  background: #223C44;
   top: 0;
   left: 0;
   transition: width 0.3s ease-in;
@@ -1842,7 +1800,8 @@ footer .footer-bottom .technologies {
     gap: 3.2rem;
   }
   .pricing .pricing-item {
-    flex: 1 0 0%;
+    flex: 1 0 100%;
+    margin: 0 auto;
   }
   .pricing .pricing-slide-button {
     display: none;
