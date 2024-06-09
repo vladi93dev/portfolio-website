@@ -905,7 +905,7 @@ textarea {
   top: 0;
   left: 0;
   background: #19aad2;
-  animation: blinkCursor 0.8s steps(3) infinite, moveCursor 1s steps(5) forwards;
+  animation: blinkCursor 0.8s steps(3) infinite, moveCursor 0.5s steps(5) forwards;
 }
 .hero .typewriter.done::before {
   width: 0;
@@ -914,7 +914,7 @@ textarea {
   opacity: 1;
 }
 .hero .typewriter:nth-child(2).moved::before {
-  animation: blinkCursor 0.8s steps(3) infinite, moveCursor 1s steps(8) forwards;
+  animation: blinkCursor 0.8s steps(3) infinite, moveCursor 0.5s steps(8) forwards;
 }
 @keyframes moveCursor {
   0% {
@@ -945,55 +945,55 @@ textarea {
   opacity: 0;
 }
 .hero .letter.show {
-  animation: typing 1s linear forwards;
+  animation: typing 0.5s linear forwards;
 }
 .hero .letter.show.text-delay {
   animation: flicker 0.5s ease-in;
 }
 .hero .letter.show:nth-child(1) {
-  animation-delay: 0.2s;
+  animation-delay: 0.1s;
 }
 .hero .letter.show:nth-child(2) {
-  animation-delay: 0.4s;
+  animation-delay: 0.2s;
 }
 .hero .letter.show:nth-child(3) {
-  animation-delay: 0.6s;
+  animation-delay: 0.3s;
 }
 .hero .letter.show:nth-child(4) {
-  animation-delay: 0.8s;
+  animation-delay: 0.4s;
 }
 .hero .letter.show:nth-child(5) {
-  animation-delay: 1s;
+  animation-delay: 0.5s;
 }
 .hero .last-name .letter {
   opacity: 0;
 }
 .hero .last-name .letter.show {
-  animation: typing 1s linear forwards;
+  animation: typing 0.5s linear forwards;
 }
 .hero .last-name .letter.show:nth-child(1) {
-  animation-delay: 0.125s;
+  animation-delay: 0.0625s;
 }
 .hero .last-name .letter.show:nth-child(2) {
-  animation-delay: 0.25s;
+  animation-delay: 0.125s;
 }
 .hero .last-name .letter.show:nth-child(3) {
-  animation-delay: 0.375s;
+  animation-delay: 0.1875s;
 }
 .hero .last-name .letter.show:nth-child(4) {
-  animation-delay: 0.5s;
+  animation-delay: 0.25s;
 }
 .hero .last-name .letter.show:nth-child(5) {
-  animation-delay: 0.625s;
+  animation-delay: 0.3125s;
 }
 .hero .last-name .letter.show:nth-child(6) {
-  animation-delay: 0.75s;
+  animation-delay: 0.375s;
 }
 .hero .last-name .letter.show:nth-child(7) {
-  animation-delay: 0.875s;
+  animation-delay: 0.4375s;
 }
 .hero .last-name .letter.show:nth-child(8) {
-  animation-delay: 1s;
+  animation-delay: 0.5s;
 }
 @keyframes typing {
   60% {
