@@ -325,7 +325,7 @@ header .contact-button.show {
   filter: blur(10px);
   opacity: 0;
   visibility: hidden;
-  background-color: rgba(43, 79, 88, 0.9);
+  background: rgba(21, 26, 30, 0.8);
   background-position: center center;
   background-size: cover;
   position: fixed;
@@ -459,7 +459,6 @@ header .contact-button.show {
   position: absolute;
   width: 850px;
   height: 850px;
-  background-image: conic-gradient(transparent, transparent, transparent, #19aad2);
   animation: animate 4s linear infinite;
   overflow: hidden;
   top: -50%;
@@ -470,7 +469,6 @@ header .contact-button.show {
   position: absolute;
   width: 850px;
   height: 850px;
-  background-image: conic-gradient(transparent, transparent, transparent, #19aad2);
   animation: animate 4s linear infinite;
   animation-delay: -2s;
   overflow: hidden;
@@ -480,9 +478,35 @@ header .contact-button.show {
 .contact-menu form span {
   position: absolute;
   inset: 3px;
-  background: #151A1E;
+  background-image: linear-gradient(to bottom, rgba(255, 255, 255, 0.34) 35%, rgba(255, 255, 255, 0.35) 27%);
   border-radius: 5px;
   z-index: 1;
+}
+.contact-menu form span::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  transform: translateX(-0.8rem);
+  width: 220px;
+  height: 220px;
+  background: hsl(194, 60%, 45%);
+  border-radius: 100%;
+  z-index: -1;
+  filter: blur(70px);
+}
+.contact-menu form span::after {
+  content: "";
+  position: absolute;
+  bottom: 0;
+  right: 0;
+  transform: translateX(0.8rem);
+  width: 88px;
+  height: 88px;
+  background: rgba(180, 70, 70, 0.5);
+  border-radius: 100%;
+  filter: blur(30px);
+  z-index: -1;
 }
 @keyframes animate {
   0% {
@@ -582,10 +606,10 @@ header .contact-button.show {
 .contact-menu .contact-button {
   position: relative;
   z-index: 50;
-  max-width: 150px;
   backdrop-filter: blur(5px);
-  border-color: #4C8C9D;
-  color: #4C8C9D;
+  border-color: #FFF;
+  color: #FFF;
+  border-width: 1px;
   overflow: hidden;
 }
 .contact-menu .contact-button:hover {
