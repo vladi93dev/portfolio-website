@@ -445,7 +445,8 @@ header {
   visibility: hidden;
   // background: radial-gradient(#4C8C9D, #333); 
   // background: radial-gradient(#4C8C9D, #333); 
-  background-color: darken(rgba(76, 140, 157, 0.9), 20%);
+      background-image: linear-gradient(to bottom, rgba(54, 69, 79, 0.9), rgba(21, 26, 30, 0.9));
+  // background-color: darken(rgba(76, 140, 157, 0.9), 20%);
   // background-color: transparent;
   background-position: center center;
   background-size: cover;
@@ -604,7 +605,6 @@ header {
 
   h2 {
     text-align: center;
-    transform: translateX(100%);
     
     // margin-bottom: 0.8rem;
   }
@@ -617,7 +617,7 @@ header {
     filter: drop-shadow(0px 10px 10px rgba(76, 140, 157, 0.5));
     padding: 4rem 1.6rem;
     width: 100%;
-    max-width: 700px;
+    max-width: 640px;
     // margin-top: 
     // transform: translateX(50%);
     margin: 0 auto;
@@ -632,26 +632,19 @@ header {
     opacity: 0;
     visibility: hidden;
     backdrop-filter: blur(4px);
-    transform: perspective(1000px) rotateY(5deg) translateY(5px) translateX(calc(-150% - 0.8rem));
-    transition: opacity 0.5s ease-in 1.5s, visibility 0.5s ease-in 1.5s;
+    transform: perspective(2000px) rotateY(5deg) translateY(5px);
+    // transition: opacity 0.5s ease-in 1.5s, visibility 0.5s ease-in 1.5s;
+    animation: moveForm 1s ease-out infinite alternate;
 
-    @keyframes moveInForm {
-      0% {
-        transform: perspective(1000px) rotateY(5deg) translateY(5px) translateX(-100%);
-      }
 
-      100% {
-        transform: perspective(1000px) rotateY(5deg) translateY(5px) translateX(0%);
-      }
-    }
-   
+
+
     @keyframes moveForm {
-      0% {
-        transform: perspective(1000px) rotateY(5deg) translateY(5px);
+      0% { 
+        transform: perspective(2000px) rotateY(5deg) translateY(5px);
       }
-
       100% {
-        transform: perspective(1000px) rotateY(0deg) translateY(0px);
+        transform: perspective(2000px) rotateY(5deg) translateY(0px);
       }
     }
 
@@ -675,15 +668,15 @@ header {
       background-image: conic-gradient(transparent, transparent, transparent, #19aad2);
 
       animation: animate 4s linear infinite;
-      animation-delay: -2s;
+      animation-delay: 2s;
       overflow: hidden;
-      left: -50%;
+      left: -100%;
       top: -50%;
     }
 
     span {
       position: absolute;
-      inset: 3px;
+      inset: 1.5px;
       background: #151A1E;
       // background: #4C8C9D;
       border-radius: 5px;
@@ -871,14 +864,11 @@ header {
       transition: transform 0.3s ease-in 0.5s;
     }
     
-    h2 {
-      transform: translateX(0%);
-      transition: transform 0.5s ease-in;
-    }
+
 
     form {
-      transform: perspective(1000px) rotateY(5deg) translateY(5px) translateX(0%);
-      transition: transform 0.5s ease-in 0.6s;
+     
+      
       opacity: 1;
       visibility: visible;
     } 
