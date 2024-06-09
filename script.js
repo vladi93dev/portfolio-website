@@ -334,8 +334,8 @@ window.addEventListener('load', () => {
                 })
               }
             });
-  
-          }, 1500);
+            // TRANSITION FROM FIRST TO LAST NAME
+          }, 500);
          
         })
       }
