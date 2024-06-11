@@ -406,6 +406,12 @@ const setError = (element, message) => {
   errorDisplay.innerText = message;
   inputControlEl.classList.add('error');
   inputControlEl.classList.remove('success');
+
+
+  setTimeout(() => {
+    errorDisplay.innerText = "";
+    inputControlEl.classList.remove("error");
+  }, 3000);
 }
 
 const setSuccess = (element) => {
