@@ -1376,7 +1376,7 @@ textarea {
   right: 0;
   z-index: 50;
 }
-.projects .project:hover video {
+.projects .project:hover video, .projects .project:hover img {
   transform: scale(0.6) translate(50px, 50px);
 }
 .projects .project.show .project-number path {
@@ -1397,7 +1397,7 @@ textarea {
     filter: blur(0px);
   }
 }
-.projects video {
+.projects video, .projects img {
   box-shadow: 0 4px 6px rgba(0, 0, 0, 0.2);
   object-fit: cover;
   border-radius: 3px;
