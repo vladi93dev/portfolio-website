@@ -27,6 +27,7 @@ sidenavItemWrapperEls.forEach(item => {
     togglerEl.classList.remove('open');
     sidenavOverlayEl.classList.remove('open');
     sidenavEl.classList.remove('open');
+    contactBtnWrapperEl.classList.toggle('hidden');
   })
 })
 
@@ -106,7 +107,7 @@ let isContactPage = false;
 contactBtn.addEventListener('click', () => {
   contactBtn.classList.remove('show');
   contactMenuEl.classList.add('open');
-  document.body.style.overflowY = "hidden";
+  document.body.style.overflow = "hidden";
 })
 
 
@@ -123,7 +124,7 @@ contactInputEls.forEach(input => {
 contactHeaderBtn.addEventListener('click', () => {
   contactMenuEl.classList.remove('open');
   contactBtn.classList.add('show');
-  document.body.style.overflowY = "scroll";
+  document.body.style.overflow = "auto";
 
   
 })
@@ -363,7 +364,8 @@ const contactMessageInp = document.querySelector('[name="message"]');
 
 const submitAlertEl = document.getElementById('submit-alert');
 const contactSubmitLoaderEl = document.getElementById('contact-submit-loader');
-const overlayEl = document.getElementById('overlay');
+const overlayEl = document.getElementById('contact-overlay');
+const spinnerEl = document.getElementById('spinner');
 
 
 
@@ -372,7 +374,8 @@ contactFormEl.addEventListener('submit', async (e) => {
 
   if(!validateInputs()) return;
 
-  contactSubmitLoaderEl.classList.add('show');
+  overlayEl.classList.add('show');
+  spinnerEl.classList.add('show');
 
   try {   
     await emailjs.sendForm('service_cx4484g', 'template_nifwv3g', contactFormEl);
@@ -393,14 +396,23 @@ contactFormEl.addEventListener('submit', async (e) => {
       contactMenuEl.classList.remove('open');
       overlayEl.classList.remove('show');
       contactBtn.classList.add('show');
+     
       document.body.style.overflowY = "scroll";
     }, 3000);
-
 
   } catch(error) {
     console.log(error);
     console.log('Failed to send email');
   }
+
+  spinnerEl.classList.remove('show');
+
+  setTimeout(() => {
+    submitAlertEl.classList.remove('show');
+    overlayEl.classList.remove('show');
+    contactMenuEl.classList.remove('open');
+    contactBtn.classList.add('show');
+  }, 2000);
 });
 
 const setError = (element, message) => {
