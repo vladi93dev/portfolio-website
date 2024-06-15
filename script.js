@@ -7,11 +7,15 @@ const togglerEl = document.getElementById("toggler");
 // SIDENAV
 const sidenavOverlayEl = document.getElementById('sidenav-overlay');
 const sidenavEl = document.getElementById('sidenav');
+const contactBtnWrapperEl = document.getElementById('contact-button-wrapper');
+
+
 
 togglerEl.addEventListener('click', (e) => {
   togglerEl.classList.toggle('open');
   sidenavOverlayEl.classList.toggle('open');
   sidenavEl.classList.toggle('open');
+  contactBtnWrapperEl.classList.toggle('hidden');
   // document.body.style.overflow = "hidden";
 })
 
@@ -373,7 +377,7 @@ contactFormEl.addEventListener('submit', async (e) => {
   try {   
     await emailjs.sendForm('service_cx4484g', 'template_nifwv3g', contactFormEl);
     
-    overlayEl.classList.add('show')
+   
     submitAlertEl.classList.add('show');
 
     contactSubmitLoaderEl.classList.remove('show');
