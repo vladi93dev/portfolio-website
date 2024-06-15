@@ -2909,6 +2909,8 @@ textarea {
         padding: 3.2rem 1.6rem;
         display: flex;
         flex-direction: column;
+        justify-content: space-between;
+        height: 100%;
         gap: 1.6rem;
 
         ul {
